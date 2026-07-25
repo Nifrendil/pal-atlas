@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CheatTable CheatEngineTableVersion="52">
+  <CheatEntries>
+    <CheatEntry>
+      <ID>3</ID>
+      <Description>"Palworld - Player Location (AOB: GWorld -&gt; Pawn -&gt; RelativeLocation)"</Description>
+      <Options moHideChildren="1"/>
+      <VariableType>Auto Assembler Script</VariableType>
+      <AssemblerScript>[ENABLE]
+aobscanmodule(palGWorldRef,Palworld-Win64-Shipping.exe,48 8B 05 ?? ?? ?? ?? 48 85 C0 74 1A 48 8B C8 E8)
+registersymbol(palGWorldRef)
+{$lua}
+if syntaxcheck then return end
+local ref = getAddressSafe('palGWorldRef')
+if ref and ref ~= 0 then
+  local disp = readInteger(ref + 3)
+  unregisterSymbol('pGWorld')
+  registerSymbol('pGWorld', ref + 7 + disp)
+end
+{$asm}
+
+[DISABLE]
+{$lua}
+if syntaxcheck then return end
+unregisterSymbol('pGWorld')
+{$asm}
+unregistersymbol(palGWorldRef)
+</AssemblerScript>
+      <CheatEntries>
+        <CheatEntry>
+          <ID>2</ID>
+          <Description>"Palworld — Player Z"</Description>
+          <VariableType>Double</VariableType>
+          <Address>pGWorld</Address>
+          <Offsets>
+            <Offset>138</Offset>
+            <Offset>198</Offset>
+            <Offset>338</Offset>
+            <Offset>30</Offset>
+            <Offset>0</Offset>
+            <Offset>38</Offset>
+            <Offset>1B8</Offset>
+          </Offsets>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>0</ID>
+          <Description>"Palworld — Player X"</Description>
+          <VariableType>Double</VariableType>
+          <Address>pGWorld</Address>
+          <Offsets>
+            <Offset>128</Offset>
+            <Offset>198</Offset>
+            <Offset>338</Offset>
+            <Offset>30</Offset>
+            <Offset>0</Offset>
+            <Offset>38</Offset>
+            <Offset>1B8</Offset>
+          </Offsets>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>1</ID>
+          <Description>"Palworld — Player Y"</Description>
+          <VariableType>Double</VariableType>
+          <Address>pGWorld</Address>
+          <Offsets>
+            <Offset>130</Offset>
+            <Offset>198</Offset>
+            <Offset>338</Offset>
+            <Offset>30</Offset>
+            <Offset>0</Offset>
+            <Offset>38</Offset>
+            <Offset>1B8</Offset>
+          </Offsets>
+        </CheatEntry>
+      </CheatEntries>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>4</ID>
+      <Description>"Palworld Teleport (F5 = save spot, F6 = teleport to saved)"</Description>
+      <VariableType>Auto Assembler Script</VariableType>
+      <AssemblerScript>[ENABLE]
+{$lua}
+if syntaxcheck then return end
+local function locAddr()
+  local gw = getAddressSafe('pGWorld'); if not gw or gw==0 then return nil end
+  local w = readQword(gw); if not w then return nil end
+  local gi = readQword(w+0x1B8); if not gi then return nil end
+  local a = readQword(gi+0x38); if not a then return nil end
+  local lp = readQword(a); if not lp then return nil end
+  local pc = readQword(lp+0x30); if not pc then return nil end
+  local pawn = readQword(pc+0x338); if not pawn then return nil end
+  local root = readQword(pawn+0x198); if not root then return nil end
+  return root + 0x128
+end
+_G.palTP = _G.palTP or {}
+if _G.palTPHK then for _,h in ipairs(_G.palTPHK) do pcall(function() h.destroy() end) end end
+_G.palTPHK = {}
+_G.palTPHK[1] = createHotkey(function() local l=locAddr(); if l then _G.palTP={readDouble(l),readDouble(l+8),readDouble(l+16)} end end, VK_F5)
+_G.palTPHK[2] = createHotkey(function() local l=locAddr(); if l and _G.palTP[1] then writeDouble(l,_G.palTP[1]); writeDouble(l+8,_G.palTP[2]); writeDouble(l+16,_G.palTP[3]) end end, VK_F6)
+{$asm}
+
+[DISABLE]
+{$lua}
+if syntaxcheck then return end
+if _G.palTPHK then for _,h in ipairs(_G.palTPHK) do pcall(function() h.destroy() end) end _G.palTPHK=nil end
+{$asm}
+</AssemblerScript>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>5</ID>
+      <Description>"Palworld - God Mode (freeze HP high)"</Description>
+      <VariableType>8 Bytes</VariableType>
+      <Address>pGWorld</Address>
+      <Offsets>
+        <Offset>448</Offset>
+        <Offset>178</Offset>
+        <Offset>630</Offset>
+        <Offset>338</Offset>
+        <Offset>30</Offset>
+        <Offset>0</Offset>
+        <Offset>38</Offset>
+        <Offset>1B8</Offset>
+      </Offsets>
+    </CheatEntry>
+  </CheatEntries>
+  <UserdefinedSymbols/>
+</CheatTable>

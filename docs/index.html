@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pal Atlas</title>
+    <meta
+      name="description"
+      content="Open-source desktop companion map for Palworld. Palpagos and World Tree, markers, progress tracking, optional live player position."
+    />
+    <meta name="pal-atlas-repo" content="https://github.com/Nifrendil/pal-atlas" />
+    <meta property="og:title" content="Pal Atlas" />
+    <meta
+      property="og:description"
+      content="Companion map for Palworld. Source on GitHub. Build it yourself."
+    />
+    <meta property="og:image" content="assets/banner.png" />
+    <link rel="icon" href="assets/logo-128.png" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="top">
+      <a class="brand-mark" href="#top">
+        <img src="assets/logo-128.png" width="36" height="36" alt="" />
+        <span>Pal Atlas</span>
+      </a>
+      <nav>
+        <a href="#features">Features</a>
+        <a href="#source">Source</a>
+        <a href="#build">Build</a>
+        <a class="nav-cta js-repo" href="https://github.com/Nifrendil/pal-atlas">GitHub</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-plane" aria-hidden="true">
+          <img src="assets/banner.png" alt="" />
+        </div>
+        <div class="hero-copy">
+          <p class="eyebrow">Open source · Windows</p>
+          <h1>Pal Atlas</h1>
+          <p class="lede">
+            A desktop companion map for Palworld. Explore Palpagos and the World Tree,
+            track finds, and optionally follow your live position.
+          </p>
+          <div class="cta-row">
+            <a class="btn primary js-repo" href="https://github.com/Nifrendil/pal-atlas">
+              View source
+            </a>
+            <a class="btn ghost" href="#build">Build from source</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="section">
+        <h2>What it does</h2>
+        <p class="section-lede">One job: a clear map you can trust while you play.</p>
+        <ul class="feature-list">
+          <li>
+            <strong>Two maps</strong>
+            <span>Palpagos Islands and World Tree, switchable in one window.</span>
+          </li>
+          <li>
+            <strong>Markers that matter</strong>
+            <span>Locations, collectibles, NPCs, materials, and Pal spawn zones.</span>
+          </li>
+          <li>
+            <strong>Progress on your PC</strong>
+            <span>Check finds off, filter open or done, place custom pins. Saved locally.</span>
+          </li>
+          <li>
+            <strong>Optional live position</strong>
+            <span>When Palworld is running, show your player on the map. Not an overlay.</span>
+          </li>
+        </ul>
+      </section>
+
+      <section id="source" class="section split">
+        <div>
+          <h2>Why the exe gets flagged</h2>
+          <p>
+            Live tracking reads coordinates from the Palworld process. New unsigned
+            desktop apps with memory reads are often quarantined by antivirus and
+            upload scanners. That does not mean malware, but you should not trust a
+            binary without a way to verify it.
+          </p>
+          <p>
+            This project is public so you can read the Tauri / Rust live reader, the
+            React UI, and the import scripts before you run anything.
+          </p>
+        </div>
+        <div class="aside-stack">
+          <a class="text-link js-repo" href="https://github.com/Nifrendil/pal-atlas">
+            Browse the repository →
+          </a>
+          <a class="text-link js-releases" href="https://github.com/Nifrendil/pal-atlas/releases">
+            Official builds / Releases →
+          </a>
+        </div>
+      </section>
+
+      <section id="build" class="section">
+        <h2>Build it yourself</h2>
+        <p class="section-lede">Windows 10/11, Node.js 20+, Rust, and WebView2.</p>
+        <pre class="code"><code id="clone-block">git clone https://github.com/Nifrendil/pal-atlas.git
+cd pal-atlas
+npm install
+npm run tauri build
+npm run pack:release</code></pre>
+        <p class="hint">
+          Portable output lands in <code>release/Pal Atlas/</code>. Full maintainer
+          notes live in the repository README.
+        </p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>
+        <strong>Pal Atlas</strong>
+        <span>Dev: Ryexha · Co-Dev: JenAri</span>
+      </div>
+      <p>Not affiliated with Pocketpair. Palworld is a trademark of its respective owners.</p>
+    </footer>
+
+    <script>
+      const meta = document.querySelector('meta[name="pal-atlas-repo"]');
+      const repo = (meta && meta.content.trim()) || "";
+      if (repo) {
+        document.querySelectorAll(".js-repo").forEach((a) => {
+          a.href = repo;
+        });
+        document.querySelectorAll(".js-releases").forEach((a) => {
+          a.href = repo.replace(/\/?$/, "") + "/releases";
+        });
+        const block = document.getElementById("clone-block");
+        if (block) {
+          block.textContent = block.textContent.replace(
+            "https://github.com/PLACEHOLDER/pal-atlas.git",
+            repo.replace(/\/?$/, "") + ".git",
+          );
+        }
+      }
+    </script>
+  </body>
+</html>

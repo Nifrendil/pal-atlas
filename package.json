@@ -1,0 +1,43 @@
+{
+  "name": "pal-atlas",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "tauri": "tauri",
+    "import:maps": "node tools/import-pak-maps.mjs",
+    "import:datatables": "node tools/import-datatables.mjs",
+    "import:spawners": "node tools/import-spawners.mjs",
+    "import:level": "node tools/import-level-pois.mjs",
+    "import:wp": "node tools/import-wp-pois.mjs",
+    "import:bounty": "node tools/import-bounty-pois.mjs",
+    "import:names": "node tools/build-localization.mjs",
+    "build:layer-counts": "node tools/lib/write-layer-counts.mjs",
+    "bake:icons": "node tools/bake-layer-icons.mjs",
+    "compress:maps": "node tools/compress-maps.mjs",
+    "pack:release": "node tools/pack-release.mjs",
+    "release": "npm run tauri build && npm run pack:release"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2",
+    "@tauri-apps/plugin-opener": "^2",
+    "@tauri-apps/plugin-store": "^2.4.4",
+    "leaflet": "^1.9.4",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-leaflet": "^5.0.0"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2",
+    "@types/leaflet": "^1.9.21",
+    "@types/react": "^19.1.8",
+    "@types/react-dom": "^19.1.6",
+    "@vitejs/plugin-react": "^4.6.0",
+    "sharp": "^0.35.3",
+    "typescript": "~5.8.3",
+    "vite": "^7.0.4"
+  }
+}

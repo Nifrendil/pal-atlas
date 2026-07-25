@@ -1,0 +1,1497 @@
+[
+  {
+    "slug": "aegidron",
+    "name": "Aegidron",
+    "raw": "Aegidron #184 8 Epic 8"
+  },
+  {
+    "slug": "amione",
+    "name": "Amione",
+    "raw": "Amione #47 2 Common 1 2 1"
+  },
+  {
+    "slug": "anubis",
+    "name": "Anubis",
+    "raw": "Anubis #139 10 Epic 6 6 4"
+  },
+  {
+    "slug": "arsox",
+    "name": "Arsox",
+    "raw": "Arsox #58 4 Common 3 2"
+  },
+  {
+    "slug": "astegon",
+    "name": "Astegon",
+    "raw": "Astegon #158 9 Epic 3 7"
+  },
+  {
+    "slug": "astralym",
+    "name": "Astralym",
+    "raw": "Astralym #204 10 Epic"
+  },
+  {
+    "slug": "azurmane",
+    "name": "Azurmane",
+    "raw": "Azurmane #161 7 Rare 5"
+  },
+  {
+    "slug": "azurobe",
+    "name": "Azurobe",
+    "raw": "Azurobe #41 7 Rare 4"
+  },
+  {
+    "slug": "azurobe-cryst",
+    "name": "Azurobe Cryst",
+    "raw": "Azurobe Cryst #41B 8 Epic 4"
+  },
+  {
+    "slug": "bakemi",
+    "name": "Bakemi",
+    "raw": "Bakemi #168 4 Common 3 4 2"
+  },
+  {
+    "slug": "bastigor",
+    "name": "Bastigor",
+    "raw": "Bastigor #191 8 Epic 6 5 8"
+  },
+  {
+    "slug": "beakon",
+    "name": "Beakon",
+    "raw": "Beakon #96 6 Rare 4 2 5"
+  },
+  {
+    "slug": "beakon-cryst",
+    "name": "Beakon Cryst",
+    "raw": "Beakon Cryst #96B 7 Rare 2 5 5"
+  },
+  {
+    "slug": "beegarde",
+    "name": "Beegarde",
+    "raw": "Beegarde #67 4 Common 2 2 3 2 2 2 3"
+  },
+  {
+    "slug": "bellanoir",
+    "name": "Bellanoir",
+    "raw": "Bellanoir #195 20 Legendary 5 5 4"
+  },
+  {
+    "slug": "bellanoir-libero",
+    "name": "Bellanoir Libero",
+    "raw": "Bellanoir Libero #195B 20 Legendary 6 7 4"
+  },
+  {
+    "slug": "blazamut",
+    "name": "Blazamut",
+    "raw": "Blazamut #137 9 Epic 6 7"
+  },
+  {
+    "slug": "blazamut-ryu",
+    "name": "Blazamut Ryu",
+    "raw": "Blazamut Ryu #137B 10 Epic 6 7"
+  },
+  {
+    "slug": "blazehowl",
+    "name": "Blazehowl",
+    "raw": "Blazehowl #112 7 Rare 5 3"
+  },
+  {
+    "slug": "blazehowl-noct",
+    "name": "Blazehowl Noct",
+    "raw": "Blazehowl Noct #112B 8 Epic 5 3"
+  },
+  {
+    "slug": "blue-slime",
+    "name": "Blue Slime 3 Common 1",
+    "raw": "Blue Slime 3 Common 1"
+  },
+  {
+    "slug": "braloha",
+    "name": "Braloha",
+    "raw": "Braloha #110 8 Epic 5 5 3"
+  },
+  {
+    "slug": "bristla",
+    "name": "Bristla",
+    "raw": "Bristla #60 1 Common 2 2 2 2 1"
+  },
+  {
+    "slug": "broncherry",
+    "name": "Broncherry",
+    "raw": "Broncherry #108 8 Epic 5"
+  },
+  {
+    "slug": "broncherry-aqua",
+    "name": "Broncherry Aqua",
+    "raw": "Broncherry Aqua #108B 8 Epic 5"
+  },
+  {
+    "slug": "bulldosu",
+    "name": "Bulldosu",
+    "raw": "Bulldosu #156 4 Common 4 3"
+  },
+  {
+    "slug": "bushi",
+    "name": "Bushi",
+    "raw": "Bushi #85 7 Rare 2 2 1 3 2"
+  },
+  {
+    "slug": "bushi-noct",
+    "name": "Bushi Noct",
+    "raw": "Bushi Noct #85B 7 Rare 2 2 1 5 2"
+  },
+  {
+    "slug": "caprity",
+    "name": "Caprity",
+    "raw": "Caprity #34 3 Common 2 1"
+  },
+  {
+    "slug": "caprity-noct",
+    "name": "Caprity Noct",
+    "raw": "Caprity Noct #34B 3 Common 2 1"
+  },
+  {
+    "slug": "carnibora",
+    "name": "Carnibora",
+    "raw": "Carnibora #136 6 Rare 6 4 4 2"
+  },
+  {
+    "slug": "cattiva",
+    "name": "Cattiva",
+    "raw": "Cattiva #2 1 Common 1 1 1 1"
+  },
+  {
+    "slug": "cave-bat",
+    "name": "Cave Bat 3 Common 1",
+    "raw": "Cave Bat 3 Common 1"
+  },
+  {
+    "slug": "cawgnito",
+    "name": "Cawgnito",
+    "raw": "Cawgnito #57 3 Common 2 1"
+  },
+  {
+    "slug": "celaray",
+    "name": "Celaray",
+    "raw": "Celaray #7 3 Common 1 1"
+  },
+  {
+    "slug": "celaray-lux",
+    "name": "Celaray Lux",
+    "raw": "Celaray Lux #7B 4 Common 1 2 1"
+  },
+  {
+    "slug": "celesdir",
+    "name": "Celesdir",
+    "raw": "Celesdir #157 6 Rare 4 7"
+  },
+  {
+    "slug": "celesdir-noct",
+    "name": "Celesdir Noct",
+    "raw": "Celesdir Noct #157B 7 Rare 4 8"
+  },
+  {
+    "slug": "chikipi",
+    "name": "Chikipi",
+    "raw": "Chikipi #3 1 Common 1 1"
+  },
+  {
+    "slug": "chillet",
+    "name": "Chillet",
+    "raw": "Chillet #103 4 Common 1 2"
+  },
+  {
+    "slug": "chillet-ignis",
+    "name": "Chillet Ignis",
+    "raw": "Chillet Ignis #103B 5 Rare 4 3"
+  },
+  {
+    "slug": "cinnamoth",
+    "name": "Cinnamoth",
+    "raw": "Cinnamoth #61 4 Common 2 2 2"
+  },
+  {
+    "slug": "clovee",
+    "name": "Clovee",
+    "raw": "Clovee #14 2 Common 1 1"
+  },
+  {
+    "slug": "cremis",
+    "name": "Cremis",
+    "raw": "Cremis #8 1 Common 1 2"
+  },
+  {
+    "slug": "croajiro",
+    "name": "Croajiro",
+    "raw": "Croajiro #9 4 Common 1 1 1 1"
+  },
+  {
+    "slug": "croajiro-noct",
+    "name": "Croajiro Noct",
+    "raw": "Croajiro Noct #9B 5 Rare 1 2 1 1"
+  },
+  {
+    "slug": "cryolinx",
+    "name": "Cryolinx",
+    "raw": "Cryolinx #132 7 Rare 3 4 4 4"
+  },
+  {
+    "slug": "cryolinx-terra",
+    "name": "Cryolinx Terra",
+    "raw": "Cryolinx Terra #132B 7 Rare 2 6 5 4"
+  },
+  {
+    "slug": "daedream",
+    "name": "Daedream",
+    "raw": "Daedream #22 1 Common 1 1 1"
+  },
+  {
+    "slug": "dandilord",
+    "name": "Dandilord",
+    "raw": "Dandilord #194 8 Epic 8 6 5 6 3"
+  },
+  {
+    "slug": "dazemu",
+    "name": "Dazemu",
+    "raw": "Dazemu #123 5 Rare 2"
+  },
+  {
+    "slug": "dazzi",
+    "name": "Dazzi",
+    "raw": "Dazzi #92 2 Common 3 2 2"
+  },
+  {
+    "slug": "dazzi-noct",
+    "name": "Dazzi Noct",
+    "raw": "Dazzi Noct #92B 2 Common 1 1 1 2"
+  },
+  {
+    "slug": "demon-eye",
+    "name": "Demon Eye 3 Common 1",
+    "raw": "Demon Eye 3 Common 1"
+  },
+  {
+    "slug": "depresso",
+    "name": "Depresso",
+    "raw": "Depresso #16 1 Common 1 1 1 1"
+  },
+  {
+    "slug": "digtoise",
+    "name": "Digtoise",
+    "raw": "Digtoise #107 5 Rare 4"
+  },
+  {
+    "slug": "dinossom",
+    "name": "Dinossom",
+    "raw": "Dinossom #84 6 Rare 3 3"
+  },
+  {
+    "slug": "dinossom-lux",
+    "name": "Dinossom Lux",
+    "raw": "Dinossom Lux #84B 7 Rare 3 4"
+  },
+  {
+    "slug": "direhowl",
+    "name": "Direhowl",
+    "raw": "Direhowl #33 2 Common 1"
+  },
+  {
+    "slug": "dogen",
+    "name": "Dogen",
+    "raw": "Dogen #155 6 Rare 4 3 3 2 3"
+  },
+  {
+    "slug": "dualith",
+    "name": "Dualith",
+    "raw": "Dualith #138 8 Epic 3 3 5 6 6"
+  },
+  {
+    "slug": "dualith-noct",
+    "name": "Dualith Noct",
+    "raw": "Dualith Noct #138B 8 Epic 3 3 5 6 6"
+  },
+  {
+    "slug": "dumud",
+    "name": "Dumud",
+    "raw": "Dumud #109 4 Common 2 2 1 1"
+  },
+  {
+    "slug": "dumud-gild",
+    "name": "Dumud Gild",
+    "raw": "Dumud Gild #109B 5 Rare 2 2 1 4"
+  },
+  {
+    "slug": "dupin",
+    "name": "Dupin",
+    "raw": "Dupin #176 7 Rare 7 5 4 2"
+  },
+  {
+    "slug": "dynamoff",
+    "name": "Dynamoff",
+    "raw": "Dynamoff #172 6 Rare 6 3 3"
+  },
+  {
+    "slug": "eidrolon",
+    "name": "Eidrolon",
+    "raw": "Eidrolon #171 7 Rare 6"
+  },
+  {
+    "slug": "eidrolon-ignis",
+    "name": "Eidrolon Ignis",
+    "raw": "Eidrolon Ignis #171B 8 Epic 6 6"
+  },
+  {
+    "slug": "eikthyrdeer",
+    "name": "Eikthyrdeer",
+    "raw": "Eikthyrdeer #32 5 Rare 2"
+  },
+  {
+    "slug": "eikthyrdeer-terra",
+    "name": "Eikthyrdeer Terra",
+    "raw": "Eikthyrdeer Terra #32B 6 Rare 2"
+  },
+  {
+    "slug": "elgrove",
+    "name": "Elgrove",
+    "raw": "Elgrove #81 6 Rare 3 2 3 2 3"
+  },
+  {
+    "slug": "elgrove-cryst",
+    "name": "Elgrove Cryst",
+    "raw": "Elgrove Cryst #81B 7 Rare 3 3 5 3"
+  },
+  {
+    "slug": "elizabee",
+    "name": "Elizabee",
+    "raw": "Elizabee #68 8 Epic 4 4 4 3 4"
+  },
+  {
+    "slug": "elphidran",
+    "name": "Elphidran",
+    "raw": "Elphidran #63 7 Rare 3"
+  },
+  {
+    "slug": "elphidran-aqua",
+    "name": "Elphidran Aqua",
+    "raw": "Elphidran Aqua #63B 8 Epic 4 3"
+  },
+  {
+    "slug": "enchanted-sword",
+    "name": "Enchanted Sword 3 Common 1",
+    "raw": "Enchanted Sword 3 Common 1"
+  },
+  {
+    "slug": "eye-of-cthulhu",
+    "name": "Eye of Cthulhu 6 Rare 4",
+    "raw": "Eye of Cthulhu 6 Rare 4"
+  },
+  {
+    "slug": "faleris",
+    "name": "Faleris",
+    "raw": "Faleris #188 9 Epic 6 3"
+  },
+  {
+    "slug": "faleris-aqua",
+    "name": "Faleris Aqua",
+    "raw": "Faleris Aqua #188B 9 Epic 6 5"
+  },
+  {
+    "slug": "felbat",
+    "name": "Felbat",
+    "raw": "Felbat #65 6 Rare 3"
+  },
+  {
+    "slug": "fenglope",
+    "name": "Fenglope",
+    "raw": "Fenglope #83 3 Common 3"
+  },
+  {
+    "slug": "fenglope-lux",
+    "name": "Fenglope Lux",
+    "raw": "Fenglope Lux #83B 3 Common 5 4"
+  },
+  {
+    "slug": "finsider",
+    "name": "Finsider",
+    "raw": "Finsider #88 3 Common 2 1"
+  },
+  {
+    "slug": "finsider-ignis",
+    "name": "Finsider Ignis",
+    "raw": "Finsider Ignis #88B 4 Common 2 2 1"
+  },
+  {
+    "slug": "flambelle",
+    "name": "Flambelle",
+    "raw": "Flambelle #25 1 Common 1 1 1 1"
+  },
+  {
+    "slug": "flaracle",
+    "name": "Flaracle",
+    "raw": "Flaracle #174 7 Rare 7 6 2"
+  },
+  {
+    "slug": "flopie",
+    "name": "Flopie",
+    "raw": "Flopie #77 1 Common 2 2 2 1 1"
+  },
+  {
+    "slug": "foxcicle",
+    "name": "Foxcicle",
+    "raw": "Foxcicle #95 5 Rare 4 3"
+  },
+  {
+    "slug": "foxparks",
+    "name": "Foxparks",
+    "raw": "Foxparks #29 1 Common 1"
+  },
+  {
+    "slug": "foxparks-cryst",
+    "name": "Foxparks Cryst",
+    "raw": "Foxparks Cryst #29B 1 Common 2"
+  },
+  {
+    "slug": "frostallion",
+    "name": "Frostallion",
+    "raw": "Frostallion #200 20 Legendary 7"
+  },
+  {
+    "slug": "frostallion-noct",
+    "name": "Frostallion Noct",
+    "raw": "Frostallion Noct #200B 20 Legendary 7"
+  },
+  {
+    "slug": "frostplume",
+    "name": "Frostplume",
+    "raw": "Frostplume #114 4 Common 2 4"
+  },
+  {
+    "slug": "fuack",
+    "name": "Fuack",
+    "raw": "Fuack #5 1 Common 1 1 1"
+  },
+  {
+    "slug": "fuack-ignis",
+    "name": "Fuack Ignis",
+    "raw": "Fuack Ignis #5B 2 Common 2 2 1 1"
+  },
+  {
+    "slug": "fuddler",
+    "name": "Fuddler",
+    "raw": "Fuddler #31 1 Common 1 1 1"
+  },
+  {
+    "slug": "galeclaw",
+    "name": "Galeclaw",
+    "raw": "Galeclaw #49 2 Common 2"
+  },
+  {
+    "slug": "ghangler",
+    "name": "Ghangler",
+    "raw": "Ghangler #97 5 Rare 5 2"
+  },
+  {
+    "slug": "ghangler-ignis",
+    "name": "Ghangler Ignis",
+    "raw": "Ghangler Ignis #97B 6 Rare 5 5 2"
+  },
+  {
+    "slug": "gildane",
+    "name": "Gildane",
+    "raw": "Gildane #154 8 Epic 5"
+  },
+  {
+    "slug": "gildra",
+    "name": "Gildra",
+    "raw": "Gildra #120 5 Rare 5 4 2"
+  },
+  {
+    "slug": "gloopie",
+    "name": "Gloopie",
+    "raw": "Gloopie #48 5 Rare 2 2 2"
+  },
+  {
+    "slug": "gloopie-primo",
+    "name": "Gloopie Primo",
+    "raw": "Gloopie Primo #48B 6 Rare 2 2 2"
+  },
+  {
+    "slug": "gobfin",
+    "name": "Gobfin",
+    "raw": "Gobfin #55 2 Common 2 2 1"
+  },
+  {
+    "slug": "gobfin-ignis",
+    "name": "Gobfin Ignis",
+    "raw": "Gobfin Ignis #55B 3 Common 2 2 1"
+  },
+  {
+    "slug": "gorirat",
+    "name": "Gorirat",
+    "raw": "Gorirat #74 5 Rare 2 3 3"
+  },
+  {
+    "slug": "gorirat-terra",
+    "name": "Gorirat Terra",
+    "raw": "Gorirat Terra #74B 5 Rare 2 3 3"
+  },
+  {
+    "slug": "green-slime",
+    "name": "Green Slime 3 Common 1",
+    "raw": "Green Slime 3 Common 1"
+  },
+  {
+    "slug": "grintale",
+    "name": "Grintale",
+    "raw": "Grintale #70 6 Rare 3"
+  },
+  {
+    "slug": "grizzbolt",
+    "name": "Grizzbolt",
+    "raw": "Grizzbolt #185 8 Epic 5 4 3 5"
+  },
+  {
+    "slug": "gumoss",
+    "name": "Gumoss",
+    "raw": "Gumoss #12 1 Common 1"
+  },
+  {
+    "slug": "hangyu",
+    "name": "Hangyu",
+    "raw": "Hangyu #38 1 Common 1 1 2"
+  },
+  {
+    "slug": "hangyu-cryst",
+    "name": "Hangyu Cryst",
+    "raw": "Hangyu Cryst #38B 2 Common 3 2 2 3"
+  },
+  {
+    "slug": "hartalis",
+    "name": "Hartalis",
+    "raw": "Hartalis #197 10 Epic 7 7"
+  },
+  {
+    "slug": "helzephyr",
+    "name": "Helzephyr",
+    "raw": "Helzephyr #80 7 Rare 4"
+  },
+  {
+    "slug": "helzephyr-lux",
+    "name": "Helzephyr Lux",
+    "raw": "Helzephyr Lux #80B 8 Epic 4 5"
+  },
+  {
+    "slug": "herbil",
+    "name": "Herbil",
+    "raw": "Herbil #10 3 Common 1 1 1"
+  },
+  {
+    "slug": "hoocrates",
+    "name": "Hoocrates",
+    "raw": "Hoocrates #19 1 Common 1"
+  },
+  {
+    "slug": "hoodle",
+    "name": "Hoodle",
+    "raw": "Hoodle #166 3 Common 1 1"
+  },
+  {
+    "slug": "icelyn",
+    "name": "Icelyn",
+    "raw": "Icelyn #119 4 Common 5 4 5 2"
+  },
+  {
+    "slug": "illuminant-bat",
+    "name": "Illuminant Bat 4 Common 1",
+    "raw": "Illuminant Bat 4 Common 1"
+  },
+  {
+    "slug": "illuminant-slime",
+    "name": "Illuminant Slime 4 Common 1",
+    "raw": "Illuminant Slime 4 Common 1"
+  },
+  {
+    "slug": "incineram",
+    "name": "Incineram",
+    "raw": "Incineram #91 4 Common 3 2 3 2"
+  },
+  {
+    "slug": "incineram-noct",
+    "name": "Incineram Noct",
+    "raw": "Incineram Noct #91B 5 Rare 3 4 3"
+  },
+  {
+    "slug": "jelliette",
+    "name": "Jelliette",
+    "raw": "Jelliette #45 3 Common 2 1 1"
+  },
+  {
+    "slug": "jellroy",
+    "name": "Jellroy",
+    "raw": "Jellroy #46 3 Common 2 1 1 1"
+  },
+  {
+    "slug": "jetragon",
+    "name": "Jetragon",
+    "raw": "Jetragon #202 20 Legendary 8"
+  },
+  {
+    "slug": "jolthog",
+    "name": "Jolthog",
+    "raw": "Jolthog #15 1 Common 1"
+  },
+  {
+    "slug": "jolthog-cryst",
+    "name": "Jolthog Cryst",
+    "raw": "Jolthog Cryst #15B 2 Common 1"
+  },
+  {
+    "slug": "jormuntide",
+    "name": "Jormuntide",
+    "raw": "Jormuntide #121 8 Epic 7"
+  },
+  {
+    "slug": "jormuntide-ignis",
+    "name": "Jormuntide Ignis",
+    "raw": "Jormuntide Ignis #121B 9 Epic 7"
+  },
+  {
+    "slug": "katress",
+    "name": "Katress",
+    "raw": "Katress #79 6 Rare 3 3 2"
+  },
+  {
+    "slug": "katress-ignis",
+    "name": "Katress Ignis",
+    "raw": "Katress Ignis #79B 6 Rare 3 3 3 2"
+  },
+  {
+    "slug": "kelpsea",
+    "name": "Kelpsea",
+    "raw": "Kelpsea #43 1 Common 1 1"
+  },
+  {
+    "slug": "kelpsea-ignis",
+    "name": "Kelpsea Ignis",
+    "raw": "Kelpsea Ignis #43B 2 Common 1 1"
+  },
+  {
+    "slug": "kikit",
+    "name": "Kikit",
+    "raw": "Kikit #126 4 Common 1"
+  },
+  {
+    "slug": "killamari",
+    "name": "Killamari",
+    "raw": "Killamari #30 1 Common 1 1 2"
+  },
+  {
+    "slug": "killamari-primo",
+    "name": "Killamari Primo",
+    "raw": "Killamari Primo #30B 2 Common 1 1 2"
+  },
+  {
+    "slug": "kingpaca",
+    "name": "Kingpaca",
+    "raw": "Kingpaca #21 8 Epic 2"
+  },
+  {
+    "slug": "kingpaca-cryst",
+    "name": "Kingpaca Cryst",
+    "raw": "Kingpaca Cryst #21B 9 Epic 2 4"
+  },
+  {
+    "slug": "kitsun",
+    "name": "Kitsun",
+    "raw": "Kitsun #111 6 Rare 3"
+  },
+  {
+    "slug": "kitsun-noct",
+    "name": "Kitsun Noct",
+    "raw": "Kitsun Noct #111B 6 Rare 4"
+  },
+  {
+    "slug": "knocklem",
+    "name": "Knocklem",
+    "raw": "Knocklem #159 9 Epic 4 7 7"
+  },
+  {
+    "slug": "knocklem-ignis",
+    "name": "Knocklem Ignis",
+    "raw": "Knocklem Ignis #159B 10 Epic 5 7 7"
+  },
+  {
+    "slug": "lamball",
+    "name": "Lamball",
+    "raw": "Lamball #1 1 Common 1 1 1"
+  },
+  {
+    "slug": "lapiron",
+    "name": "Lapiron",
+    "raw": "Lapiron #165 3 Common 3 4 2 1"
+  },
+  {
+    "slug": "lapure",
+    "name": "Lapure",
+    "raw": "Lapure #170 4 Common 6 5"
+  },
+  {
+    "slug": "leafan",
+    "name": "Leafan",
+    "raw": "Leafan #90 7 Rare 3 3 3 2"
+  },
+  {
+    "slug": "leezpunk",
+    "name": "Leezpunk",
+    "raw": "Leezpunk #73 2 Common 2 1 1"
+  },
+  {
+    "slug": "leezpunk-ignis",
+    "name": "Leezpunk Ignis",
+    "raw": "Leezpunk Ignis #73B 3 Common 2 2 1 1"
+  },
+  {
+    "slug": "lifmunk",
+    "name": "Lifmunk",
+    "raw": "Lifmunk #4 1 Common 1 1 1 1 1"
+  },
+  {
+    "slug": "loomen",
+    "name": "Loomen",
+    "raw": "Loomen #180 5 Rare 4 4 4"
+  },
+  {
+    "slug": "loupmoon",
+    "name": "Loupmoon",
+    "raw": "Loupmoon #56 3 Common 2"
+  },
+  {
+    "slug": "loupmoon-cryst",
+    "name": "Loupmoon Cryst",
+    "raw": "Loupmoon Cryst #56B 3 Common 4 4"
+  },
+  {
+    "slug": "lovander",
+    "name": "Lovander",
+    "raw": "Lovander #69 5 Rare 3 2 3 2"
+  },
+  {
+    "slug": "lullu",
+    "name": "Lullu",
+    "raw": "Lullu #125 4 Common 3 3 2 3"
+  },
+  {
+    "slug": "lunaris",
+    "name": "Lunaris",
+    "raw": "Lunaris #82 6 Rare 4 2 2"
+  },
+  {
+    "slug": "lyleen",
+    "name": "Lyleen",
+    "raw": "Lyleen #186 9 Epic 7 5 6 5"
+  },
+  {
+    "slug": "lyleen-noct",
+    "name": "Lyleen Noct",
+    "raw": "Lyleen Noct #186B 10 Epic 5 6 7"
+  },
+  {
+    "slug": "majex",
+    "name": "Majex",
+    "raw": "Majex #115 5 Rare 4 5 3 2"
+  },
+  {
+    "slug": "mammorest",
+    "name": "Mammorest",
+    "raw": "Mammorest #87 8 Epic 4 4 4"
+  },
+  {
+    "slug": "mammorest-cryst",
+    "name": "Mammorest Cryst",
+    "raw": "Mammorest Cryst #87B 9 Epic 5 4 5"
+  },
+  {
+    "slug": "maraith",
+    "name": "Maraith",
+    "raw": "Maraith #117 6 Rare 4 4"
+  },
+  {
+    "slug": "mau",
+    "name": "Mau",
+    "raw": "Mau #27 1 Common 1 1"
+  },
+  {
+    "slug": "mau-cryst",
+    "name": "Mau Cryst",
+    "raw": "Mau Cryst #27B 2 Common 1 1"
+  },
+  {
+    "slug": "melpaca",
+    "name": "Melpaca",
+    "raw": "Melpaca #20 3 Common 2"
+  },
+  {
+    "slug": "menasting",
+    "name": "Menasting",
+    "raw": "Menasting #99 9 Epic 3 5"
+  },
+  {
+    "slug": "menasting-terra",
+    "name": "Menasting Terra",
+    "raw": "Menasting Terra #99B 10 Epic 3 6"
+  },
+  {
+    "slug": "mimog",
+    "name": "Mimog",
+    "raw": "Mimog #144 7 Rare 1 2"
+  },
+  {
+    "slug": "moldron",
+    "name": "Moldron",
+    "raw": "Moldron #105 7 Rare 5 5"
+  },
+  {
+    "slug": "moldron-cryst",
+    "name": "Moldron Cryst",
+    "raw": "Moldron Cryst #105B 8 Epic 5 5"
+  },
+  {
+    "slug": "mossanda",
+    "name": "Mossanda",
+    "raw": "Mossanda #102 6 Rare 3 2 4 4"
+  },
+  {
+    "slug": "mossanda-lux",
+    "name": "Mossanda Lux",
+    "raw": "Mossanda Lux #102B 7 Rare 4 3 4 4"
+  },
+  {
+    "slug": "mozzarina",
+    "name": "Mozzarina",
+    "raw": "Mozzarina #40 2 Common 2"
+  },
+  {
+    "slug": "muffly",
+    "name": "Muffly",
+    "raw": "Muffly #59 2 Common 2 1"
+  },
+  {
+    "slug": "munchill",
+    "name": "Munchill",
+    "raw": "Munchill #86 3 Common 2 3 1"
+  },
+  {
+    "slug": "mycora",
+    "name": "Mycora",
+    "raw": "Mycora #179 6 Rare 6 4 4 6"
+  },
+  {
+    "slug": "necromus",
+    "name": "Necromus",
+    "raw": "Necromus #199 20 Legendary 6 6"
+  },
+  {
+    "slug": "needoll",
+    "name": "Needoll",
+    "raw": "Needoll #100 2 Common 3 3 1"
+  },
+  {
+    "slug": "needoll-noct",
+    "name": "Needoll Noct",
+    "raw": "Needoll Noct #100B 3 Common 3 3 1"
+  },
+  {
+    "slug": "neptilius",
+    "name": "Neptilius",
+    "raw": "Neptilius #201 20 Legendary 7"
+  },
+  {
+    "slug": "nitemary",
+    "name": "Nitemary",
+    "raw": "Nitemary #148 6 Rare 4 2"
+  },
+  {
+    "slug": "nitemary-botan",
+    "name": "Nitemary Botan",
+    "raw": "Nitemary Botan #148B 7 Rare 3 4 2"
+  },
+  {
+    "slug": "nitewing",
+    "name": "Nitewing",
+    "raw": "Nitewing #51 3 Common 2"
+  },
+  {
+    "slug": "nox",
+    "name": "Nox",
+    "raw": "Nox #24 6 Rare 1"
+  },
+  {
+    "slug": "nyafia",
+    "name": "Nyafia",
+    "raw": "Nyafia #143 4 Common 4 4 2 3"
+  },
+  {
+    "slug": "omascul",
+    "name": "Omascul",
+    "raw": "Omascul #150 4 Common 5"
+  },
+  {
+    "slug": "ophydia",
+    "name": "Ophydia",
+    "raw": "Ophydia #175 9 Epic 5 7"
+  },
+  {
+    "slug": "orserk",
+    "name": "Orserk",
+    "raw": "Orserk #187 9 Epic 8 3 4"
+  },
+  {
+    "slug": "paladius",
+    "name": "Paladius",
+    "raw": "Paladius #198 20 Legendary 6 6"
+  },
+  {
+    "slug": "palumba",
+    "name": "Palumba",
+    "raw": "Palumba #106 6 Rare 4 4 5"
+  },
+  {
+    "slug": "panthalus",
+    "name": "Panthalus",
+    "raw": "Panthalus #203 10 Epic"
+  },
+  {
+    "slug": "pengullet",
+    "name": "Pengullet",
+    "raw": "Pengullet #17 1 Common 1 1 1 1"
+  },
+  {
+    "slug": "pengullet-lux",
+    "name": "Pengullet Lux",
+    "raw": "Pengullet Lux #17B 2 Common 1 2 1 1"
+  },
+  {
+    "slug": "penking",
+    "name": "Penking",
+    "raw": "Penking #18 6 Rare 2 2 3 2 3"
+  },
+  {
+    "slug": "penking-lux",
+    "name": "Penking Lux",
+    "raw": "Penking Lux #18B 7 Rare 2 3 2 3 3"
+  },
+  {
+    "slug": "petallia",
+    "name": "Petallia",
+    "raw": "Petallia #89 8 Epic 4 3 3 4 2"
+  },
+  {
+    "slug": "petallia-ignis",
+    "name": "Petallia Ignis",
+    "raw": "Petallia Ignis #89B 9 Epic 4 3 3 4 2"
+  },
+  {
+    "slug": "pierdon",
+    "name": "Pierdon",
+    "raw": "Pierdon #131 6 Rare 5"
+  },
+  {
+    "slug": "pierdon-cryst",
+    "name": "Pierdon Cryst",
+    "raw": "Pierdon Cryst #131B 7 Rare 5 6"
+  },
+  {
+    "slug": "polapup",
+    "name": "Polapup",
+    "raw": "Polapup #72 5 Rare 3 4"
+  },
+  {
+    "slug": "polapup-terra",
+    "name": "Polapup Terra",
+    "raw": "Polapup Terra #72B 6 Rare 4 4"
+  },
+  {
+    "slug": "prixter",
+    "name": "Prixter",
+    "raw": "Prixter #141 5 Rare 2 4 2"
+  },
+  {
+    "slug": "prixter-lux",
+    "name": "Prixter Lux",
+    "raw": "Prixter Lux #141B 6 Rare 3 2 4 2"
+  },
+  {
+    "slug": "prunelia",
+    "name": "Prunelia",
+    "raw": "Prunelia #147 5 Rare 3 1 2 3 1"
+  },
+  {
+    "slug": "puffolt",
+    "name": "Puffolt",
+    "raw": "Puffolt #62 2 Common 2 1"
+  },
+  {
+    "slug": "pupperai",
+    "name": "Pupperai",
+    "raw": "Pupperai #13 2 Common 1 1 1"
+  },
+  {
+    "slug": "purple-slime",
+    "name": "Purple Slime 3 Common 1",
+    "raw": "Purple Slime 3 Common 1"
+  },
+  {
+    "slug": "pyrin",
+    "name": "Pyrin",
+    "raw": "Pyrin #93 6 Rare 4 2"
+  },
+  {
+    "slug": "pyrin-noct",
+    "name": "Pyrin Noct",
+    "raw": "Pyrin Noct #93B 7 Rare 4 3"
+  },
+  {
+    "slug": "quivern",
+    "name": "Quivern",
+    "raw": "Quivern #124 7 Rare 2 3 4 5"
+  },
+  {
+    "slug": "quivern-botan",
+    "name": "Quivern Botan",
+    "raw": "Quivern Botan #124B 8 Epic 5 2 4 3 4"
+  },
+  {
+    "slug": "ragnahawk",
+    "name": "Ragnahawk",
+    "raw": "Ragnahawk #104 7 Rare 4 5"
+  },
+  {
+    "slug": "rainbow-slime",
+    "name": "Rainbow Slime 4 Common 1",
+    "raw": "Rainbow Slime 4 Common 1"
+  },
+  {
+    "slug": "rayhound",
+    "name": "Rayhound",
+    "raw": "Rayhound #98 5 Rare 4"
+  },
+  {
+    "slug": "rayhound-cryst",
+    "name": "Rayhound Cryst",
+    "raw": "Rayhound Cryst #98B 6 Rare 3"
+  },
+  {
+    "slug": "red-slime",
+    "name": "Red Slime 3 Common 1",
+    "raw": "Red Slime 3 Common 1"
+  },
+  {
+    "slug": "reindrix",
+    "name": "Reindrix",
+    "raw": "Reindrix #101 4 Common 3 3"
+  },
+  {
+    "slug": "relaxaurus",
+    "name": "Relaxaurus",
+    "raw": "Relaxaurus #94 8 Epic 3 3"
+  },
+  {
+    "slug": "relaxaurus-lux",
+    "name": "Relaxaurus Lux",
+    "raw": "Relaxaurus Lux #94B 9 Epic 4 3"
+  },
+  {
+    "slug": "renjishi",
+    "name": "Renjishi",
+    "raw": "Renjishi #183 7 Rare 8 6 5 5"
+  },
+  {
+    "slug": "reptyro",
+    "name": "Reptyro",
+    "raw": "Reptyro #129 6 Rare 5 5"
+  },
+  {
+    "slug": "reptyro-cryst",
+    "name": "Reptyro Cryst",
+    "raw": "Reptyro Cryst #129B 7 Rare 5 5"
+  },
+  {
+    "slug": "ribbuny",
+    "name": "Ribbuny",
+    "raw": "Ribbuny #44 1 Common 1 1 1"
+  },
+  {
+    "slug": "ribbuny-botan",
+    "name": "Ribbuny Botan",
+    "raw": "Ribbuny Botan #44B 1 Common 2 2 2 1"
+  },
+  {
+    "slug": "robinquill",
+    "name": "Robinquill",
+    "raw": "Robinquill #76 5 Rare 2 3 3 2 1 2"
+  },
+  {
+    "slug": "robinquill-terra",
+    "name": "Robinquill Terra",
+    "raw": "Robinquill Terra #76B 6 Rare 3 3 2 2 2"
+  },
+  {
+    "slug": "rooby",
+    "name": "Rooby",
+    "raw": "Rooby #26 2 Common 1 1"
+  },
+  {
+    "slug": "roujay",
+    "name": "Roujay",
+    "raw": "Roujay #177 5 Rare 5 5"
+  },
+  {
+    "slug": "rushoar",
+    "name": "Rushoar",
+    "raw": "Rushoar #28 1 Common 1"
+  },
+  {
+    "slug": "sekhmet",
+    "name": "Sekhmet",
+    "raw": "Sekhmet #140 5 Rare 6 3 2"
+  },
+  {
+    "slug": "selyne",
+    "name": "Selyne",
+    "raw": "Selyne #190 9 Epic 7 6 3"
+  },
+  {
+    "slug": "shadowbeak",
+    "name": "Shadowbeak",
+    "raw": "Shadowbeak #189 10 Epic 2"
+  },
+  {
+    "slug": "shaolong",
+    "name": "Shaolong",
+    "raw": "Shaolong #192 9 Epic 8 5"
+  },
+  {
+    "slug": "shroomer",
+    "name": "Shroomer",
+    "raw": "Shroomer #118 4 Common 3 2 3 2 3"
+  },
+  {
+    "slug": "shroomer-noct",
+    "name": "Shroomer Noct",
+    "raw": "Shroomer Noct #118B 5 Rare 3 3 3 2"
+  },
+  {
+    "slug": "sibelyx",
+    "name": "Sibelyx",
+    "raw": "Sibelyx #116 7 Rare 3 3 3"
+  },
+  {
+    "slug": "sibelyx-primo",
+    "name": "Sibelyx Primo",
+    "raw": "Sibelyx Primo #116B 8 Epic 3 4"
+  },
+  {
+    "slug": "silvance",
+    "name": "Silvance",
+    "raw": "Silvance #193 8 Epic 6 6 4 8 2"
+  },
+  {
+    "slug": "silvegis",
+    "name": "Silvegis",
+    "raw": "Silvegis #160 8 Epic 6"
+  },
+  {
+    "slug": "skutlass",
+    "name": "Skutlass",
+    "raw": "Skutlass #128 5 Rare 4 1 4"
+  },
+  {
+    "slug": "skutlass-ignis",
+    "name": "Skutlass Ignis",
+    "raw": "Skutlass Ignis #128B 5 Rare 3 2 2 3"
+  },
+  {
+    "slug": "slowatt",
+    "name": "Slowatt",
+    "raw": "Slowatt #167 4 Common 3"
+  },
+  {
+    "slug": "smokie",
+    "name": "Smokie",
+    "raw": "Smokie #149 2 Common 2"
+  },
+  {
+    "slug": "smokie-cryst",
+    "name": "Smokie Cryst",
+    "raw": "Smokie Cryst #149B 3 Common 2 2"
+  },
+  {
+    "slug": "snock",
+    "name": "Snock",
+    "raw": "Snock #163 2 Common 4"
+  },
+  {
+    "slug": "snock-lux",
+    "name": "Snock Lux",
+    "raw": "Snock Lux #163B 3 Common 4"
+  },
+  {
+    "slug": "snugloo",
+    "name": "Snugloo",
+    "raw": "Snugloo #133 3 Common 2 3 3 2"
+  },
+  {
+    "slug": "solenne",
+    "name": "Solenne",
+    "raw": "Solenne #182 7 Rare 8 4 2"
+  },
+  {
+    "slug": "solmora",
+    "name": "Solmora",
+    "raw": "Solmora #169 4 Common 4"
+  },
+  {
+    "slug": "solmora-lux",
+    "name": "Solmora Lux",
+    "raw": "Solmora Lux #169B 5 Rare 4 6"
+  },
+  {
+    "slug": "sootseer",
+    "name": "Sootseer",
+    "raw": "Sootseer #135 7 Rare 3 3 2 3 2"
+  },
+  {
+    "slug": "souffline",
+    "name": "Souffline",
+    "raw": "Souffline #164 3 Common 2 2"
+  },
+  {
+    "slug": "sparkit",
+    "name": "Sparkit",
+    "raw": "Sparkit #42 1 Common 1 1 1 1"
+  },
+  {
+    "slug": "splatterina",
+    "name": "Splatterina",
+    "raw": "Splatterina #153 4 Common 6 3 5 2"
+  },
+  {
+    "slug": "starryon",
+    "name": "Starryon",
+    "raw": "Starryon #130 7 Rare 5"
+  },
+  {
+    "slug": "starryon-primo",
+    "name": "Starryon Primo",
+    "raw": "Starryon Primo #130B 8 Epic 7"
+  },
+  {
+    "slug": "surfent",
+    "name": "Surfent",
+    "raw": "Surfent #75 4 Common 3 2"
+  },
+  {
+    "slug": "surfent-terra",
+    "name": "Surfent Terra",
+    "raw": "Surfent Terra #75B 5 Rare 3"
+  },
+  {
+    "slug": "suzaku",
+    "name": "Suzaku",
+    "raw": "Suzaku #122 8 Epic 5"
+  },
+  {
+    "slug": "suzaku-aqua",
+    "name": "Suzaku Aqua",
+    "raw": "Suzaku Aqua #122B 9 Epic 6"
+  },
+  {
+    "slug": "swee",
+    "name": "Swee",
+    "raw": "Swee #35 1 Common 1 1"
+  },
+  {
+    "slug": "sweepa",
+    "name": "Sweepa",
+    "raw": "Sweepa #36 6 Rare 2 3"
+  },
+  {
+    "slug": "tanzee",
+    "name": "Tanzee",
+    "raw": "Tanzee #23 1 Common 1 1 1 1 1"
+  },
+  {
+    "slug": "tanzee-ignis",
+    "name": "Tanzee Ignis",
+    "raw": "Tanzee Ignis #23B 2 Common 1 1 1 1"
+  },
+  {
+    "slug": "tarantriss",
+    "name": "Tarantriss",
+    "raw": "Tarantriss #71 3 Common 3 3 2 2"
+  },
+  {
+    "slug": "teafant",
+    "name": "Teafant",
+    "raw": "Teafant #11 1 Common 1"
+  },
+  {
+    "slug": "tetroise",
+    "name": "Tetroise",
+    "raw": "Tetroise #142 8 Epic 4"
+  },
+  {
+    "slug": "tetroise-primo",
+    "name": "Tetroise Primo",
+    "raw": "Tetroise Primo #142B 8 Epic 6"
+  },
+  {
+    "slug": "tocotoco",
+    "name": "Tocotoco",
+    "raw": "Tocotoco #53 1 Common 1"
+  },
+  {
+    "slug": "tombat",
+    "name": "Tombat",
+    "raw": "Tombat #52 5 Rare 2 3 2"
+  },
+  {
+    "slug": "tropicaw",
+    "name": "Tropicaw",
+    "raw": "Tropicaw #173 5 Rare 5 5"
+  },
+  {
+    "slug": "turtacle",
+    "name": "Turtacle",
+    "raw": "Turtacle #37 3 Common 2 1 1"
+  },
+  {
+    "slug": "turtacle-terra",
+    "name": "Turtacle Terra",
+    "raw": "Turtacle Terra #37B 4 Common 2 3 1"
+  },
+  {
+    "slug": "univolt",
+    "name": "Univolt",
+    "raw": "Univolt #54 5 Rare 3 1"
+  },
+  {
+    "slug": "univolt-cryst",
+    "name": "Univolt Cryst",
+    "raw": "Univolt Cryst #54B 6 Rare 3 6"
+  },
+  {
+    "slug": "vaelet",
+    "name": "Vaelet",
+    "raw": "Vaelet #66 8 Epic 3 3 3 3 2 2"
+  },
+  {
+    "slug": "valentail",
+    "name": "Valentail",
+    "raw": "Valentail #162 2 Common 2"
+  },
+  {
+    "slug": "vanwyrm",
+    "name": "Vanwyrm",
+    "raw": "Vanwyrm #64 5 Rare 2 3"
+  },
+  {
+    "slug": "vanwyrm-cryst",
+    "name": "Vanwyrm Cryst",
+    "raw": "Vanwyrm Cryst #64B 5 Rare 2 3"
+  },
+  {
+    "slug": "venusa",
+    "name": "Venusa",
+    "raw": "Venusa #178 5 Rare 6 6 5 2"
+  },
+  {
+    "slug": "verdash",
+    "name": "Verdash",
+    "raw": "Verdash #152 8 Epic 4 5 5 3 3"
+  },
+  {
+    "slug": "vixy",
+    "name": "Vixy",
+    "raw": "Vixy #6 2 Common 1 1"
+  },
+  {
+    "slug": "warsect",
+    "name": "Warsect",
+    "raw": "Warsect #113 8 Epic 3 3 4 5"
+  },
+  {
+    "slug": "warsect-terra",
+    "name": "Warsect Terra",
+    "raw": "Warsect Terra #113B 9 Epic 2 5 5"
+  },
+  {
+    "slug": "whalaska",
+    "name": "Whalaska",
+    "raw": "Whalaska #151 8 Epic 5 6"
+  },
+  {
+    "slug": "whalaska-ignis",
+    "name": "Whalaska Ignis",
+    "raw": "Whalaska Ignis #151B 8 Epic 5 6"
+  },
+  {
+    "slug": "wispaw",
+    "name": "Wispaw",
+    "raw": "Wispaw #50 5 Rare 2 1 1 1"
+  },
+  {
+    "slug": "wistella",
+    "name": "Wistella",
+    "raw": "Wistella #181 2 Common 6 6 1"
+  },
+  {
+    "slug": "wixen",
+    "name": "Wixen",
+    "raw": "Wixen #78 6 Rare 3 3 2"
+  },
+  {
+    "slug": "wixen-noct",
+    "name": "Wixen Noct",
+    "raw": "Wixen Noct #78B 6 Rare 4 4 2"
+  },
+  {
+    "slug": "woolipop",
+    "name": "Woolipop",
+    "raw": "Woolipop #39 3 Common 1"
+  },
+  {
+    "slug": "woolipop-terra",
+    "name": "Woolipop Terra",
+    "raw": "Woolipop Terra #39B 4 Common 1"
+  },
+  {
+    "slug": "wumpo",
+    "name": "Wumpo",
+    "raw": "Wumpo #134 7 Rare 3 5 5 6"
+  },
+  {
+    "slug": "wumpo-botan",
+    "name": "Wumpo Botan",
+    "raw": "Wumpo Botan #134B 8 Epic 3 3 5 6"
+  },
+  {
+    "slug": "xenogard",
+    "name": "Xenogard",
+    "raw": "Xenogard #146 9 Epic 4"
+  },
+  {
+    "slug": "xenolord",
+    "name": "Xenolord",
+    "raw": "Xenolord #196 8 Epic 2"
+  },
+  {
+    "slug": "xenovader",
+    "name": "Xenovader",
+    "raw": "Xenovader #145 7 Rare 3 2"
+  },
+  {
+    "slug": "yakumo",
+    "name": "Yakumo",
+    "raw": "Yakumo #127 4 Common 2"
+  }
+]
