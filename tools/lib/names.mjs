@@ -21,13 +21,44 @@ let ftCoords = null;
 const TOWER_NAMES = {
   ForestBoss: "Lily & Lyleen Tower",
   GrassBoss: "Zoe & Grizzbolt Tower",
-  ElectricBoss: "Zoe & Grizzbolt Tower",
+  ElectricBoss: "Axel & Orserk Tower",
+  VolcanoBoss: "Axel & Orserk Tower",
   DesertBoss: "Marcus & Faleris Tower",
   DessertBoss: "Marcus & Faleris Tower",
-  VolcanoBoss: "Axel & Orserk Tower",
   SnowBoss: "Victor & Shadowbeak Tower",
   IceBoss: "Victor & Shadowbeak Tower",
+  SakurajimaBoss: "Saya & Selyne Tower",
+  SorajimaBoss: "Azure Covenant Tower",
+  VikingBoss: "Bjorn & Bastagor Tower",
+  KingWhale: "Xenolord Tower",
+  WorldTreeMiddleBoss1: "Rotmist Root Tower",
+  WorldTreeMiddleBoss2: "Shinespore Root Tower",
+  WorldTreeMiddleBoss3: "Forbidden Laboratory Tower",
+  WorldTreeLastBoss: "Within the Seal Tower",
 };
+
+/** Level exports sometimes store BossType as a raw enum ordinal. */
+export const EPAL_BOSS_TYPE_BY_ORDINAL = {
+  7: "VikingBoss",
+  8: "SorajimaBoss",
+  10: "WorldTreeMiddleBoss1",
+  11: "WorldTreeMiddleBoss2",
+  12: "WorldTreeMiddleBoss3",
+  13: "WorldTreeLastBoss",
+};
+
+export function normalizeBossType(bossType) {
+  const raw = String(bossType || "");
+  const key = raw.replace(/^EPalBossType::/, "").replace(/^EPalBossType_/, "");
+  if (EPAL_BOSS_TYPE_BY_ORDINAL[key] != null) {
+    return `EPalBossType::${EPAL_BOSS_TYPE_BY_ORDINAL[key]}`;
+  }
+  if (/^\d+$/.test(key) && EPAL_BOSS_TYPE_BY_ORDINAL[Number(key)]) {
+    return `EPalBossType::${EPAL_BOSS_TYPE_BY_ORDINAL[Number(key)]}`;
+  }
+  if (!key || key === "MAX" || key === "EPalBossType_MAX") return null;
+  return raw.startsWith("EPalBossType::") ? raw : `EPalBossType::${key}`;
+}
 
 const LAYER_LABELS = {
   chest: "Chest",
@@ -160,9 +191,10 @@ export function towerDisplayName(bossType) {
   const key = String(bossType || "")
     .replace(/^EPalBossType::/, "")
     .replace(/^EPalBossType_/, "");
-  if (TOWER_NAMES[key]) return TOWER_NAMES[key];
-  if (!key || key === "MAX" || /^\d+$/.test(key)) return "Syndicate Tower";
-  return `${prettyInternalId(key)} Tower`;
+  const normalized = EPAL_BOSS_TYPE_BY_ORDINAL[key] || EPAL_BOSS_TYPE_BY_ORDINAL[Number(key)] || key;
+  if (TOWER_NAMES[normalized]) return TOWER_NAMES[normalized];
+  if (!normalized || normalized === "MAX" || /^\d+$/.test(normalized)) return "Syndicate Tower";
+  return `${prettyInternalId(normalized)} Tower`;
 }
 
 export function worldToGameReadout(worldX, worldY) {

@@ -36,8 +36,35 @@ interface SidebarProps {
   onRemovePin: (id: string) => void;
   doneCount: number;
   totalVisible: number;
+  /** Total checked markers (all maps / layers), for reset. */
+  checkedTotal: number;
+  onResetProgress: () => void;
   collapsed: boolean;
   onCollapsed: (v: boolean) => void;
+  /** Save sync (Steam world → progress) */
+  saveAccounts: { steamId: string; path: string }[];
+  saveWorlds: {
+    worldId: string;
+    worldName: string | null;
+    hostPlayerName: string | null;
+    hostPlayerLevel: number | null;
+    inGameDay: number | null;
+    hasLevelSav: boolean;
+    hasPlayers: boolean;
+    lastWriteMs: number | null;
+  }[];
+  saveSteamId: string;
+  saveWorldId: string;
+  onSaveSteamId: (id: string) => void;
+  onSaveWorldId: (id: string) => void;
+  onSaveRefresh: () => void;
+  onSaveSync: () => void;
+  saveLoading: boolean;
+  saveSyncing: boolean;
+  saveError: string | null;
+  saveStatus: string | null;
+  /** Xbox Game Pass probe (presence only; sync not implemented). */
+  saveXbox: { path: string; present: boolean; hasContent: boolean } | null;
   children?: React.ReactNode;
 }
 
@@ -236,8 +263,23 @@ export function Sidebar(props: SidebarProps) {
     onRemovePin,
     doneCount,
     totalVisible,
+    checkedTotal,
+    onResetProgress,
     collapsed,
     onCollapsed,
+    saveAccounts,
+    saveWorlds,
+    saveSteamId,
+    saveWorldId,
+    onSaveSteamId,
+    onSaveWorldId,
+    onSaveRefresh,
+    onSaveSync,
+    saveLoading,
+    saveSyncing,
+    saveError,
+    saveStatus,
+    saveXbox,
     children,
   } = props;
 
@@ -332,6 +374,83 @@ export function Sidebar(props: SidebarProps) {
       </section>
 
       <section className="panel">
+        <h2>World save</h2>
+        <p className="hint tight">
+          Read-only sync from Steam saves. Marks Fast Travel (and more when mapped).
+        </p>
+        {saveAccounts.length > 1 && (
+          <label className="field-row">
+            <span>Steam ID</span>
+            <select
+              value={saveSteamId}
+              onChange={(e) => onSaveSteamId(e.target.value)}
+              disabled={saveLoading || saveSyncing}
+            >
+              {saveAccounts.map((a) => (
+                <option key={a.steamId} value={a.steamId}>
+                  {a.steamId}
+                </option>
+              ))}
+            </select>
+          </label>
+        )}
+        <label className="field-row">
+          <span>World</span>
+          <select
+            value={saveWorldId}
+            onChange={(e) => onSaveWorldId(e.target.value)}
+            disabled={saveLoading || saveSyncing || saveWorlds.length === 0}
+          >
+            {saveWorlds.length === 0 && <option value="">No worlds found</option>}
+            {saveWorlds.map((w) => {
+              const label =
+                w.worldName ||
+                `${w.worldId.slice(0, 8)}…${w.hasLevelSav ? "" : " (client)"}`;
+              const meta = [
+                w.hostPlayerName,
+                w.hostPlayerLevel != null ? `Lv${w.hostPlayerLevel}` : null,
+                w.inGameDay != null ? `Day ${w.inGameDay}` : null,
+              ]
+                .filter(Boolean)
+                .join(" · ");
+              return (
+                <option key={w.worldId} value={w.worldId}>
+                  {meta ? `${label} (${meta})` : label}
+                </option>
+              );
+            })}
+          </select>
+        </label>
+        <div className="btn-row">
+          <button
+            type="button"
+            className="btn"
+            onClick={onSaveRefresh}
+            disabled={saveLoading || saveSyncing}
+          >
+            Refresh
+          </button>
+          <button
+            type="button"
+            className="btn primary"
+            onClick={onSaveSync}
+            disabled={!saveWorldId || saveLoading || saveSyncing}
+          >
+            {saveSyncing ? "Syncing…" : "Sync from save"}
+          </button>
+        </div>
+        {saveError && <p className="error">{saveError}</p>}
+        {saveStatus && <p className="hint tight">{saveStatus}</p>}
+        {saveXbox?.present && (
+          <p className="hint tight">
+            Xbox Game Pass folder found
+            {saveXbox.hasContent ? " (has data)" : ""}
+            . Sync for Xbox/WGS is not implemented yet.
+          </p>
+        )}
+      </section>
+
+      <section className="panel">
         <h2>Progress</h2>
         <div className="seg">
           {(["all", "open", "done"] as ProgressFilter[]).map((f) => (
@@ -347,7 +466,29 @@ export function Sidebar(props: SidebarProps) {
         </div>
         <p className="hint">
           Checked (visible): {doneCount}/{totalVisible}
+          {checkedTotal > 0 && checkedTotal !== doneCount
+            ? ` · total ${checkedTotal}`
+            : ""}
         </p>
+        <div className="btn-row">
+          <button
+            type="button"
+            className="btn danger"
+            disabled={checkedTotal === 0}
+            onClick={() => {
+              if (
+                !window.confirm(
+                  `Reset all ${checkedTotal} checked marker${checkedTotal === 1 ? "" : "s"}?`,
+                )
+              ) {
+                return;
+              }
+              onResetProgress();
+            }}
+          >
+            Reset all checks
+          </button>
+        </div>
         <p className="hint tight">
           Markers: 1× click = info, 2× click or double-click = check off.
           <br />

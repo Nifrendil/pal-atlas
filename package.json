@@ -1,7 +1,7 @@
 {
   "name": "pal-atlas",
   "private": true,
-  "version": "0.1.0",
+  "version": "0.2.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -17,6 +17,7 @@
     "import:names": "node tools/build-localization.mjs",
     "build:layer-counts": "node tools/lib/write-layer-counts.mjs",
     "bake:icons": "node tools/bake-layer-icons.mjs",
+    "bake:relic-guids": "node tools/bake-relic-instance-guids.mjs",
     "compress:maps": "node tools/compress-maps.mjs",
     "pack:release": "node tools/pack-release.mjs",
     "release": "npm run tauri build && npm run pack:release"

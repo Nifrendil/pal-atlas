@@ -11,7 +11,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { resolveFastTravelName, towerDisplayName } from "./lib/names.mjs";
+import { resolveFastTravelName, towerDisplayName, normalizeBossType } from "./lib/names.mjs";
 import { writeLayerCounts } from "./lib/write-layer-counts.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -157,8 +157,18 @@ for (const [actor, entry] of byActor) {
   } else if (layerId === "syndicate_tower") {
     const bossType = entry.props.BossType;
     if (typeof bossType === "string") {
-      extra.bossType = bossType;
-      name = towerDisplayName(bossType);
+      const normalized = normalizeBossType(bossType);
+      if (normalized) {
+        extra.bossType = normalized;
+        name = towerDisplayName(normalized);
+      } else {
+        name = towerDisplayName(bossType);
+      }
+    }
+    // KingWhale tower actors may omit BossType in the export.
+    if (!extra.bossType && /KingWhale/i.test(actor)) {
+      extra.bossType = "EPalBossType::KingWhale";
+      name = towerDisplayName(extra.bossType);
     } else {
       name = "Syndicate Tower";
     }

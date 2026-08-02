@@ -15,11 +15,13 @@ dist-ssr
 # Build / release
 src-tauri/target
 release
+Pal-Atlas-*.zip
 
 # Regenerable / local-only import dumps (keep masters under icons-src + localization)
 incoming/pak-exports
 incoming/map-textures
 incoming/datatables
+incoming/save-re
 
 # Local secrets / env
 .env

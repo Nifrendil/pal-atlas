@@ -313,12 +313,21 @@ for (const file of files) {
   if (!Array.isArray(data)) continue;
 
   // Pass 1: HumanName / ActorLabel on NPC spawners (often no RelativeLocation here).
+  // Also capture LevelObjectInstanceId on Relic (and other obtainable) actors.
   for (const obj of data) {
     const props = obj.Properties || {};
+    const selfName = obj.Name || "";
+    const iid = props.LevelObjectInstanceId;
+    if (iid && /Relic/i.test(selfName + (obj.Type || ""))) {
+      const guid = String(iid).replace(/[^0-9a-fA-F]/g, "").toUpperCase();
+      if (guid.length === 32) {
+        const prev = actorMeta.get(selfName) || {};
+        actorMeta.set(selfName, { ...prev, instanceGuid: guid });
+      }
+    }
     const human = props.HumanName?.Key;
     const label = props.ActorLabel;
     if (!human && !label) continue;
-    const selfName = obj.Name || "";
     if (!/MonoNPCSpawner/i.test(selfName) && !/MonoNPCSpawner/i.test(obj.Type || "")) {
       continue;
     }
@@ -390,6 +399,7 @@ for (const [actor, entries] of byActor) {
     z: loc.z,
     ...(notes ? { notes } : {}),
     ...(color ? { color } : {}),
+    ...(meta.instanceGuid ? { instanceGuid: meta.instanceGuid } : {}),
   });
 }
 

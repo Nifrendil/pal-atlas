@@ -6,6 +6,15 @@ import { useProgress } from "./hooks/useProgress";
 import { useUserPins } from "./hooks/useUserPins";
 import { useCalibration } from "./hooks/useCalibration";
 import { useLivePlayer } from "./hooks/useLivePlayer";
+import {
+  mapFastTravelGuidsToPoiIds,
+  mapInstanceGuidsToPoiIds,
+  mapTowerBossFlagsToPoiIds,
+  mapAlphaDefeatFlagsToPoiIds,
+  filterPoiIdsNearAnchors,
+  useSaveSync,
+  type FastTravelGuidEntry,
+} from "./hooks/useSaveSync";
 import { mapToWorld, offsetForAnchor, MAPS, guessMapId } from "./lib/coords";
 import { DEFAULT_ENABLED_LAYERS, LAYER_BY_ID } from "./lib/filterCatalog";
 import { parseJsonAsync } from "./lib/parseJsonWorker";
@@ -49,13 +58,44 @@ function App() {
   const bumpCalib = useCallback(() => setCalibVersion((v) => v + 1), []);
   const { cal, patch, reset } = useCalibration(mapId, bumpCalib);
 
-  const { toggle, isChecked } = useProgress();
+  const { checked, toggle, mergeChecked, clearAll, isChecked } = useProgress();
   const { addPin, removePin, pinsForMap } = useUserPins();
   const {
     position: player,
     error: liveError,
     lastUpdate,
   } = useLivePlayer(liveEnabled);
+  const saveSync = useSaveSync();
+  const [saveStatus, setSaveStatus] = useState<string | null>(null);
+  const [ftGuidCatalog, setFtGuidCatalog] = useState<
+    Record<string, FastTravelGuidEntry>
+  >({});
+  const [relicGuidCatalog, setRelicGuidCatalog] = useState<
+    Record<string, { poiId?: string }>
+  >({});
+
+  useEffect(() => {
+    let cancelled = false;
+    Promise.all([
+      fetch("/data/fast-travel-guids.json").then((r) => (r.ok ? r.json() : {})),
+      fetch("/data/relic-instance-guids.json").then((r) =>
+        r.ok ? r.json() : {},
+      ),
+    ])
+      .then(([ft, relics]) => {
+        if (cancelled) return;
+        setFtGuidCatalog(ft ?? {});
+        setRelicGuidCatalog(relics ?? {});
+      })
+      .catch(() => {
+        if (cancelled) return;
+        setFtGuidCatalog({});
+        setRelicGuidCatalog({});
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
 
   useEffect(() => {
     if (!player || !liveEnabled) return;
@@ -281,6 +321,107 @@ function App() {
     }
   }, []);
 
+  const handleSaveSync = useCallback(async () => {
+    setSaveStatus(null);
+    const result = await saveSync.runSync();
+    if (!result) return;
+
+    const ft = mapFastTravelGuidsToPoiIds(
+      result.fastTravelGuids,
+      ftGuidCatalog,
+      pois,
+    );
+    const unlockedFtPois = pois.filter(
+      (p) => p.layerId === "fast_travel" && ft.poiIds.includes(p.id),
+    );
+
+    const relicMapped = mapInstanceGuidsToPoiIds(
+      result.relicInstanceGuids,
+      pois,
+      "pal_effigy",
+      relicGuidCatalog,
+    );
+    // Only trust collectibles near unlocked Fast Travel (blocks far false positives).
+    const relicFilter = filterPoiIdsNearAnchors(
+      relicMapped,
+      pois,
+      unlockedFtPois,
+    );
+    const relics = relicFilter.kept;
+
+    const noteMapped = mapInstanceGuidsToPoiIds(result.noteIds, pois, "note");
+    const noteFilter = filterPoiIdsNearAnchors(
+      noteMapped,
+      pois,
+      unlockedFtPois,
+    );
+    const notes = noteFilter.kept;
+
+    const towers = mapTowerBossFlagsToPoiIds(result.towerBossFlags, pois);
+    const alphaMapped = mapAlphaDefeatFlagsToPoiIds(
+      result.alphaDefeatFlags ?? [],
+      pois,
+    );
+    const alphaFilter = filterPoiIdsNearAnchors(
+      alphaMapped,
+      pois,
+      unlockedFtPois,
+    );
+    const alphas = alphaFilter.kept;
+
+    const allIds = [
+      ...new Set([...ft.poiIds, ...relics, ...notes, ...towers, ...alphas]),
+    ];
+    const added = mergeChecked(allIds);
+    const relicUnknown = Math.max(
+      0,
+      result.relicInstanceGuids.length - relicMapped.length,
+    );
+    const relicFar = relicFilter.skipped.length;
+    const alphaFar = alphaFilter.skipped.length;
+    const alphaUnknown = Math.max(
+      0,
+      (result.alphaDefeatFlags?.length ?? 0) - alphaMapped.length,
+    );
+
+    const bits = [
+      `FT ${ft.matched}/${result.fastTravelGuids.length}`,
+      result.relicInstanceGuids.length
+        ? `Effigy ${relics.length}/${result.relicInstanceGuids.length}${
+            relicUnknown || relicFar
+              ? ` (${[
+                  relicUnknown ? `${relicUnknown} unknown id` : null,
+                  relicFar ? `${relicFar} outside FT area` : null,
+                ]
+                  .filter(Boolean)
+                  .join(", ")})`
+              : ""
+          }`
+        : null,
+      notes.length ? `Notes ${notes.length}` : null,
+      towers.length ? `Towers ${towers.length}` : null,
+      (result.alphaDefeatFlags?.length ?? 0) > 0
+        ? `Alpha ${alphas.length}/${result.alphaDefeatFlags.length}${
+            alphaUnknown || alphaFar
+              ? ` (${[
+                  alphaUnknown ? `${alphaUnknown} unknown spawner` : null,
+                  alphaFar ? `${alphaFar} outside FT area` : null,
+                ]
+                  .filter(Boolean)
+                  .join(", ")})`
+              : ""
+          }`
+        : null,
+      result.relicPossessNum != null
+        ? `Inventory ${result.relicPossessNum}`
+        : null,
+      `+${added} marked`,
+    ].filter(Boolean);
+    setSaveStatus(
+      `${result.worldName ?? result.worldId.slice(0, 8)}: ${bits.join(" · ")}`,
+    );
+  }, [saveSync, ftGuidCatalog, relicGuidCatalog, pois, mergeChecked]);
+
   return (
     <div className={`app ${sidebarCollapsed ? "sidebar-collapsed" : ""}`}>
       <Sidebar
@@ -303,8 +444,25 @@ function App() {
         onRemovePin={removePin}
         doneCount={doneCount}
         totalVisible={filteredPois.length}
+        checkedTotal={checked.size}
+        onResetProgress={clearAll}
         collapsed={sidebarCollapsed}
         onCollapsed={setCollapsed}
+        saveAccounts={saveSync.accounts}
+        saveWorlds={saveSync.worlds}
+        saveSteamId={saveSync.steamId}
+        saveWorldId={saveSync.worldId}
+        onSaveSteamId={saveSync.selectSteam}
+        onSaveWorldId={saveSync.selectWorld}
+        onSaveRefresh={saveSync.refreshAccounts}
+        onSaveSync={() => {
+          void handleSaveSync();
+        }}
+        saveLoading={saveSync.loading}
+        saveSyncing={saveSync.syncing}
+        saveError={saveSync.error}
+        saveStatus={saveStatus}
+        saveXbox={saveSync.xbox}
       >
         <CalibrationPanel
           mapId={mapId}

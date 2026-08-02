@@ -36,7 +36,11 @@ function zoneWorldRing(zone: SpawnZone): [number, number][] {
 function FitBounds({ cal }: { cal: MapCalibration }) {
   const map = useMap();
   useEffect(() => {
-    map.fitBounds(imageBounds(cal), { padding: [12, 12] });
+    const image = L.latLngBounds(imageBounds(cal));
+    // Slight pad so fitBounds padding still works; viscosity locks free infinity-pan.
+    map.setMaxBounds(image.pad(0.02));
+    map.options.maxBoundsViscosity = 1;
+    map.fitBounds(image, { padding: [12, 12], animate: false });
   }, [map, cal.width, cal.height]);
   return null;
 }
@@ -271,6 +275,7 @@ export function MapView({
   layoutTick = 0,
 }: MapViewProps) {
   const bounds = imageBounds(cal);
+  const maxBounds = L.latLngBounds(bounds).pad(0.02);
   void calibVersion;
   const [activePoiId, setActivePoiId] = useState<string | null>(null);
 
@@ -292,6 +297,8 @@ export function MapView({
         zoom={-2}
         minZoom={-5}
         maxZoom={2}
+        maxBounds={maxBounds}
+        maxBoundsViscosity={1}
         attributionControl={false}
         className="map-root"
         style={{

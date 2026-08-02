@@ -59,6 +59,12 @@ export interface Poi {
   notes?: string;
   /** Optional marker tint (e.g. effigy aura color, or `rainbow`). */
   color?: string;
+  /** Fast travel table id (FTPoint* / WorldTree_*), from import */
+  ftId?: string;
+  /** Save RecordData instance GUID when known (effigies / notes) */
+  instanceGuid?: string;
+  /** Syndicate tower boss enum from import */
+  bossType?: string;
 }
 
 /** Pal spawn area as polygon or circle in Unreal world XY. */

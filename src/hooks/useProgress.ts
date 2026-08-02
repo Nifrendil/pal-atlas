@@ -56,7 +56,37 @@ export function useProgress() {
     [persist],
   );
 
+  const mergeChecked = useCallback(
+    (poiIds: string[]) => {
+      if (poiIds.length === 0) return 0;
+      let added = 0;
+      setChecked((prev) => {
+        const next = new Set(prev);
+        added = 0;
+        for (const id of poiIds) {
+          if (!next.has(id)) {
+            next.add(id);
+            added += 1;
+          }
+        }
+        if (added > 0) void persist(next);
+        return added > 0 ? next : prev;
+      });
+      return added;
+    },
+    [persist],
+  );
+
+  const clearAll = useCallback(() => {
+    setChecked((prev) => {
+      if (prev.size === 0) return prev;
+      const next = new Set<string>();
+      void persist(next);
+      return next;
+    });
+  }, [persist]);
+
   const isChecked = useCallback((poiId: string) => checked.has(poiId), [checked]);
 
-  return { checked, toggle, isChecked, ready };
+  return { checked, toggle, mergeChecked, clearAll, isChecked, ready };
 }

@@ -24,9 +24,15 @@ The optional live position feature reads coordinates from the running Palworld p
 2. Extract and run `Pal Atlas.exe` (or `Start.bat`).
 3. Needs Windows 10/11 with [WebView2](https://developer.microsoft.com/microsoft-edge/webview2/).
 
-### Installer
+No installer: the app is fully portable.
 
-Optional NSIS setup is published alongside releases when built (`Pal Atlas_*_x64-setup.exe`).
+### Verify downloads
+
+After each build, hashes are written to `release/SHA256.txt`. Check with:
+
+```powershell
+Get-FileHash ".\Pal Atlas.exe" -Algorithm SHA256
+```
 
 ## Build from source
 
@@ -49,10 +55,12 @@ npm run tauri dev
 npm run release
 ```
 
-Creates:
+Creates a portable folder at `release/`:
 
-- `release/Pal Atlas/Pal Atlas.exe`
-- `release/installer/` (NSIS setup, if bundled)
+- `Pal Atlas.exe`
+- `Start.bat`
+- `README.txt`
+- `SHA256.txt` / `SHA256SUMS.txt`
 
 ## Project layout
 
@@ -65,6 +73,7 @@ public/icons/        Marker icons
 tools/               Import / bake / release scripts
 docs/                GitHub Pages site
 incoming/            Optional local sources for re-import (not all committed)
+release/             Portable build output (gitignored)
 ```
 
 ## Re-import data (maintainers)
@@ -86,6 +95,7 @@ Rebuild with `npm run release`.
 
 - Progress and pins are stored locally on your PC (Tauri store / local files).
 - Live tracking is Windows-only and only runs when you enable it in the UI.
+- Optional **World save** sync reads Steam saves under `%LOCALAPPDATA%\Pal\Saved\SaveGames` (read-only, never writes game files).
 - No account system; the map itself does not require being online.
 
 ## Website (GitHub Pages)

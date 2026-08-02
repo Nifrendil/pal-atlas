@@ -62223,7 +62223,8 @@
     "y": -682200,
     "z": 23680,
     "notes": "Stat = Mount Sprint Stamina",
-    "color": "#FF6BB5"
+    "color": "#FF6BB5",
+    "instanceGuid": "8AFD78F64DE3EE0FA32CC29CF08A144F"
   },
   {
     "id": "BP_LevelObject_Relic_PinkCat_C_UAID_A036BC07396273C202_1223495020",
@@ -62234,7 +62235,8 @@
     "y": -734890,
     "z": 24399.105,
     "notes": "Stat = Mount Sprint Stamina",
-    "color": "#FF6BB5"
+    "color": "#FF6BB5",
+    "instanceGuid": "DE7FB06344959655F1DB8B92D721E3BA"
   },
   {
     "id": "BP_LevelObject_Relic_PinkCat_C_UAID_A036BC07396273C202_1415057049",
@@ -62245,7 +62247,8 @@
     "y": -627000,
     "z": 18300,
     "notes": "Stat = Mount Sprint Stamina",
-    "color": "#FF6BB5"
+    "color": "#FF6BB5",
+    "instanceGuid": "8050FAF84E82BE1F3AEAC8BA3ED5EA27"
   },
   {
     "id": "BP_LevelObject_Relic_PinkCat_C_UAID_A036BC07396273C202_1692173078",
@@ -62256,7 +62259,8 @@
     "y": -684650,
     "z": 23700,
     "notes": "Stat = Mount Sprint Stamina",
-    "color": "#FF6BB5"
+    "color": "#FF6BB5",
+    "instanceGuid": "F85B89174DA21B1C3466E7955E81BD71"
   },
   {
     "id": "BP_LevelObject_Relic_PinkCat_C_UAID_A036BC07396273C202_1959629105",
@@ -62267,7 +62271,8 @@
     "y": -654580,
     "z": 12920,
     "notes": "Stat = Mount Sprint Stamina",
-    "color": "#FF6BB5"
+    "color": "#FF6BB5",
+    "instanceGuid": "4AE069374FE1BE1882C84EBA1F34DF8B"
   },
   {
     "id": "BP_LevelObject_Relic_PinkCat_C_UAID_A036BC07396274C202_1132091308",
@@ -62278,7 +62283,8 @@
     "y": -626300,
     "z": 18090,
     "notes": "Stat = Mount Sprint Stamina",
-    "color": "#FF6BB5"
+    "color": "#FF6BB5",
+    "instanceGuid": "02AF43A94CA238543A95AEB6BA70A8EF"
   },
   {
     "id": "BP_LevelObject_Relic_PinkCat_C_UAID_A036BC07396274C202_1374324466",
@@ -62289,7 +62295,8 @@
     "y": -609230,
     "z": 23180,
     "notes": "Stat = Mount Sprint Stamina",
-    "color": "#FF6BB5"
+    "color": "#FF6BB5",
+    "instanceGuid": "2DE430864B68D7614DF23695F6AAE9BC"
   },
   {
     "id": "BP_LevelObject_Relic_PinkCat_C_UAID_A036BC07396274C202_1883748697",
@@ -62300,7 +62307,8 @@
     "y": -578520,
     "z": 20440,
     "notes": "Stat = Mount Sprint Stamina",
-    "color": "#FF6BB5"
+    "color": "#FF6BB5",
+    "instanceGuid": "B5B0B91E466D4D58B74F6FA676754DA5"
   },
   {
     "id": "BP_LevelObject_Relic_PinkCat_C_UAID_A036BC07396274C202_2110551952",
@@ -62311,7 +62319,8 @@
     "y": -551830,
     "z": 22170,
     "notes": "Stat = Mount Sprint Stamina",
-    "color": "#FF6BB5"
+    "color": "#FF6BB5",
+    "instanceGuid": "B3602FA34F2F3A09A8D2A1AF895253C5"
   },
   {
     "id": "BP_LevelObject_Relic_PinkCat_C_UAID_A036BC07396275C202_1216951381",
@@ -62322,7 +62331,8 @@
     "y": -588460,
     "z": 29080,
     "notes": "Stat = Mount Sprint Stamina",
-    "color": "#FF6BB5"
+    "color": "#FF6BB5",
+    "instanceGuid": "81138D074970CDF0995EC5AAAEAA2B53"
   },
   {
     "id": "BP_LevelObject_Relic_PinkCat_C_UAID_A036BC07396275C202_1460500636",
@@ -62333,7 +62343,8 @@
     "y": -567400,
     "z": 30530,
     "notes": "Stat = Mount Sprint Stamina",
-    "color": "#FF6BB5"
+    "color": "#FF6BB5",
+    "instanceGuid": "EC03C1284556F4B3FEA106AAE359042E"
   },
   {
     "id": "BP_LevelObject_Relic_PinkCat_C_UAID_A036BC07396277C202_1299293146",
@@ -62344,7 +62355,8 @@
     "y": -673611.75,
     "z": 27467.803,
     "notes": "Stat = Mount Sprint Stamina",
-    "color": "#FF6BB5"
+    "color": "#FF6BB5",
+    "instanceGuid": "8F458616455579EDECE13294B3BF9334"
   },
   {
     "id": "BP_LevelObject_Relic_PinkCat_C_UAID_A036BC07396278C202_1410294575",
@@ -62355,7 +62367,8 @@
     "y": -667780,
     "z": 16640,
     "notes": "Stat = Mount Sprint Stamina",
-    "color": "#FF6BB5"
+    "color": "#FF6BB5",
+    "instanceGuid": "A4482C2E4A353DD3C8339D950781FCB5"
   },
   {
     "id": "BP_LevelObject_Relic_PinkCat_C_UAID_A036BC0739627AC202_2018950225",
@@ -62366,7 +62379,8 @@
     "y": -594820,
     "z": 14520,
     "notes": "Stat = Mount Sprint Stamina",
-    "color": "#FF6BB5"
+    "color": "#FF6BB5",
+    "instanceGuid": "C43FD5DA46EB488FA540A3B1A671377A"
   },
   {
     "id": "BP_LevelObject_Relic_PinkCat_C_UAID_A036BC0739628CC102_1570783337",
@@ -62377,7 +62391,8 @@
     "y": -509510,
     "z": 44390,
     "notes": "Stat = Mount Sprint Stamina",
-    "color": "#FF6BB5"
+    "color": "#FF6BB5",
+    "instanceGuid": "065326544F0F759E8B4F73AAFC51D320"
   },
   {
     "id": "BP_LevelObject_Relic_PinkCat_C_UAID_A036BC0739628DC102_1277148848",
@@ -62388,7 +62403,8 @@
     "y": -581270,
     "z": 21200,
     "notes": "Stat = Mount Sprint Stamina",
-    "color": "#FF6BB5"
+    "color": "#FF6BB5",
+    "instanceGuid": "27B2044E4DECA02FF793A19592783949"
   },
   {
     "id": "BP_LevelObject_Relic_PinkCat_C_UAID_A036BC0739628DC102_2004114905",
@@ -62399,7 +62415,8 @@
     "y": -594760,
     "z": 16490,
     "notes": "Stat = Mount Sprint Stamina",
-    "color": "#FF6BB5"
+    "color": "#FF6BB5",
+    "instanceGuid": "ED9336044B9061AFFD5784AB307D995F"
   },
   {
     "id": "BP_LevelObject_Relic_PinkCat_C_UAID_A036BC0739628EC102_2100249362",
@@ -62410,7 +62427,8 @@
     "y": -602090,
     "z": 31950,
     "notes": "Stat = Mount Sprint Stamina",
-    "color": "#FF6BB5"
+    "color": "#FF6BB5",
+    "instanceGuid": "CD4C02AB44171188A552CDB5AE6209F3"
   },
   {
     "id": "BP_LevelObject_Relic_PinkCat_C_UAID_A036BC0739628FC102_1533937106",
@@ -62421,7 +62439,8 @@
     "y": -596380,
     "z": 18290,
     "notes": "Stat = Mount Sprint Stamina",
-    "color": "#FF6BB5"
+    "color": "#FF6BB5",
+    "instanceGuid": "ED828F1B4784F83546088C959C05A069"
   },
   {
     "id": "BP_LevelObject_Relic_PinkCat_C_UAID_A036BC07396292C102_1729452713",
@@ -62432,7 +62451,8 @@
     "y": -623630,
     "z": 11850,
     "notes": "Stat = Mount Sprint Stamina",
-    "color": "#FF6BB5"
+    "color": "#FF6BB5",
+    "instanceGuid": "37951C794E86A97ACBA55C83DD816D28"
   },
   {
     "id": "BP_LevelObject_Relic_PinkCat_C_UAID_A036BC07396293C102_1280147247",
@@ -62443,7 +62463,8 @@
     "y": -675760,
     "z": 21470,
     "notes": "Stat = Mount Sprint Stamina",
-    "color": "#FF6BB5"
+    "color": "#FF6BB5",
+    "instanceGuid": "198F8B5A4DAE4871FD77159B02F039E6"
   },
   {
     "id": "BP_LevelObject_Relic_PinkCat_C_UAID_A036BC07396294C102_1220304489",
@@ -62454,7 +62475,8 @@
     "y": -727990,
     "z": 23150,
     "notes": "Stat = Mount Sprint Stamina",
-    "color": "#FF6BB5"
+    "color": "#FF6BB5",
+    "instanceGuid": "E937F3FD4EAAA1F3410D80B5642000E4"
   },
   {
     "id": "BP_LevelObject_Relic_PinkCat_C_UAID_A036BC07396294C102_1648329538",
@@ -62465,7 +62487,8 @@
     "y": -739140,
     "z": 26590,
     "notes": "Stat = Mount Sprint Stamina",
-    "color": "#FF6BB5"
+    "color": "#FF6BB5",
+    "instanceGuid": "3621201A4893F01C9A6478B5DEB9AD37"
   },
   {
     "id": "BP_LevelObject_Relic_PinkCat_C_UAID_A036BC07396294C102_2027171567",
@@ -62476,7 +62499,8 @@
     "y": -745540,
     "z": 20626.611,
     "notes": "Stat = Mount Sprint Stamina",
-    "color": "#FF6BB5"
+    "color": "#FF6BB5",
+    "instanceGuid": "2C7DCADA45814AE63CCE09AC7EDD38DE"
   },
   {
     "id": "BP_LevelObject_Relic_PinkCat_C_UAID_A036BC0739629AC102_1610991134",
@@ -62487,7 +62511,8 @@
     "y": -713800,
     "z": 27835.947,
     "notes": "Stat = Mount Sprint Stamina",
-    "color": "#FF6BB5"
+    "color": "#FF6BB5",
+    "instanceGuid": "EF0F4E8442F209EF9627CB8ADF551270"
   },
   {
     "id": "BP_LevelObject_Relic_PinkCat_C_UAID_A036BC0739629AC102_2088435191",
@@ -62498,7 +62523,8 @@
     "y": -718530,
     "z": 40240,
     "notes": "Stat = Mount Sprint Stamina",
-    "color": "#FF6BB5"
+    "color": "#FF6BB5",
+    "instanceGuid": "077DB4C045F1AD79A50C38959D401337"
   },
   {
     "id": "BP_LevelObject_Relic_PinkCat_C_UAID_A036BC0739629BC102_1196033396",
@@ -62509,7 +62535,8 @@
     "y": -746550,
     "z": 15879.315,
     "notes": "Stat = Mount Sprint Stamina",
-    "color": "#FF6BB5"
+    "color": "#FF6BB5",
+    "instanceGuid": "9CDDF78F4DD4EBC66F4E1E9643E6495A"
   },
   {
     "id": "BP_LevelObject_Relic_PinkCat_C_UAID_A036BC0739629BC102_1445874425",
@@ -62520,7 +62547,8 @@
     "y": -730290,
     "z": 24047.129,
     "notes": "Stat = Mount Sprint Stamina",
-    "color": "#FF6BB5"
+    "color": "#FF6BB5",
+    "instanceGuid": "D170338E40E76E9424252E80A650FE0E"
   },
   {
     "id": "BP_LevelObject_Relic_PinkCat_C_UAID_A036BC0739629BC102_1814079456",
@@ -62531,7 +62559,8 @@
     "y": -737510,
     "z": 19840,
     "notes": "Stat = Mount Sprint Stamina",
-    "color": "#FF6BB5"
+    "color": "#FF6BB5",
+    "instanceGuid": "7E0B8F4C4042C4AF6F2BF3B5252798F5"
   },
   {
     "id": "BP_LevelObject_Relic_PinkCat_C_UAID_A036BC0739629BC102_2046396485",
@@ -62542,7 +62571,8 @@
     "y": -729750,
     "z": 7500,
     "notes": "Stat = Mount Sprint Stamina",
-    "color": "#FF6BB5"
+    "color": "#FF6BB5",
+    "instanceGuid": "AC11511749840668F167998F57F9CF79"
   },
   {
     "id": "BP_LevelObject_Relic_NegativeKoala_C_UAID_A036BC073962DCC202_1242694852",
@@ -62553,7 +62583,8 @@
     "y": 50060,
     "z": 51082,
     "notes": "Stat = Status Resistance",
-    "color": "#C77BFF"
+    "color": "#C77BFF",
+    "instanceGuid": "77036F7840E3CF7491FA3681B0E3D47E"
   },
   {
     "id": "BP_LevelObject_Relic_NegativeKoala_C_UAID_A036BC073962DCC202_1487370462",
@@ -62564,7 +62595,8 @@
     "y": 62770,
     "z": 46875,
     "notes": "Stat = Status Resistance",
-    "color": "#C77BFF"
+    "color": "#C77BFF",
+    "instanceGuid": "0AB95D904B0114AF3080BBACD7877192"
   },
   {
     "id": "BP_LevelObject_Relic_NegativeKoala_C_UAID_A036BC073962DCC202_1525909463",
@@ -62575,7 +62607,8 @@
     "y": 56120,
     "z": 47350,
     "notes": "Stat = Status Resistance",
-    "color": "#C77BFF"
+    "color": "#C77BFF",
+    "instanceGuid": "AD6F4C8E4D257C7ED4608AB2F6CA8BF1"
   },
   {
     "id": "BP_LevelObject_Relic_NegativeKoala_C_UAID_A036BC073962DCC202_1621222464",
@@ -62586,7 +62619,8 @@
     "y": 41850,
     "z": 50380,
     "notes": "Stat = Status Resistance",
-    "color": "#C77BFF"
+    "color": "#C77BFF",
+    "instanceGuid": "600B61B04057D1B55442AB89E6499502"
   },
   {
     "id": "BP_LevelObject_Relic_NegativeKoala_C_UAID_A036BC073962DCC202_1666297465",
@@ -62597,7 +62631,8 @@
     "y": 22380,
     "z": 43660,
     "notes": "Stat = Status Resistance",
-    "color": "#C77BFF"
+    "color": "#C77BFF",
+    "instanceGuid": "BC93D4C94691FCC415BA7FB88AB7EF7E"
   },
   {
     "id": "BP_LevelObject_Relic_NegativeKoala_C_UAID_A036BC073962DCC202_1963752466",
@@ -62608,7 +62643,8 @@
     "y": 5090,
     "z": 42455,
     "notes": "Stat = Status Resistance",
-    "color": "#C77BFF"
+    "color": "#C77BFF",
+    "instanceGuid": "7D3CF5BF4FF77D0868278693EE0419A7"
   },
   {
     "id": "BP_LevelObject_Relic_NegativeKoala_C_UAID_A036BC073962DCC202_2047358467",
@@ -62619,7 +62655,8 @@
     "y": -2350,
     "z": 38290,
     "notes": "Stat = Status Resistance",
-    "color": "#C77BFF"
+    "color": "#C77BFF",
+    "instanceGuid": "5A1C5AAC4CE7509B66A8BFBF8672731F"
   },
   {
     "id": "BP_LevelObject_Relic_NegativeKoala_C_UAID_A036BC073962DDC202_1117234644",
@@ -62630,7 +62667,8 @@
     "y": -19220,
     "z": 39260,
     "notes": "Stat = Status Resistance",
-    "color": "#C77BFF"
+    "color": "#C77BFF",
+    "instanceGuid": "85EE559A4C3806FB292BD488055327CE"
   },
   {
     "id": "BP_LevelObject_Relic_NegativeKoala_C_UAID_A036BC073962DDC202_1205681645",
@@ -62641,7 +62679,8 @@
     "y": -32440,
     "z": 47780,
     "notes": "Stat = Status Resistance",
-    "color": "#C77BFF"
+    "color": "#C77BFF",
+    "instanceGuid": "5AC086654E0956BDEFB3FE9251CA7429"
   },
   {
     "id": "BP_LevelObject_Relic_NegativeKoala_C_UAID_A036BC073962DDC202_1287558646",
@@ -62652,7 +62691,8 @@
     "y": -22400,
     "z": 37795,
     "notes": "Stat = Status Resistance",
-    "color": "#C77BFF"
+    "color": "#C77BFF",
+    "instanceGuid": "02B78ABD4D73CE8403312380DC5D3A08"
   },
   {
     "id": "BP_LevelObject_Relic_NegativeKoala_C_UAID_A036BC073962DDC202_1494492647",
@@ -62663,7 +62703,8 @@
     "y": -8810,
     "z": 49355,
     "notes": "Stat = Status Resistance",
-    "color": "#C77BFF"
+    "color": "#C77BFF",
+    "instanceGuid": "88F0B95F412950EE61CEEAB6411CB8D1"
   },
   {
     "id": "BP_LevelObject_Relic_NegativeKoala_C_UAID_A036BC073962DDC202_1713578648",
@@ -62674,7 +62715,8 @@
     "y": -48800,
     "z": 46850,
     "notes": "Stat = Status Resistance",
-    "color": "#C77BFF"
+    "color": "#C77BFF",
+    "instanceGuid": "B2AC7F584D263BDDD1BFF5AA1433CC9D"
   },
   {
     "id": "BP_LevelObject_Relic_NegativeKoala_C_UAID_A036BC073962DEC202_1223934446",
@@ -62685,7 +62727,8 @@
     "y": -78770,
     "z": 43030,
     "notes": "Stat = Status Resistance",
-    "color": "#C77BFF"
+    "color": "#C77BFF",
+    "instanceGuid": "4C05E4D14A5D9493F184938FEC8DAE0B"
   },
   {
     "id": "BP_LevelObject_Relic_NegativeKoala_C_UAID_A036BC073962DEC202_1292190447",
@@ -62696,7 +62739,8 @@
     "y": -96960,
     "z": 49730,
     "notes": "Stat = Status Resistance",
-    "color": "#C77BFF"
+    "color": "#C77BFF",
+    "instanceGuid": "CEF5FDA743217E26AF996DB991F95A4A"
   },
   {
     "id": "BP_LevelObject_Relic_NegativeKoala_C_UAID_A036BC073962DEC202_1325861448",
@@ -62707,7 +62751,8 @@
     "y": -109978,
     "z": 55325,
     "notes": "Stat = Status Resistance",
-    "color": "#C77BFF"
+    "color": "#C77BFF",
+    "instanceGuid": "0601D9B648D547A6B127D998DDADF026"
   },
   {
     "id": "BP_LevelObject_Relic_NegativeKoala_C_UAID_A036BC073962DEC202_1533514449",
@@ -62718,7 +62763,8 @@
     "y": -107900,
     "z": 49025,
     "notes": "Stat = Status Resistance",
-    "color": "#C77BFF"
+    "color": "#C77BFF",
+    "instanceGuid": "B89906D04B24E78D995F22AC92521647"
   },
   {
     "id": "BP_LevelObject_Relic_NegativeKoala_C_UAID_A036BC073962DEC202_1580836450",
@@ -62729,7 +62775,8 @@
     "y": -102582.99,
     "z": 54830.26,
     "notes": "Stat = Status Resistance",
-    "color": "#C77BFF"
+    "color": "#C77BFF",
+    "instanceGuid": "BC657573438DF164C8F61C883E233D5F"
   },
   {
     "id": "BP_LevelObject_Relic_NegativeKoala_C_UAID_A036BC073962DEC202_1633568451",
@@ -62740,7 +62787,8 @@
     "y": -92910,
     "z": 48220,
     "notes": "Stat = Status Resistance",
-    "color": "#C77BFF"
+    "color": "#C77BFF",
+    "instanceGuid": "0EE0DA3D45057D1D4AC1579BABAB07E6"
   },
   {
     "id": "BP_LevelObject_Relic_NegativeKoala_C_UAID_A036BC073962DEC202_1800558452",
@@ -62751,7 +62799,8 @@
     "y": -82057.9,
     "z": 46207,
     "notes": "Stat = Status Resistance",
-    "color": "#C77BFF"
+    "color": "#C77BFF",
+    "instanceGuid": "3BA4ED4149BBC946404C7DA4BE528E6A"
   },
   {
     "id": "BP_LevelObject_Relic_NegativeKoala_C_UAID_A036BC073962DEC202_1874805453",
@@ -62762,7 +62811,8 @@
     "y": -64560,
     "z": 28900,
     "notes": "Stat = Status Resistance",
-    "color": "#C77BFF"
+    "color": "#C77BFF",
+    "instanceGuid": "D5668B56464412953B46188B055120F4"
   },
   {
     "id": "BP_LevelObject_Relic_NegativeKoala_C_UAID_A036BC073962DEC202_2057566454",
@@ -62773,7 +62823,8 @@
     "y": -55950,
     "z": 29480,
     "notes": "Stat = Status Resistance",
-    "color": "#C77BFF"
+    "color": "#C77BFF",
+    "instanceGuid": "F5B8F2904363D32224AB06B7CEAAA859"
   },
   {
     "id": "BP_LevelObject_Relic_NegativeKoala_C_UAID_A036BC073962DEC202_2088012455",
@@ -62784,7 +62835,8 @@
     "y": -34190,
     "z": 30290,
     "notes": "Stat = Status Resistance",
-    "color": "#C77BFF"
+    "color": "#C77BFF",
+    "instanceGuid": "3CC54EE94CDBA7071ECC5FA31FE1C67E"
   },
   {
     "id": "BP_LevelObject_Relic_NegativeKoala_C_UAID_A036BC073962DFC202_1090134632",
@@ -62795,7 +62847,8 @@
     "y": -26060,
     "z": 28860,
     "notes": "Stat = Status Resistance",
-    "color": "#C77BFF"
+    "color": "#C77BFF",
+    "instanceGuid": "677502114E722F46D7666BB897355A45"
   },
   {
     "id": "BP_LevelObject_Relic_NegativeKoala_C_UAID_A036BC073962DFC202_1225528633",
@@ -62806,7 +62859,8 @@
     "y": 5168,
     "z": 43249,
     "notes": "Stat = Status Resistance",
-    "color": "#C77BFF"
+    "color": "#C77BFF",
+    "instanceGuid": "00457007467EB67682B01C803F05D60F"
   },
   {
     "id": "BP_LevelObject_Relic_NegativeKoala_C_UAID_A036BC073962DFC202_1277385634",
@@ -62817,7 +62871,8 @@
     "y": -1770,
     "z": 42250,
     "notes": "Stat = Status Resistance",
-    "color": "#C77BFF"
+    "color": "#C77BFF",
+    "instanceGuid": "D583232C4570323172BE9ABD43658A4F"
   },
   {
     "id": "BP_LevelObject_Relic_NegativeKoala_C_UAID_A036BC073962DFC202_1352235635",
@@ -62828,7 +62883,8 @@
     "y": 41610,
     "z": 43460,
     "notes": "Stat = Status Resistance",
-    "color": "#C77BFF"
+    "color": "#C77BFF",
+    "instanceGuid": "CF9A0804478698E22C89C38DA792EECA"
   },
   {
     "id": "BP_LevelObject_Relic_NegativeKoala_C_UAID_A036BC073962DFC202_1407465636",
@@ -62839,7 +62895,8 @@
     "y": 46200,
     "z": 46610,
     "notes": "Stat = Status Resistance",
-    "color": "#C77BFF"
+    "color": "#C77BFF",
+    "instanceGuid": "8D1596D04C7BE0B7FD432CA56ABBADF9"
   },
   {
     "id": "BP_LevelObject_Relic_NegativeKoala_C_UAID_A036BC073962DFC202_1485322637",
@@ -62850,7 +62907,8 @@
     "y": 8200,
     "z": 40548,
     "notes": "Stat = Status Resistance",
-    "color": "#C77BFF"
+    "color": "#C77BFF",
+    "instanceGuid": "63D60306458A491003F0719143172E5C"
   },
   {
     "id": "BP_LevelObject_Relic_NegativeKoala_C_UAID_A036BC073962DFC202_1905966638",
@@ -62861,7 +62919,8 @@
     "y": -3440,
     "z": 39260,
     "notes": "Stat = Status Resistance",
-    "color": "#C77BFF"
+    "color": "#C77BFF",
+    "instanceGuid": "DD2CEEE44CFCB77C8D296A9F9E0EEBAF"
   },
   {
     "id": "BP_LevelObject_Relic_NegativeKoala_C_UAID_A036BC073962DFC202_2000049639",
@@ -62872,7 +62931,8 @@
     "y": -74016.04,
     "z": 58129.473,
     "notes": "Stat = Status Resistance",
-    "color": "#C77BFF"
+    "color": "#C77BFF",
+    "instanceGuid": "68FA589346D6CA6FD1C498B9C3DE2992"
   },
   {
     "id": "BP_LevelObject_Relic_LeafMomonga_C_UAID_A036BC073962E4C002_1241022810",
@@ -62883,7 +62943,8 @@
     "y": 4620,
     "z": -1691,
     "notes": "Stat = Gliding",
-    "color": "#E09945"
+    "color": "#E09945",
+    "instanceGuid": "D4CFD08B4BF70C8F9A0C968B63BB0EEB"
   },
   {
     "id": "BP_LevelObject_Relic_LeafMomonga_C_UAID_A036BC073962E4C002_1331559811",
@@ -62894,7 +62955,8 @@
     "y": -6190,
     "z": -1770,
     "notes": "Stat = Gliding",
-    "color": "#E09945"
+    "color": "#E09945",
+    "instanceGuid": "D761573D47EF8715185A4EAA7C5516E7"
   },
   {
     "id": "BP_LevelObject_Relic_LeafMomonga_C_UAID_A036BC073962E4C002_1982863250",
@@ -62905,7 +62967,8 @@
     "y": -11450,
     "z": -1170,
     "notes": "Stat = Gliding",
-    "color": "#E09945"
+    "color": "#E09945",
+    "instanceGuid": "A001F0EB4ECCB02C21E7C8AE207671B5"
   },
   {
     "id": "BP_LevelObject_Relic_LeafMomonga_C_UAID_A036BC073962E4C002_2029846251",
@@ -62916,7 +62979,8 @@
     "y": -17190,
     "z": -1710,
     "notes": "Stat = Gliding",
-    "color": "#E09945"
+    "color": "#E09945",
+    "instanceGuid": "0ACD187A471A98E6176CB1BFA87A6697"
   },
   {
     "id": "BP_LevelObject_Relic_LeafMomonga_C_UAID_A036BC073962E4C002_2140069252",
@@ -62927,7 +62991,8 @@
     "y": -19460,
     "z": -1747,
     "notes": "Stat = Gliding",
-    "color": "#E09945"
+    "color": "#E09945",
+    "instanceGuid": "77D091714EF84E5574FF6D9822133B36"
   },
   {
     "id": "BP_LevelObject_Relic_LeafMomonga_C_UAID_A036BC073962E5C002_1112394429",
@@ -62938,7 +63003,8 @@
     "y": -27950,
     "z": -1577,
     "notes": "Stat = Gliding",
-    "color": "#E09945"
+    "color": "#E09945",
+    "instanceGuid": "F548605E47658298D821EFB342E672EC"
   },
   {
     "id": "BP_LevelObject_Relic_LeafMomonga_C_UAID_A036BC073962E6C002_1263986194",
@@ -62949,7 +63015,8 @@
     "y": -47200,
     "z": -1783,
     "notes": "Stat = Gliding",
-    "color": "#E09945"
+    "color": "#E09945",
+    "instanceGuid": "D274983D40AA45F0D7BF7A85E4933BBF"
   },
   {
     "id": "BP_LevelObject_Relic_LeafMomonga_C_UAID_A036BC073962E6C002_1378132195",
@@ -62960,7 +63027,8 @@
     "y": -68220,
     "z": -960,
     "notes": "Stat = Gliding",
-    "color": "#E09945"
+    "color": "#E09945",
+    "instanceGuid": "6E9DA1D94E1F502D90E8419132CE00C9"
   },
   {
     "id": "BP_LevelObject_Relic_LeafMomonga_C_UAID_A036BC073962E6C002_1496313196",
@@ -62971,7 +63039,8 @@
     "y": -96090,
     "z": -2070,
     "notes": "Stat = Gliding",
-    "color": "#E09945"
+    "color": "#E09945",
+    "instanceGuid": "343EF98D40FF15E40DD4CCACC96343A9"
   },
   {
     "id": "BP_LevelObject_Relic_LeafMomonga_C_UAID_A036BC073962E6C002_1547045197",
@@ -62982,7 +63051,8 @@
     "y": -82160,
     "z": -2050,
     "notes": "Stat = Gliding",
-    "color": "#E09945"
+    "color": "#E09945",
+    "instanceGuid": "3F5A1D384A30BA5AC6CF52A4ECCAF1D4"
   },
   {
     "id": "BP_LevelObject_Relic_LeafMomonga_C_UAID_A036BC073962E6C002_1638033198",
@@ -62993,7 +63063,8 @@
     "y": -87750,
     "z": 147,
     "notes": "Stat = Gliding",
-    "color": "#E09945"
+    "color": "#E09945",
+    "instanceGuid": "9EA2C4664606625B152E5AB5361F1BE6"
   },
   {
     "id": "BP_LevelObject_Relic_LeafMomonga_C_UAID_A036BC073962E6C002_1680956199",
@@ -63004,7 +63075,8 @@
     "y": -109990,
     "z": -1120,
     "notes": "Stat = Gliding",
-    "color": "#E09945"
+    "color": "#E09945",
+    "instanceGuid": "04707DE846F38C0E9E7BCCAFA9AC9261"
   },
   {
     "id": "BP_LevelObject_Relic_LeafMomonga_C_UAID_A036BC073962E8C002_1117582118",
@@ -63015,7 +63087,8 @@
     "y": -132870,
     "z": -1937,
     "notes": "Stat = Gliding",
-    "color": "#E09945"
+    "color": "#E09945",
+    "instanceGuid": "F1A8B51C439AC856E60D16B7D5616339"
   },
   {
     "id": "BP_LevelObject_Relic_LeafMomonga_C_UAID_A036BC073962E8C002_1170229119",
@@ -63026,7 +63099,8 @@
     "y": -135290,
     "z": -1900,
     "notes": "Stat = Gliding",
-    "color": "#E09945"
+    "color": "#E09945",
+    "instanceGuid": "3328B8C0499212D833C316B3210B3A87"
   },
   {
     "id": "BP_LevelObject_Relic_LeafMomonga_C_UAID_A036BC073962E8C002_1212073120",
@@ -63037,7 +63111,8 @@
     "y": -160450,
     "z": -1470,
     "notes": "Stat = Gliding",
-    "color": "#E09945"
+    "color": "#E09945",
+    "instanceGuid": "E2993A454694F6F1116D599D74829D9D"
   },
   {
     "id": "BP_LevelObject_Relic_LeafMomonga_C_UAID_A036BC073962E8C002_1310669121",
@@ -63048,7 +63123,8 @@
     "y": -166540,
     "z": 1290,
     "notes": "Stat = Gliding",
-    "color": "#E09945"
+    "color": "#E09945",
+    "instanceGuid": "50AFB874425DEB2736483498A47342C1"
   },
   {
     "id": "BP_LevelObject_Relic_LeafMomonga_C_UAID_A036BC073962EBC002_1147946735",
@@ -63059,7 +63135,8 @@
     "y": -164200,
     "z": -1915,
     "notes": "Stat = Gliding",
-    "color": "#E09945"
+    "color": "#E09945",
+    "instanceGuid": "03FBB5A245425AC390F331ABF38B53D6"
   },
   {
     "id": "BP_LevelObject_Relic_LeafMomonga_C_UAID_A036BC073962EBC002_1425891271",
@@ -63070,7 +63147,8 @@
     "y": -86950,
     "z": -1820,
     "notes": "Stat = Gliding",
-    "color": "#E09945"
+    "color": "#E09945",
+    "instanceGuid": "DE9700F4486E864099AC32843CF30545"
   },
   {
     "id": "BP_LevelObject_Relic_LeafMomonga_C_UAID_A036BC073962EBC002_1960423744",
@@ -63081,7 +63159,8 @@
     "y": -124110,
     "z": 1800,
     "notes": "Stat = Gliding",
-    "color": "#E09945"
+    "color": "#E09945",
+    "instanceGuid": "B134272240DB1ABD46F9F89819768A60"
   },
   {
     "id": "BP_LevelObject_Relic_LeafMomonga_C_UAID_A036BC073962ECC002_1598129962",
@@ -63092,7 +63171,8 @@
     "y": -69910,
     "z": 956,
     "notes": "Stat = Gliding",
-    "color": "#E09945"
+    "color": "#E09945",
+    "instanceGuid": "FC945A764F185C344D80E8B1651010B5"
   },
   {
     "id": "BP_LevelObject_Relic_LeafMomonga_C_UAID_A036BC073962EDC002_1477663104",
@@ -63103,7 +63183,8 @@
     "y": -109580,
     "z": 2967,
     "notes": "Stat = Gliding",
-    "color": "#E09945"
+    "color": "#E09945",
+    "instanceGuid": "D2F62D2044B6ED23F0716AB7D7B1229A"
   },
   {
     "id": "BP_LevelObject_Relic_LeafMomonga_C_UAID_A036BC073962EFC002_1164922208",
@@ -63114,7 +63195,8 @@
     "y": -79040,
     "z": 180,
     "notes": "Stat = Gliding",
-    "color": "#E09945"
+    "color": "#E09945",
+    "instanceGuid": "8987C41241A34D905E1C739F155DA6B3"
   },
   {
     "id": "BP_LevelObject_Relic_LeafMomonga_C_UAID_A036BC073962F0C002_1624285860",
@@ -63125,7 +63207,8 @@
     "y": -130330,
     "z": 3310,
     "notes": "Stat = Gliding",
-    "color": "#E09945"
+    "color": "#E09945",
+    "instanceGuid": "7EFC4C6043F6395176DC259A22FE333B"
   },
   {
     "id": "BP_LevelObject_Relic_LeafMomonga_C_UAID_A036BC073962F3C002_1786763374",
@@ -63136,7 +63219,8 @@
     "y": -109230,
     "z": -1582,
     "notes": "Stat = Gliding",
-    "color": "#E09945"
+    "color": "#E09945",
+    "instanceGuid": "9198EC04474F00F88726329A4BADA694"
   },
   {
     "id": "BP_LevelObject_Relic_LeafMomonga_C_UAID_A036BC073962F4C002_1978561107",
@@ -63147,7 +63231,8 @@
     "y": -114480,
     "z": 5080,
     "notes": "Stat = Gliding",
-    "color": "#E09945"
+    "color": "#E09945",
+    "instanceGuid": "F746AFCF46DAEF6A8110AD809BBB0EA2"
   },
   {
     "id": "BP_LevelObject_Relic_LeafMomonga_C_UAID_A036BC073962F5C002_1158393071",
@@ -63158,7 +63243,8 @@
     "y": -157590,
     "z": -450,
     "notes": "Stat = Gliding",
-    "color": "#E09945"
+    "color": "#E09945",
+    "instanceGuid": "FE5BCA2A491D8C6F7131DDA6FECEA4C0"
   },
   {
     "id": "BP_LevelObject_Relic_LeafMomonga_C_UAID_A036BC073962F6C002_1101225558",
@@ -63169,7 +63255,8 @@
     "y": -149880,
     "z": -1970,
     "notes": "Stat = Gliding",
-    "color": "#E09945"
+    "color": "#E09945",
+    "instanceGuid": "307C6D7449880602B928FDAC09DFBA5B"
   },
   {
     "id": "BP_LevelObject_Relic_LeafMomonga_C_UAID_A036BC073962F6C002_1705490021",
@@ -63180,7 +63267,8 @@
     "y": -63780,
     "z": -630,
     "notes": "Stat = Gliding",
-    "color": "#E09945"
+    "color": "#E09945",
+    "instanceGuid": "639F4DDA4D7E7DAABEF0358335835AE9"
   },
   {
     "id": "BP_LevelObject_Relic_LeafMomonga_C_UAID_A036BC073962F7C002_1738992755",
@@ -63191,7 +63279,8 @@
     "y": -50530,
     "z": -1955,
     "notes": "Stat = Gliding",
-    "color": "#E09945"
+    "color": "#E09945",
+    "instanceGuid": "C4DC4BD5420FAECDF570C69A7BB76315"
   },
   {
     "id": "BP_LevelObject_Relic_LeafMomonga_C_UAID_A036BC073962F8C002_1270044908",
@@ -63202,7 +63291,8 @@
     "y": -47310,
     "z": -1130,
     "notes": "Stat = Gliding",
-    "color": "#E09945"
+    "color": "#E09945",
+    "instanceGuid": "D5A1894143AA84A238320BA4A36C4887"
   },
   {
     "id": "BP_LevelObject_Relic_SheepBall_C_UAID_A036BC07396213C302_1749675698",
@@ -63213,7 +63303,8 @@
     "y": -22150,
     "z": 2840,
     "notes": "Stat = Satiety Duration",
-    "color": "#FFF6C8"
+    "color": "#FFF6C8",
+    "instanceGuid": "27E0B8FA45C43FE7003164BCC65BBA4D"
   },
   {
     "id": "BP_LevelObject_Relic_SheepBall_C_UAID_A036BC07396213C302_1858547699",
@@ -63224,7 +63315,8 @@
     "y": 35570,
     "z": 537,
     "notes": "Stat = Satiety Duration",
-    "color": "#FFF6C8"
+    "color": "#FFF6C8",
+    "instanceGuid": "03018C744099CEFE3F7D31A019C3CF5F"
   },
   {
     "id": "BP_LevelObject_Relic_SheepBall_C_UAID_A036BC07396214C302_1934065774",
@@ -63235,7 +63327,8 @@
     "y": 117270,
     "z": -2054,
     "notes": "Stat = Satiety Duration",
-    "color": "#FFF6C8"
+    "color": "#FFF6C8",
+    "instanceGuid": "19149C8A449DE8C4912BFFB481ED3197"
   },
   {
     "id": "BP_LevelObject_Relic_SheepBall_C_UAID_A036BC07396214C302_1994438775",
@@ -63246,7 +63339,8 @@
     "y": 134470,
     "z": -1810,
     "notes": "Stat = Satiety Duration",
-    "color": "#FFF6C8"
+    "color": "#FFF6C8",
+    "instanceGuid": "AA55509E4E80064DCB6F7EB58E60763C"
   },
   {
     "id": "BP_LevelObject_Relic_SheepBall_C_UAID_A036BC07396215C302_1632731571",
@@ -63257,7 +63351,8 @@
     "y": 156190,
     "z": 5157,
     "notes": "Stat = Satiety Duration",
-    "color": "#FFF6C8"
+    "color": "#FFF6C8",
+    "instanceGuid": "4A576517406FF3CF3CDED796CE66FED0"
   },
   {
     "id": "BP_LevelObject_Relic_SheepBall_C_UAID_A036BC07396215C302_1703086572",
@@ -63268,7 +63363,8 @@
     "y": 169000,
     "z": 213,
     "notes": "Stat = Satiety Duration",
-    "color": "#FFF6C8"
+    "color": "#FFF6C8",
+    "instanceGuid": "86429A604769CB8333A0E0A5C3C25482"
   },
   {
     "id": "BP_LevelObject_Relic_SheepBall_C_UAID_A036BC07396215C302_1739000573",
@@ -63279,7 +63375,8 @@
     "y": 191650,
     "z": -1369,
     "notes": "Stat = Satiety Duration",
-    "color": "#FFF6C8"
+    "color": "#FFF6C8",
+    "instanceGuid": "1A21D84546A590DC085951811F052AE4"
   },
   {
     "id": "BP_LevelObject_Relic_SheepBall_C_UAID_A036BC07396218C302_1397652663",
@@ -63290,7 +63387,8 @@
     "y": 268730,
     "z": 5643,
     "notes": "Stat = Satiety Duration",
-    "color": "#FFF6C8"
+    "color": "#FFF6C8",
+    "instanceGuid": "FD26F8E24062DD098B3C9C8DDD1FA6BF"
   },
   {
     "id": "BP_LevelObject_Relic_SheepBall_C_UAID_A036BC07396218C302_1452755664",
@@ -63301,7 +63399,8 @@
     "y": 338010,
     "z": -1950,
     "notes": "Stat = Satiety Duration",
-    "color": "#FFF6C8"
+    "color": "#FFF6C8",
+    "instanceGuid": "96CC3E4B4BD6E40490B6A9A3FE231E33"
   },
   {
     "id": "BP_LevelObject_Relic_SheepBall_C_UAID_A036BC07396218C302_1492563665",
@@ -63312,7 +63411,8 @@
     "y": 341980,
     "z": -1722,
     "notes": "Stat = Satiety Duration",
-    "color": "#FFF6C8"
+    "color": "#FFF6C8",
+    "instanceGuid": "67C386864D394305CCF366BD2CEEE3D7"
   },
   {
     "id": "BP_LevelObject_Relic_SheepBall_C_UAID_A036BC07396218C302_1540826666",
@@ -63323,7 +63423,8 @@
     "y": 287220,
     "z": 46,
     "notes": "Stat = Satiety Duration",
-    "color": "#FFF6C8"
+    "color": "#FFF6C8",
+    "instanceGuid": "8FB8E8C24E33845E1D9B559C540903A0"
   },
   {
     "id": "BP_LevelObject_Relic_SheepBall_C_UAID_A036BC07396218C302_1978894239",
@@ -63334,7 +63435,8 @@
     "y": 260930,
     "z": 1007,
     "notes": "Stat = Satiety Duration",
-    "color": "#FFF6C8"
+    "color": "#FFF6C8",
+    "instanceGuid": "BC6DC8B249B060D90AB132931E64781D"
   },
   {
     "id": "BP_LevelObject_Relic_SheepBall_C_UAID_A036BC07396219C302_1078300416",
@@ -63345,7 +63447,8 @@
     "y": 237000,
     "z": -876,
     "notes": "Stat = Satiety Duration",
-    "color": "#FFF6C8"
+    "color": "#FFF6C8",
+    "instanceGuid": "E80B33514769E9858FCABDA9EE97DC18"
   },
   {
     "id": "BP_LevelObject_Relic_SheepBall_C_UAID_A036BC07396219C302_1480453078",
@@ -63356,7 +63459,8 @@
     "y": 186730,
     "z": 783,
     "notes": "Stat = Satiety Duration",
-    "color": "#FFF6C8"
+    "color": "#FFF6C8",
+    "instanceGuid": "9C37027E4C89F228939D64B56D49ED4D"
   },
   {
     "id": "BP_LevelObject_Relic_SheepBall_C_UAID_A036BC07396219C302_1511083079",
@@ -63367,7 +63471,8 @@
     "y": 152310,
     "z": 1840,
     "notes": "Stat = Satiety Duration",
-    "color": "#FFF6C8"
+    "color": "#FFF6C8",
+    "instanceGuid": "E4DC895A4809CAD321E4F1B0A762D780"
   },
   {
     "id": "BP_LevelObject_Relic_SheepBall_C_UAID_A036BC07396219C302_1906413112",
@@ -63378,7 +63483,8 @@
     "y": 116820,
     "z": 575,
     "notes": "Stat = Satiety Duration",
-    "color": "#FFF6C8"
+    "color": "#FFF6C8",
+    "instanceGuid": "E53C4DDC47F735F570CAE5A1FC9D24A0"
   },
   {
     "id": "BP_LevelObject_Relic_SheepBall_C_UAID_A036BC0739621AC302_1098733289",
@@ -63389,7 +63495,8 @@
     "y": -14430,
     "z": -1747,
     "notes": "Stat = Satiety Duration",
-    "color": "#FFF6C8"
+    "color": "#FFF6C8",
+    "instanceGuid": "9756C138453B468C3B26448D2167EF38"
   },
   {
     "id": "BP_LevelObject_Relic_SheepBall_C_UAID_A036BC0739621AC302_1474743717",
@@ -63400,7 +63507,8 @@
     "y": 37250,
     "z": 2223,
     "notes": "Stat = Satiety Duration",
-    "color": "#FFF6C8"
+    "color": "#FFF6C8",
+    "instanceGuid": "E7187E95416339D08476229E4FCB4C82"
   },
   {
     "id": "BP_LevelObject_Relic_SheepBall_C_UAID_A036BC0739621AC302_1541621718",
@@ -63411,7 +63519,8 @@
     "y": 31380,
     "z": 170,
     "notes": "Stat = Satiety Duration",
-    "color": "#FFF6C8"
+    "color": "#FFF6C8",
+    "instanceGuid": "0518F6424A75CAB98439E9A32A20469E"
   },
   {
     "id": "BP_LevelObject_Relic_SheepBall_C_UAID_A036BC0739621BC302_1829984777",
@@ -63422,7 +63531,8 @@
     "y": 90270,
     "z": -2028,
     "notes": "Stat = Satiety Duration",
-    "color": "#FFF6C8"
+    "color": "#FFF6C8",
+    "instanceGuid": "9A97B77840CDB73CB06569A80199F078"
   },
   {
     "id": "BP_LevelObject_Relic_SheepBall_C_UAID_A036BC0739621BC302_1943792778",
@@ -63433,7 +63543,8 @@
     "y": 110730,
     "z": -2010,
     "notes": "Stat = Satiety Duration",
-    "color": "#FFF6C8"
+    "color": "#FFF6C8",
+    "instanceGuid": "6F6D56CC4F96DAE4E749DB8D1EA13E28"
   },
   {
     "id": "BP_LevelObject_Relic_SheepBall_C_UAID_A036BC0739621CC302_1295578955",
@@ -63444,7 +63555,8 @@
     "y": 44590,
     "z": 2946,
     "notes": "Stat = Satiety Duration",
-    "color": "#FFF6C8"
+    "color": "#FFF6C8",
+    "instanceGuid": "90A3E5C240CF6231BE2598B82B1D4A85"
   },
   {
     "id": "BP_LevelObject_Relic_SheepBall_C_UAID_A036BC0739621CC302_1563271810",
@@ -63455,7 +63567,8 @@
     "y": 74600,
     "z": -1280,
     "notes": "Stat = Satiety Duration",
-    "color": "#FFF6C8"
+    "color": "#FFF6C8",
+    "instanceGuid": "2C45D349426B352E86D09D9B8584CDDB"
   },
   {
     "id": "BP_LevelObject_Relic_SheepBall_C_UAID_A036BC0739621CC302_1665653811",
@@ -63466,7 +63579,8 @@
     "y": 9040,
     "z": 7215,
     "notes": "Stat = Satiety Duration",
-    "color": "#FFF6C8"
+    "color": "#FFF6C8",
+    "instanceGuid": "C20023FA4C2E06F9807ACB8525065855"
   },
   {
     "id": "BP_LevelObject_Relic_SheepBall_C_UAID_A036BC0739621DC302_1186984617",
@@ -63477,7 +63591,8 @@
     "y": 131430,
     "z": 1245,
     "notes": "Stat = Satiety Duration",
-    "color": "#FFF6C8"
+    "color": "#FFF6C8",
+    "instanceGuid": "FFBA90EB4408E8B124A8F18AB7E4C25B"
   },
   {
     "id": "BP_LevelObject_Relic_SheepBall_C_UAID_A036BC0739621DC302_1271818618",
@@ -63488,7 +63603,8 @@
     "y": 153000,
     "z": 1540,
     "notes": "Stat = Satiety Duration",
-    "color": "#FFF6C8"
+    "color": "#FFF6C8",
+    "instanceGuid": "5F91D8544B3693B4A323E49BD374D9E7"
   },
   {
     "id": "BP_LevelObject_Relic_SheepBall_C_UAID_A036BC0739621DC302_1487104165",
@@ -63499,7 +63615,8 @@
     "y": 216410,
     "z": 5610,
     "notes": "Stat = Satiety Duration",
-    "color": "#FFF6C8"
+    "color": "#FFF6C8",
+    "instanceGuid": "9C7C81E449689EED3EABBA8F46C202EC"
   },
   {
     "id": "BP_LevelObject_Relic_SheepBall_C_UAID_A036BC0739621DC302_1560144166",
@@ -63510,7 +63627,8 @@
     "y": 246590,
     "z": 19520,
     "notes": "Stat = Satiety Duration",
-    "color": "#FFF6C8"
+    "color": "#FFF6C8",
+    "instanceGuid": "53C2C9B940F9E28FFA2A37998126002D"
   },
   {
     "id": "BP_LevelObject_Relic_SheepBall_C_UAID_A036BC0739621DC302_1893889820",
@@ -63521,7 +63639,8 @@
     "y": 291550,
     "z": 3294,
     "notes": "Stat = Satiety Duration",
-    "color": "#FFF6C8"
+    "color": "#FFF6C8",
+    "instanceGuid": "FA3A6F7C41BA29D39EFB6489915E177C"
   },
   {
     "id": "BP_LevelObject_Relic_SheepBall_C_UAID_A036BC0739621EC302_1122503568",
@@ -63532,7 +63651,8 @@
     "y": 251370,
     "z": -1467,
     "notes": "Stat = Satiety Duration",
-    "color": "#FFF6C8"
+    "color": "#FFF6C8",
+    "instanceGuid": "57AEBC7B4225C07755DF4BB2D2B5CC24"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_5811222FCA360EBB01_2075543833",
@@ -63543,7 +63663,8 @@
     "y": 272943.88,
     "z": 15328,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "A9589829471FDB190D97DC89537CE11F"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_5811222FCA36832802_1940473859",
@@ -63554,7 +63675,8 @@
     "y": -455299.3,
     "z": 2472.0398,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "A39AEA08429D0D78062320A84EE37242"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_5811222FCA36832802_1940482861",
@@ -63565,7 +63687,8 @@
     "y": -403247.66,
     "z": -2096.4595,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "CD0005DC4B97063B002F13A1C70C3070"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_5811222FCA36832802_1940486862",
@@ -63576,7 +63699,8 @@
     "y": -490104.88,
     "z": -2084,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "C28B5DEE4EE2942F6E93D6AE8D14FDDF"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_5811222FCA36832802_1940497864",
@@ -63587,7 +63711,8 @@
     "y": 95773.875,
     "z": -1268.0581,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "86C32CA14B78E33B7885AE9FEC13D917"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_5811222FCA36832802_1940523870",
@@ -63598,7 +63723,8 @@
     "y": 34058.387,
     "z": 15500.033,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "75F2D9CE44A49B342673EDA14C56531E"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_5811222FCA36832802_1940538874",
@@ -63609,7 +63735,8 @@
     "y": -436815.38,
     "z": 10938.074,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "778AC97F48FC15DE10EFBC83AA93528B"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_5811222FCA36832802_1940544876",
@@ -63620,7 +63747,8 @@
     "y": 442970,
     "z": 10552,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "7C2629AB46A4B48B0B155386A51D0085"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_5811222FCA36832802_1940572883",
@@ -63631,7 +63759,8 @@
     "y": -71656.484,
     "z": 2069,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "4DBA14414EE6FBE734A02BABC5C4F32B"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_5811222FCA36832802_1940585886",
@@ -63642,7 +63771,8 @@
     "y": 375571.2,
     "z": 2909.0115,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "DE0C2D9F4EA4EA8FBBEE0C9E3C07239C"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_5811222FCA36832802_1940593888",
@@ -63653,7 +63783,8 @@
     "y": -339917.84,
     "z": 36308.082,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "FF20D9AF402A1212B07BD9855C3ABE1A"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_5811222FCA36832802_1940598889",
@@ -63664,7 +63795,8 @@
     "y": -296914.56,
     "z": 1619,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "5D3FAB0C4221315FAAA28F92CBA07874"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_5811222FCA36832802_1940616893",
@@ -63675,7 +63807,8 @@
     "y": 550610,
     "z": -2085,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "29F4B89E4A773320FD1DCFB562CF47EF"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_5811222FCA36832802_1940625895",
@@ -63686,7 +63819,8 @@
     "y": -51539.64,
     "z": 1248,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "A3901924413BDAC32B37EDA4CDC24DF9"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_5811222FCA36832802_1940633897",
@@ -63697,7 +63831,8 @@
     "y": 62371.13,
     "z": 43502.523,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "631A5BCF415A81ABF98598B6EF83EB0A"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_5811222FCA36832802_1940641899",
@@ -63708,7 +63843,8 @@
     "y": 166765.62,
     "z": 5710,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "8F51CB8F4F95387C33A04E8B2B782958"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_5811222FCA36832802_1940645900",
@@ -63719,7 +63855,8 @@
     "y": 260092.39,
     "z": -1898.4547,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "79479C394743C7953D28FF887E333D30"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_5811222FCA36832802_1940666905",
@@ -63730,7 +63867,8 @@
     "y": -103211.82,
     "z": -1150,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "3756EA4E49FC727B61583AAD0A6FBE82"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_5811222FCA36832802_1940671906",
@@ -63741,7 +63879,8 @@
     "y": -346189.44,
     "z": 12257.613,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "66D7AD804F44D66D9D877ABEC77DA500"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_5811222FCA36832802_1940674907",
@@ -63752,7 +63891,8 @@
     "y": -357029.22,
     "z": 12865,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "19A530564F83F895127D029DDD163DC3"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_5811222FCA36832802_1940682909",
@@ -63763,7 +63903,8 @@
     "y": -107654.67,
     "z": 3672,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "8AB69DBE4E703513F9424D8162B75864"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_5811222FCA36832802_1940694912",
@@ -63774,7 +63915,8 @@
     "y": -28012.621,
     "z": 19396.443,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "AE48D0D44E4F73CDF9E26A83E70A1120"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_5811222FCA36832802_1940702914",
@@ -63785,7 +63927,8 @@
     "y": 126840,
     "z": 10050,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "B0BC175A43531898929F879E7A4CA27D"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_5811222FCA36832802_1940706915",
@@ -63796,7 +63939,8 @@
     "y": 259530,
     "z": -1384,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "94F35AC94A2094A39D129E870028072B"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_5811222FCA36832802_1940738922",
@@ -63807,7 +63951,8 @@
     "y": -386894.9,
     "z": 34831.25,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "D8E69F7C4D62570A8E02A6A1874A29E3"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_5811222FCA36832802_1940753925",
@@ -63818,7 +63963,8 @@
     "y": -463511.1,
     "z": 230,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "FC884FFA41F8BDEFD0D705ADA621F09E"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_5811222FCA36832802_1940766928",
@@ -63829,7 +63975,8 @@
     "y": 77360,
     "z": 49535,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "E4BFE4784D0F646845604BB190DEFDFE"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_5811222FCA36832802_1940826941",
@@ -63840,7 +63987,8 @@
     "y": 7813.876,
     "z": 24636.508,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "BB1320054376E3E5A2F5318E7DF6C9D5"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_5811222FCA36832802_1940850946",
@@ -63851,7 +63999,8 @@
     "y": 71646,
     "z": 52031.418,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "9A2253484EF695D98D7487986C2164FB"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_5811222FCA36832802_1940854947",
@@ -63862,7 +64011,8 @@
     "y": 36095.484,
     "z": 17535,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "5EF659654F666F8C28C20CA85691D089"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_5811222FCA36832802_1940857948",
@@ -63873,7 +64023,8 @@
     "y": -7258.1973,
     "z": 3465,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "C57C4CB2433B59C108A8DFA0B2677435"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_5811222FCA36832802_1940862949",
@@ -63884,7 +64035,8 @@
     "y": -221154.42,
     "z": 24485,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "ED393E6945F92DCBBBF80C8856F7A2CF"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_5811222FCA36832802_1940899958",
@@ -63895,7 +64047,8 @@
     "y": -169670.72,
     "z": -461,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "24AC69DD45C2989A803C02890CE5E336"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_5811222FCA36832802_1940902959",
@@ -63906,7 +64059,8 @@
     "y": 294990,
     "z": 12280.084,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "F3B4F2724A77FC980D06CBBBF24C86B9"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_5811222FCA36832802_1940906960",
@@ -63917,7 +64071,8 @@
     "y": -228131.78,
     "z": 4740,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "6638945F4B26A1D2EA04D9BD011B359E"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_5811222FCA36832802_1940926964",
@@ -63928,7 +64083,8 @@
     "y": 121683.375,
     "z": 2126.607,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "3B7064E0488FEE9BC1BAC887FA92FDD5"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_5811222FCA36832802_1940932965",
@@ -63939,7 +64095,8 @@
     "y": -126420.77,
     "z": -2094.9473,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "236E7DD447C9BD09C08D319E5CF6EDCF"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_5811222FCA36832802_1940943967",
@@ -63950,7 +64107,8 @@
     "y": -289720.78,
     "z": 447.89667,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "6C8680F3416FEFDAA9D0DFA5DAC408B1"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_5811222FCA36832802_1940949968",
@@ -63961,7 +64119,8 @@
     "y": 114013.63,
     "z": 6206.594,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "9E6E13AD452C095A4C8F94851A58D937"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_5811222FCA36832802_1940988975",
@@ -63972,7 +64131,8 @@
     "y": -206295.75,
     "z": 190,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "0547DB424A9C200ED2EED1B9DABACCF6"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_5811222FCA36832802_1940994976",
@@ -63983,7 +64143,8 @@
     "y": 368516.12,
     "z": -755,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "F1F8A8B74C1C0B9A53C96FBFBFB8690D"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_5811222FCA36832802_1941010979",
@@ -63994,7 +64155,8 @@
     "y": 208570,
     "z": -2008.1235,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "AD5B95FD4DDD1F208ECF08B2AFCBAF0F"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_A036BC07396275DF02_2038797639",
@@ -64005,7 +64167,8 @@
     "y": -617707.06,
     "z": -1822.8308,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "7A99C3C9454E4641301C30872C3168A5"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_A036BC07396276DF02_1229086850",
@@ -64016,7 +64179,8 @@
     "y": 574690,
     "z": -1815,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "334DA75D43DC9E37A3C84B81A98BB0A8"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_A036BC0739627BC202_1570686402",
@@ -64027,7 +64191,8 @@
     "y": -525350,
     "z": 34150,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "97436FF6416F9419E06E8ABE9C200E45"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_A036BC0739627CC202_1903392746",
@@ -64038,7 +64203,8 @@
     "y": -560010,
     "z": 33150,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "FC2BAE134481292D6662AB8A048366A6"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_A036BC07396283C202_1408658374",
@@ -64049,7 +64215,8 @@
     "y": -582320,
     "z": 17530,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "263D2E92426C5C8F90D242A32AAE7683"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_A036BC07396283C202_1980098770",
@@ -64060,7 +64227,8 @@
     "y": -647840,
     "z": 16250,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "6052C86448A270C6EAE93391D6ADA77C"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_A036BC07396283C202_2029542771",
@@ -64071,7 +64239,8 @@
     "y": -651270,
     "z": 19980,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "167BD4A64E90E2D83B0EB6B9E5A9D66E"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_A036BC07396284C202_1150976948",
@@ -64082,7 +64251,8 @@
     "y": -692300,
     "z": 19300,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "BC2F61674EB0B738F09BCB9E215A05DA"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_A036BC07396284C202_1282015949",
@@ -64093,7 +64263,8 @@
     "y": -742460,
     "z": 19040,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "DD1050D940059084A7F9BEA41C2975AC"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_A036BC07396284C202_1366958950",
@@ -64104,7 +64275,8 @@
     "y": -724450,
     "z": 19870,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "1BABD4DE4A4E73352670AD837CDFB032"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_A036BC07396284C202_1435049951",
@@ -64115,7 +64287,8 @@
     "y": -710690,
     "z": 37190,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "2E0FBCA14849F0F559D090A7F6A734B9"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_A036BC07396284C202_1824349952",
@@ -64126,7 +64299,8 @@
     "y": -731820,
     "z": 20410,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "84F2663B4DB056F9611813ABD0A35266"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_A036BC07396284C202_1898611953",
@@ -64137,7 +64311,8 @@
     "y": -692960,
     "z": 31540,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "007757BA4C6E20E4BB052284FAAC5FCA"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_A036BC07396284C202_1990510954",
@@ -64148,7 +64323,8 @@
     "y": -729617.1,
     "z": 21618.408,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "AD08F00A4BB0F78AC8B5F1AC32BDA248"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_A036BC07396284C202_2103595955",
@@ -64159,7 +64335,8 @@
     "y": -571127.4,
     "z": 20517.852,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "259191A04F8F152EFDD23595F52F7C89"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_A036BC07396285C202_1390863384",
@@ -64170,7 +64347,8 @@
     "y": -599440,
     "z": 23000,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "F11F522A4EE469085AF5A2ACFCFA229C"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_A036BC07396285C202_1435652385",
@@ -64181,7 +64359,8 @@
     "y": -626490,
     "z": 23840,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "C3583F4E4C391CB080DD8CB14CF56B1F"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_A036BC073962CAC202_2085106508",
@@ -64192,7 +64371,8 @@
     "y": -116230,
     "z": 53794,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "D48FB2064A3F7B182645868B33FE103D"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_A036BC073962CBC202_1754526394",
@@ -64203,7 +64383,8 @@
     "y": -102910,
     "z": 48730,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "1549A6CC45AD5ADE996FB39F74B6810F"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_A036BC073962CBC202_1818160395",
@@ -64214,7 +64395,8 @@
     "y": -80950,
     "z": 44577,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "A6623D2C4055A63AFFCE39B7C90207CC"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_A036BC073962CBC202_1942616396",
@@ -64225,7 +64407,8 @@
     "y": -70850,
     "z": 39320,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "B4DD779543C216E122613684C512F1EE"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_A036BC073962CBC202_2013251397",
@@ -64236,7 +64419,8 @@
     "y": -87070,
     "z": 54380,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "496E36EF449ABEE121F3FFB57E1B2204"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_A036BC073962CCC202_1645859562",
@@ -64247,7 +64431,8 @@
     "y": -65190,
     "z": 27027,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "9187FE9C481291FC66C5A19FD0B2D88E"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_A036BC073962CCC202_1755856563",
@@ -64258,7 +64443,8 @@
     "y": -28050,
     "z": 31000,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "AF1E84884297BF6B3A04DDA834081DED"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_A036BC073962CCC202_1915737564",
@@ -64269,7 +64455,8 @@
     "y": 35179.83,
     "z": 42035,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "E1BA35114E5CA60F7B653B8424CF041C"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_A036BC073962CCC202_2036731565",
@@ -64280,7 +64467,8 @@
     "y": -34110,
     "z": 41020,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "B73A17B94D501B7627F7DFBDC438830C"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_A036BC073962CDC202_1255164742",
@@ -64291,7 +64479,8 @@
     "y": -13650,
     "z": 36767,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "4B599D174EC243045D391985DD202F31"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_A036BC073962CDC202_1386124743",
@@ -64302,7 +64491,8 @@
     "y": 52170,
     "z": 50200,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "A0565AD5451E8EA26CCC04B6C43CE0B3"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_A036BC073962CDC202_1650264744",
@@ -64313,7 +64503,8 @@
     "y": 57250,
     "z": 41714,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "B8372AD54629CEEA1F395FBD7147F289"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_A036BC073962CEC202_1232497921",
@@ -64324,7 +64515,8 @@
     "y": -15540,
     "z": 42760,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "5FBF958B47BBC707484FBD8C054ADE2E"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_A036BC073962D0C202_1912128956",
@@ -64335,7 +64527,8 @@
     "y": 4170,
     "z": 39950,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "2D875799472A12AB13D53F9DB5F7870F"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_A036BC073962D0C202_1998072957",
@@ -64346,7 +64539,8 @@
     "y": 28960.422,
     "z": 52550.617,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "CC66A8AA4246ECCCD0CF148FE329E94E"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_C87F54C8EE21ECF501_1138392474",
@@ -64357,7 +64551,8 @@
     "y": -123072.77,
     "z": -1703.9303,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "EFCF4A3E4E552497FA666BBB82E82100"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_C87F54C8EE21ECF501_1384961477",
@@ -64368,7 +64563,8 @@
     "y": -148580.77,
     "z": 2492.3853,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "AEF1BB4C4BB9E48AA2A9FEA81710642D"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_C87F54C8EE21ECF501_1454598478",
@@ -64379,7 +64575,8 @@
     "y": -128534.23,
     "z": 3889.9187,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "CAB5ABEC4E8762AB68CE3C936C353E03"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_C87F54C8EE21ECF501_1762651479",
@@ -64390,7 +64587,8 @@
     "y": -28149.623,
     "z": -2037.802,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "3C9CCBEB48860DE5AEF3AFBD8C1395CB"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_C87F54C8EE21EDF501_1119255658",
@@ -64401,7 +64599,8 @@
     "y": -146954.39,
     "z": 850,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "D1C4E3694D9FBDC8EC006D8D34F761D3"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_C87F54C8EE21EEF501_1519244850",
@@ -64412,7 +64611,8 @@
     "y": -103561.63,
     "z": -1918,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "A52ABF464C3063FE669825BD3E8C6867"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_C87F54C8EE21EFF501_1100559033",
@@ -64423,7 +64623,8 @@
     "y": -145089.39,
     "z": 1035,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "F664E5D3430197466B429DB8087A40BA"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_C87F54C8EE21EFF501_1240262034",
@@ -64434,7 +64635,8 @@
     "y": -154496.88,
     "z": 2577,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "8E26D917486BF1D961EB17B9E76FE985"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_C87F54C8EE21EFF501_1951885039",
@@ -64445,7 +64647,8 @@
     "y": -88939.81,
     "z": 3723.2297,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "4985D9564F9D5C17954A1B8A44E08269"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_C87F54C8EE21EFF501_2020511040",
@@ -64456,7 +64659,8 @@
     "y": -123831.945,
     "z": 6005,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "5FA638D64D45419369DE1C97E3D2ABE4"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_C87F54C8EE21EFF501_2064104041",
@@ -64467,7 +64671,8 @@
     "y": -90318.12,
     "z": -988.06024,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "07919A9F41E7F3F85EA79BBF511C295B"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_C87F54C8EE21EFF501_2074068042",
@@ -64478,7 +64683,8 @@
     "y": -62733.164,
     "z": -868,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "1BAA36434BBEB31E642A37924374F50C"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_C87F54C8EE21EFF501_2075324044",
@@ -64489,7 +64695,8 @@
     "y": -99294.164,
     "z": 1204,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "63DFCAE9461F068493612B861BEDE094"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_C87F54C8EE21EFF501_2076646046",
@@ -64500,7 +64707,8 @@
     "y": -174532.38,
     "z": 70,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "33829598432660A7393869B3E73A9C65"
   },
   {
     "id": "BP_LevelObject_Relic_C_UAID_C87F54C8EE21EFF501_2077259047",
@@ -64511,7 +64719,8 @@
     "y": -174971.92,
     "z": -1727.4053,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "D8F3653E47C06372CDAF7395DD2BB9ED"
   },
   {
     "id": "BP_RelicObject_C_UAID_A036BC073962178301_2039487118",
@@ -64522,7 +64731,8 @@
     "y": 269566.94,
     "z": -2111,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "6DF591234CACF474A68749BF080AC5BA"
   },
   {
     "id": "BP_RelicObject_C_UAID_A036BC073962198301_1761821479",
@@ -64533,7 +64743,8 @@
     "y": 165160.98,
     "z": -1435,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "826B740443BA5FBC6243158CD8EF0E37"
   },
   {
     "id": "BP_RelicObject_C_UAID_A036BC073962288301_1168857127",
@@ -64544,7 +64755,8 @@
     "y": 235440.81,
     "z": -1865.1105,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "F8C928554A80DEBF93C25FAC6E5AD604"
   },
   {
     "id": "BP_RelicObject_C_UAID_A036BC073962288301_1171566130",
@@ -64555,7 +64767,8 @@
     "y": 184004.11,
     "z": 808,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "0D0BF38A4E8EF27A57F81CB5154C4633"
   },
   {
     "id": "BP_RelicObject_C_UAID_A036BC073962348701_1830697476",
@@ -64566,7 +64779,8 @@
     "y": 241358.67,
     "z": 10543.115,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "04FE47374849876D3339BAA610391880"
   },
   {
     "id": "BP_RelicObject_C_UAID_A036BC073962348701_1832480482",
@@ -64577,7 +64791,8 @@
     "y": 254804.31,
     "z": 6407.235,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "3847D9C84D56600AFA1185BF2017C30C"
   },
   {
     "id": "BP_RelicObject_C_UAID_A036BC073962378701_1187476028",
@@ -64588,7 +64803,8 @@
     "y": 244594.11,
     "z": -1719.7123,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "5BFE9FAC4EC6570C2C6102922CDD691C"
   },
   {
     "id": "BP_RelicObject_C_UAID_A036BC073962378701_1187778029",
@@ -64599,7 +64815,8 @@
     "y": 265536.03,
     "z": 4197,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "CE18F94A4EB82EE49C8CC89776D5D42A"
   },
   {
     "id": "BP_RelicObject_C_UAID_A036BC073962508501_1261706260",
@@ -64610,7 +64827,8 @@
     "y": 115026.09,
     "z": -1720,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "7B3AA6BD4A60381E9E683F9F9FD21CF9"
   },
   {
     "id": "BP_RelicObject_C_UAID_A036BC073962508501_1262333261",
@@ -64621,7 +64839,8 @@
     "y": -134742.97,
     "z": 60898,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "C984C2AF4B08141209F292A94070C2F0"
   },
   {
     "id": "BP_RelicObject_C_UAID_A036BC073962558501_1501600154",
@@ -64632,7 +64851,8 @@
     "y": 127130.92,
     "z": 4613,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "AF9415FF405293DA3EB134AEE3ADEE0A"
   },
   {
     "id": "BP_RelicObject_C_UAID_A036BC073962558501_1502015155",
@@ -64643,7 +64863,8 @@
     "y": 137185,
     "z": -673.80615,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "B077AFD44059109C629881BE83C2F39B"
   },
   {
     "id": "BP_RelicObject_C_UAID_A036BC073962558501_1503050157",
@@ -64654,7 +64875,8 @@
     "y": 103839.81,
     "z": -835,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "A968F46848B45292962B4198B36CEF78"
   },
   {
     "id": "BP_RelicObject_C_UAID_A036BC073962558501_1504032159",
@@ -64665,7 +64887,8 @@
     "y": 131607.97,
     "z": 6546.468,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "B4283FC847577F08AF9815BA9EDCF8D5"
   },
   {
     "id": "BP_RelicObject_C_UAID_A036BC073962628501_1105386481",
@@ -64676,7 +64899,8 @@
     "y": 171382.86,
     "z": 3415.4897,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "C171A0FB4B7A7DBB248B36B0FBA693B5"
   },
   {
     "id": "BP_RelicObject_C_UAID_A036BC073962628501_1107643486",
@@ -64687,7 +64911,8 @@
     "y": 165453.42,
     "z": 6000,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "3A860F064749C5EE0190E18E90189AC8"
   },
   {
     "id": "BP_RelicObject_C_UAID_A036BC073962668301_2056600062",
@@ -64698,7 +64923,8 @@
     "y": 114650.336,
     "z": 4153,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "3F32194747AE9B883B1A9985BE584392"
   },
   {
     "id": "BP_RelicObject_C_UAID_A036BC073962738301_1290554358",
@@ -64709,7 +64935,8 @@
     "y": 280366.38,
     "z": -1107,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "C1AFE622464C5BF0D698D38F9D69FE3F"
   },
   {
     "id": "BP_RelicObject_C_UAID_A036BC073962738301_1291113360",
@@ -64720,7 +64947,8 @@
     "y": 155333.55,
     "z": -147,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "144D469D4F900991969D7291AF6E8378"
   },
   {
     "id": "BP_RelicObject_C_UAID_A036BC073962748301_1808468541",
@@ -64731,7 +64959,8 @@
     "y": 92608.07,
     "z": -1866.4521,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "61A7FF7343DF8368E1E6098925FF4960"
   },
   {
     "id": "BP_RelicObject_C_UAID_A036BC073962748301_1812245550",
@@ -64742,7 +64971,8 @@
     "y": 5157.4414,
     "z": -1113.2416,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "0F1F4A08413591CD03E008A861A09525"
   },
   {
     "id": "BP_RelicObject_C_UAID_A036BC073962748301_1818458566",
@@ -64753,7 +64983,8 @@
     "y": 89024.086,
     "z": -1998.2777,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "41F03E9D4CF93547CA5806A21CCB3B6D"
   },
   {
     "id": "BP_RelicObject_C_UAID_A036BC073962748301_1818743567",
@@ -64764,7 +64995,8 @@
     "y": 66094.72,
     "z": 418.0508,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "1E15689D486E45F63DD3888A01096A6B"
   },
   {
     "id": "BP_RelicObject_C_UAID_A036BC073962748301_1821109574",
@@ -64775,7 +65007,8 @@
     "y": 63055.145,
     "z": 4050,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "A0E2AB764338CE9B9A549D8E09467A7A"
   },
   {
     "id": "BP_RelicObject_C_UAID_A036BC073962748301_1822926579",
@@ -64786,7 +65019,8 @@
     "y": 30955.096,
     "z": 6860,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "013FF2FC4DDCCC22C290A09264F499BC"
   },
   {
     "id": "BP_RelicObject_C_UAID_A036BC073962748301_1823276580",
@@ -64797,7 +65031,8 @@
     "y": 235532.6,
     "z": -2088.5603,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "F5F7532A41E4FA4A5AEA8DA23FD8C927"
   },
   {
     "id": "BP_RelicObject_C_UAID_A036BC0739629A8601_1893261367",
@@ -64808,7 +65043,8 @@
     "y": 282109,
     "z": 15626.434,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "6E97A40944415B2E8451858C50613591"
   },
   {
     "id": "BP_RelicObject_C_UAID_A036BC0739629E8601_1671116058",
@@ -64819,7 +65055,8 @@
     "y": 251818.27,
     "z": 17497.848,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "6A4E8926421B3ACB05423D80A4B45D1E"
   },
   {
     "id": "BP_RelicObject_C_UAID_A036BC0739629E8601_1671562059",
@@ -64830,7 +65067,8 @@
     "y": 298847.34,
     "z": 7184.133,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "9C354F5C4182BA6D3EB689B7693A0A0D"
   },
   {
     "id": "BP_RelicObject_C_UAID_A036BC073962A28601_1842262769",
@@ -64841,7 +65079,8 @@
     "y": 253601.6,
     "z": -1933,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "82C7859D438F9EC3781D8A9D09752138"
   },
   {
     "id": "BP_RelicObject_C_UAID_A036BC073962A28601_1842674770",
@@ -64852,7 +65091,8 @@
     "y": 222904.34,
     "z": 2905,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "E6FA06E2406EA5A19DDC13B6CDC75583"
   },
   {
     "id": "BP_RelicObject_C_UAID_A036BC073962A48601_1566187131",
@@ -64863,7 +65103,8 @@
     "y": 236065.12,
     "z": 15997,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "E4CCA3164C726E1322ACF4A59F349723"
   },
   {
     "id": "BP_RelicObject_C_UAID_A036BC073962A48601_1566495132",
@@ -64874,7 +65115,8 @@
     "y": 234327.5,
     "z": 14362,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "C8C21B0146CF197B384A0DA265E8D688"
   },
   {
     "id": "BP_RelicObject_C_UAID_A036BC073962C48301_1927610676",
@@ -64885,7 +65127,8 @@
     "y": 143002.52,
     "z": 1214,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "28CB901F4D4603075D1939A8CAAE14A7"
   },
   {
     "id": "BP_RelicObject_C_UAID_A036BC073962C48301_1932368687",
@@ -64896,7 +65139,8 @@
     "y": 74031.38,
     "z": -1345.884,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "EE5650754259BE7072E7789BF533C53D"
   },
   {
     "id": "BP_RelicObject_C_UAID_A036BC073962C48301_1933229689",
@@ -64907,7 +65151,8 @@
     "y": 51458.055,
     "z": -1452.0424,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "0D135F004915D8CCB54F04BE5D5F8124"
   },
   {
     "id": "BP_RelicObject_C_UAID_A036BC073962C48301_1935790695",
@@ -64918,7 +65163,8 @@
     "y": 50483.023,
     "z": 191.04117,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "4A67B45943D38C899E9DBFA6EE436E22"
   },
   {
     "id": "BP_RelicObject_C_UAID_A036BC073962C48301_1936289696",
@@ -64929,7 +65175,8 @@
     "y": -88981.43,
     "z": 31365,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "1F4B6F624B807B9DBBFA45AA4C06CD4E"
   },
   {
     "id": "BP_RelicObject_C_UAID_A036BC073962C48301_1938338701",
@@ -64940,7 +65187,8 @@
     "y": 53997.203,
     "z": 6497.2056,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "6D668C844129793E30B5F395EEDEBF96"
   },
   {
     "id": "BP_RelicObject_C_UAID_A036BC073962C48301_1940545706",
@@ -64951,7 +65199,8 @@
     "y": -11077.083,
     "z": 5299,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "81E32E2443E153C6566D7997DB1641C8"
   },
   {
     "id": "BP_RelicObject_C_UAID_A8A15920687F67A901_1325739144",
@@ -64962,7 +65211,8 @@
     "y": -78304.17,
     "z": 18995,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "AEC6234A4075A195914E5080A42E97D4"
   },
   {
     "id": "BP_RelicObject_C_UAID_A8A15920687F67A901_1467097145",
@@ -64973,7 +65223,8 @@
     "y": -185877.44,
     "z": -1908,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "4F9239674E242374696B838601E94C19"
   },
   {
     "id": "BP_RelicObject_C_UAID_A8A15920687F67A901_1800376147",
@@ -64984,7 +65235,8 @@
     "y": -204290.3,
     "z": 3802.6362,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "7196345E496A2264FD10DFBBFFE8CA5B"
   },
   {
     "id": "BP_RelicObject_C_UAID_A8A15920687F6AA901_1746711694",
@@ -64995,7 +65247,8 @@
     "y": -81182.28,
     "z": -2068,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "42DC77FB45BB23C83DAAE6B1F3F517E7"
   },
   {
     "id": "BP_RelicObject_C_UAID_A8A15920687F6AA901_2141349698",
@@ -65006,7 +65259,8 @@
     "y": -55120.855,
     "z": -1958.5353,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "D2506521436592CEDFEBB59E32086F86"
   },
   {
     "id": "BP_RelicObject_C_UAID_A8A15920687F6BA901_1278283876",
@@ -65017,7 +65271,8 @@
     "y": -35181.277,
     "z": -1947.4524,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "1D22696E4A22F0971CD872B4E1F17C1B"
   },
   {
     "id": "BP_RelicObject_C_UAID_A8A15920687F6DA901_1135777241",
@@ -65028,7 +65283,8 @@
     "y": -123170,
     "z": 8420,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "6B126A9B42B3BD19E90C58A594A0C657"
   },
   {
     "id": "BP_RelicObject_C_UAID_A8A15920687F76A901_1432526849",
@@ -65039,7 +65295,8 @@
     "y": 78688.37,
     "z": 25258.164,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "EC86B1A74A62A2EC3D22BAA46500FD88"
   },
   {
     "id": "BP_RelicObject_C_UAID_A8A15920687F7AA901_1243363562",
@@ -65050,7 +65307,8 @@
     "y": -39480.152,
     "z": 27130.598,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "A48EDF9248901537AF02AEA417B6C7E2"
   },
   {
     "id": "BP_RelicObject_C_UAID_A8A15920687F7CA901_1569640921",
@@ -65061,7 +65319,8 @@
     "y": 79632.49,
     "z": 43860.906,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "DD7E16D246DA13F780A9C8946232702B"
   },
   {
     "id": "BP_RelicObject_C_UAID_A8A15920687F8BA901_2012096783",
@@ -65072,7 +65331,8 @@
     "y": 300351.3,
     "z": -1230,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "D5A743E343C9D04A80DCE68F2B6F6243"
   },
   {
     "id": "BP_RelicObject_C_UAID_A8A15920687F8CA901_1260914962",
@@ -65083,7 +65343,8 @@
     "y": 380520,
     "z": 2380,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "05C3B4084382710BC11949A2EB6EDD31"
   },
   {
     "id": "BP_RelicObject_C_UAID_A8A15920687F8CA901_1438647964",
@@ -65094,7 +65355,8 @@
     "y": 464887.22,
     "z": -2010,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "416E04734D82DB11908448BFF42D61AC"
   },
   {
     "id": "BP_RelicObject_C_UAID_A8A15920687F8CA901_1914038968",
@@ -65105,7 +65367,8 @@
     "y": 390773.53,
     "z": 5038,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "81118C5049718D266612669DF7304116"
   },
   {
     "id": "BP_RelicObject_C_UAID_A8A15920687F8CA901_2125469969",
@@ -65116,7 +65379,8 @@
     "y": 362868.44,
     "z": -1240.3263,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "515F64F047AE5F0A1ACDA1A20CB050FC"
   },
   {
     "id": "BP_RelicObject_C_UAID_A8A15920687F8DA901_1382304148",
@@ -65127,7 +65391,8 @@
     "y": 296330.5,
     "z": 7776.5537,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "3BEAD93C444A52F725E72FA673F8CE42"
   },
   {
     "id": "BP_RelicObject_C_UAID_A8A15920687F8DA901_1919306151",
@@ -65138,7 +65403,8 @@
     "y": 375409.84,
     "z": -2095.3638,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "4D1D2D0643AB1058F118C18B06A804F4"
   },
   {
     "id": "BP_RelicObject_C_UAID_A8A15920687FC7A801_1444455849",
@@ -65149,7 +65415,8 @@
     "y": 326450.25,
     "z": -1882.3082,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "6C95343C41621B8AA11E8BA3308667D8"
   },
   {
     "id": "BP_RelicObject_C_UAID_FC349764B52D455001_1977218785",
@@ -65160,7 +65427,8 @@
     "y": 229740,
     "z": -1858,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "A360858E448AF927AF914D8E9D74E416"
   },
   {
     "id": "BP_RelicObject_C_UAID_FC349764B52D455001_2027620787",
@@ -65171,7 +65439,8 @@
     "y": 141552.4,
     "z": -1210,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "B8C66EBC4C132EA10AE6B3A215458B80"
   },
   {
     "id": "BP_RelicObject_C_UAID_FC349764B52D455001_2142373794",
@@ -65182,7 +65451,8 @@
     "y": 212861.92,
     "z": -659,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "6CA64B00492057D6B5D82D96C534472F"
   },
   {
     "id": "BP_RelicObject_C_UAID_FC349764B52D465001_1170487975",
@@ -65193,7 +65463,8 @@
     "y": 169211.53,
     "z": -1922,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "DA1938814973E31858C870A27AE08BD0"
   },
   {
     "id": "BP_RelicObject_C_UAID_FC349764B52D465001_1275555982",
@@ -65204,7 +65475,8 @@
     "y": 181721.6,
     "z": 2364,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "EC20140543804F88E0943F9A5C1765EB"
   },
   {
     "id": "BP_RelicObject_C_UAID_FC349764B52D465001_1472489990",
@@ -65215,7 +65487,8 @@
     "y": 215705.83,
     "z": 1840,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "E4286D164A8925DFC09D0FBFDA2B3698"
   },
   {
     "id": "BP_RelicObject_C_UAID_FC349764B52D465001_1526733991",
@@ -65226,7 +65499,8 @@
     "y": 188520.72,
     "z": 3272,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "8BCDE3654504C5823162BE83EB674216"
   },
   {
     "id": "BP_RelicObject_C_UAID_FC349764B52D465001_1572155992",
@@ -65237,7 +65511,8 @@
     "y": 151805.16,
     "z": -596.6439,
     "notes": "Stat = Capture Power",
-    "color": "#2BFF5C"
+    "color": "#2BFF5C",
+    "instanceGuid": "7083643D4CCFE3FF924B7E8464126CC0"
   },
   {
     "id": "BP_LevelObject_Relic_Mutant_C_UAID_A036BC0739620DC402_2139088089",
@@ -65248,7 +65523,8 @@
     "y": 324060,
     "z": -1696,
     "notes": "Stat = Sphere Tracking",
-    "color": "rainbow"
+    "color": "rainbow",
+    "instanceGuid": "6269CE914FA3BE71FF8C0CBC165989EA"
   },
   {
     "id": "BP_LevelObject_Relic_Mutant_C_UAID_A036BC0739620EC402_2050938716",
@@ -65259,7 +65535,8 @@
     "y": 270350,
     "z": 18809,
     "notes": "Stat = Sphere Tracking",
-    "color": "rainbow"
+    "color": "rainbow",
+    "instanceGuid": "DB520EC04A7872206EEB8CBEFA2EC36D"
   },
   {
     "id": "BP_LevelObject_Relic_Mutant_C_UAID_A036BC0739620FC402_1625550463",
@@ -65270,7 +65547,8 @@
     "y": 185030,
     "z": 11500,
     "notes": "Stat = Sphere Tracking",
-    "color": "rainbow"
+    "color": "rainbow",
+    "instanceGuid": "865B21D541401445212352819BC7A290"
   },
   {
     "id": "BP_LevelObject_Relic_Mutant_C_UAID_A036BC07396210C402_1185217653",
@@ -65281,7 +65559,8 @@
     "y": 89690,
     "z": -210,
     "notes": "Stat = Sphere Tracking",
-    "color": "rainbow"
+    "color": "rainbow",
+    "instanceGuid": "A7B892CB4581D24E943A6983411DFC42"
   },
   {
     "id": "BP_LevelObject_Relic_IceCrocodile_C_UAID_A036BC073962AEBE02_1739534395",
@@ -65292,7 +65571,8 @@
     "y": 280970,
     "z": 1260,
     "notes": "Stat = Food Freshness",
-    "color": "#00F0FF"
+    "color": "#00F0FF",
+    "instanceGuid": "C424CC2C4553EF32C75220BFF07A17E0"
   },
   {
     "id": "BP_LevelObject_Relic_IceCrocodile_C_UAID_A036BC073962AFBE02_1350110091",
@@ -65303,7 +65583,8 @@
     "y": 285020,
     "z": -870,
     "notes": "Stat = Food Freshness",
-    "color": "#00F0FF"
+    "color": "#00F0FF",
+    "instanceGuid": "39D807FA4FC0C027616EA693FB4AE4B4"
   },
   {
     "id": "BP_LevelObject_Relic_IceCrocodile_C_UAID_A036BC073962AFBE02_1523029407",
@@ -65314,7 +65595,8 @@
     "y": -256420,
     "z": 785,
     "notes": "Stat = Food Freshness",
-    "color": "#00F0FF"
+    "color": "#00F0FF",
+    "instanceGuid": "AE3184594C1EFB5B732C059E1C15A7EA"
   },
   {
     "id": "BP_LevelObject_Relic_IceCrocodile_C_UAID_A036BC073962B4BE02_1942940570",
@@ -65325,7 +65607,8 @@
     "y": 290440,
     "z": 11820,
     "notes": "Stat = Food Freshness",
-    "color": "#00F0FF"
+    "color": "#00F0FF",
+    "instanceGuid": "92FD41DD46D97AD3752D289C7157C43C"
   },
   {
     "id": "BP_LevelObject_Relic_IceCrocodile_C_UAID_A036BC073962B5BE02_1266725528",
@@ -65336,7 +65619,8 @@
     "y": 283820,
     "z": 3320,
     "notes": "Stat = Food Freshness",
-    "color": "#00F0FF"
+    "color": "#00F0FF",
+    "instanceGuid": "783435C54E08EECC6AD2ECB02FC3CEB0"
   },
   {
     "id": "BP_LevelObject_Relic_IceCrocodile_C_UAID_A036BC073962B5BE02_1556443209",
@@ -65347,7 +65631,8 @@
     "y": 271050,
     "z": 1160,
     "notes": "Stat = Food Freshness",
-    "color": "#00F0FF"
+    "color": "#00F0FF",
+    "instanceGuid": "76EF4D324A3F479CD2FFDE860C015C53"
   },
   {
     "id": "BP_LevelObject_Relic_IceCrocodile_C_UAID_A036BC073962B5BE02_2076293612",
@@ -65358,7 +65643,8 @@
     "y": -433860,
     "z": -565,
     "notes": "Stat = Food Freshness",
-    "color": "#00F0FF"
+    "color": "#00F0FF",
+    "instanceGuid": "B689B22B4B6C3D78E267959157625A11"
   },
   {
     "id": "BP_LevelObject_Relic_IceCrocodile_C_UAID_A036BC073962B6BE02_1459441149",
@@ -65369,7 +65655,8 @@
     "y": 248250,
     "z": -250,
     "notes": "Stat = Food Freshness",
-    "color": "#00F0FF"
+    "color": "#00F0FF",
+    "instanceGuid": "8FAD3FBD49B687BFF4E10798C03DC1A7"
   },
   {
     "id": "BP_LevelObject_Relic_IceCrocodile_C_UAID_A036BC073962B6BE02_1727406563",
@@ -65380,7 +65667,8 @@
     "y": 286320,
     "z": 4560,
     "notes": "Stat = Food Freshness",
-    "color": "#00F0FF"
+    "color": "#00F0FF",
+    "instanceGuid": "49E856994E39C5B552F32AAA2F549E1D"
   },
   {
     "id": "BP_LevelObject_Relic_IceCrocodile_C_UAID_A036BC073962B6BE02_2027727422",
@@ -65391,7 +65679,8 @@
     "y": 349900,
     "z": -1947,
     "notes": "Stat = Food Freshness",
-    "color": "#00F0FF"
+    "color": "#00F0FF",
+    "instanceGuid": "90F20D7743A97B7C6506AC96E607B784"
   },
   {
     "id": "BP_LevelObject_Relic_IceCrocodile_C_UAID_A036BC073962B7BE02_1124705023",
@@ -65402,7 +65691,8 @@
     "y": 365390,
     "z": -315,
     "notes": "Stat = Food Freshness",
-    "color": "#00F0FF"
+    "color": "#00F0FF",
+    "instanceGuid": "DA4F5D90418D6EF0636B7095D69E0224"
   },
   {
     "id": "BP_LevelObject_Relic_IceCrocodile_C_UAID_A036BC073962B9BE02_1086383796",
@@ -65413,7 +65703,8 @@
     "y": 414520,
     "z": -735,
     "notes": "Stat = Food Freshness",
-    "color": "#00F0FF"
+    "color": "#00F0FF",
+    "instanceGuid": "8639D59447BC04FED463BDAF636A16A0"
   },
   {
     "id": "BP_LevelObject_Relic_IceCrocodile_C_UAID_A036BC073962B9BE02_1609908225",
@@ -65424,7 +65715,8 @@
     "y": 496610,
     "z": -2100,
     "notes": "Stat = Food Freshness",
-    "color": "#00F0FF"
+    "color": "#00F0FF",
+    "instanceGuid": "7D2A798E4789F3E40138CC959560521B"
   },
   {
     "id": "BP_LevelObject_Relic_IceCrocodile_C_UAID_A036BC073962B9BE02_1914136384",
@@ -65435,7 +65727,8 @@
     "y": 460970,
     "z": 250,
     "notes": "Stat = Food Freshness",
-    "color": "#00F0FF"
+    "color": "#00F0FF",
+    "instanceGuid": "485681334C29882164C712B7D37693AF"
   },
   {
     "id": "BP_LevelObject_Relic_IceCrocodile_C_UAID_A036BC073962BABE02_1370728919",
@@ -65446,7 +65739,8 @@
     "y": 438550,
     "z": -1630,
     "notes": "Stat = Food Freshness",
-    "color": "#00F0FF"
+    "color": "#00F0FF",
+    "instanceGuid": "32F6C2BC4D45F586B95B1096259D5A22"
   },
   {
     "id": "BP_LevelObject_Relic_IceCrocodile_C_UAID_A036BC073962BABE02_1758005214",
@@ -65457,7 +65751,8 @@
     "y": 408730,
     "z": -2087,
     "notes": "Stat = Food Freshness",
-    "color": "#00F0FF"
+    "color": "#00F0FF",
+    "instanceGuid": "1FE0AA944D1D727FB6632BAF31F1E5C1"
   },
   {
     "id": "BP_LevelObject_Relic_IceCrocodile_C_UAID_A036BC073962BABE02_1977449602",
@@ -65468,7 +65763,8 @@
     "y": 385170,
     "z": -2103,
     "notes": "Stat = Food Freshness",
-    "color": "#00F0FF"
+    "color": "#00F0FF",
+    "instanceGuid": "9F6730EA455E05EA64DEDD98ED7455D6"
   },
   {
     "id": "BP_LevelObject_Relic_IceCrocodile_C_UAID_A036BC073962BABE02_2107501863",
@@ -65479,7 +65775,8 @@
     "y": 302670,
     "z": -2115,
     "notes": "Stat = Food Freshness",
-    "color": "#00F0FF"
+    "color": "#00F0FF",
+    "instanceGuid": "D3C4474B43682BCF2257AA842E431A7A"
   },
   {
     "id": "BP_LevelObject_Relic_IceCrocodile_C_UAID_A036BC073962BBBE02_1246296211",
@@ -65490,7 +65787,8 @@
     "y": 317520,
     "z": 5830,
     "notes": "Stat = Food Freshness",
-    "color": "#00F0FF"
+    "color": "#00F0FF",
+    "instanceGuid": "4033D8964DF51E820083DA8349DD0821"
   },
   {
     "id": "BP_LevelObject_Relic_IceCrocodile_C_UAID_A036BC073962BBBE02_1842079742",
@@ -65501,7 +65799,8 @@
     "y": 388720,
     "z": 1318,
     "notes": "Stat = Food Freshness",
-    "color": "#00F0FF"
+    "color": "#00F0FF",
+    "instanceGuid": "2A8C4D5F4321B255640E46A446964495"
   },
   {
     "id": "BP_LevelObject_Relic_IceCrocodile_C_UAID_A036BC073962BCBE02_1396837446",
@@ -65512,7 +65811,8 @@
     "y": 291840,
     "z": 14423,
     "notes": "Stat = Food Freshness",
-    "color": "#00F0FF"
+    "color": "#00F0FF",
+    "instanceGuid": "68BCAA004522AAF3D8CC3BA7D281CB47"
   },
   {
     "id": "BP_LevelObject_Relic_IceCrocodile_C_UAID_A036BC073962BCBE02_1784332990",
@@ -65523,7 +65823,8 @@
     "y": 354630,
     "z": 4834,
     "notes": "Stat = Food Freshness",
-    "color": "#00F0FF"
+    "color": "#00F0FF",
+    "instanceGuid": "FFC9C90642A597D1745C53B919632C89"
   },
   {
     "id": "BP_LevelObject_Relic_IceCrocodile_C_UAID_A036BC073962BCBE02_1990874575",
@@ -65534,7 +65835,8 @@
     "y": 400750,
     "z": 12087,
     "notes": "Stat = Food Freshness",
-    "color": "#00F0FF"
+    "color": "#00F0FF",
+    "instanceGuid": "DB7F2A254F9B5B8A8D60169798EB142C"
   },
   {
     "id": "BP_LevelObject_Relic_IceCrocodile_C_UAID_A036BC073962BDBE02_1092470378",
@@ -65545,7 +65847,8 @@
     "y": 371580,
     "z": 2190,
     "notes": "Stat = Food Freshness",
-    "color": "#00F0FF"
+    "color": "#00F0FF",
+    "instanceGuid": "1ADC7A1E4B1A95106DEC11B0A7EFF5B0"
   },
   {
     "id": "BP_LevelObject_Relic_IceCrocodile_C_UAID_A036BC073962BEBE02_1829951855",
@@ -65556,7 +65859,8 @@
     "y": 438420,
     "z": 12900,
     "notes": "Stat = Food Freshness",
-    "color": "#00F0FF"
+    "color": "#00F0FF",
+    "instanceGuid": "B95E8C944B40AFED6461DF8103BD0C68"
   },
   {
     "id": "BP_LevelObject_Relic_IceCrocodile_C_UAID_A036BC073962BFBE02_1459128827",
@@ -65567,7 +65871,8 @@
     "y": 360140,
     "z": 7890,
     "notes": "Stat = Food Freshness",
-    "color": "#00F0FF"
+    "color": "#00F0FF",
+    "instanceGuid": "22EDC7084124092A25C12682DF70B1C8"
   },
   {
     "id": "BP_LevelObject_Relic_IceCrocodile_C_UAID_A036BC073962BFBE02_1872723928",
@@ -65578,7 +65883,8 @@
     "y": 338080,
     "z": 1940,
     "notes": "Stat = Food Freshness",
-    "color": "#00F0FF"
+    "color": "#00F0FF",
+    "instanceGuid": "1BA43F074DF2D70C608201B4492EE8B0"
   },
   {
     "id": "BP_LevelObject_Relic_IceCrocodile_C_UAID_A036BC073962C0BE02_1304081656",
@@ -65589,7 +65895,8 @@
     "y": 445360,
     "z": 11694,
     "notes": "Stat = Food Freshness",
-    "color": "#00F0FF"
+    "color": "#00F0FF",
+    "instanceGuid": "F0E02EC346D296B6ECC978B039EBFF0D"
   },
   {
     "id": "BP_LevelObject_Relic_IceCrocodile_C_UAID_A036BC073962C0BE02_1517995125",
@@ -65600,7 +65907,8 @@
     "y": 413060,
     "z": 16770,
     "notes": "Stat = Food Freshness",
-    "color": "#00F0FF"
+    "color": "#00F0FF",
+    "instanceGuid": "F5A3D1924C8298C032D3DA8DEEAD48C7"
   },
   {
     "id": "BP_LevelObject_Relic_IceCrocodile_C_UAID_A036BC073962C2BE02_1919287389",
@@ -65611,7 +65919,8 @@
     "y": 366330,
     "z": 10515,
     "notes": "Stat = Food Freshness",
-    "color": "#00F0FF"
+    "color": "#00F0FF",
+    "instanceGuid": "41A7781C480638C0D940158A24381E14"
   },
   {
     "id": "BP_LevelObject_Relic_Penguin_C_UAID_A036BC073962C8BD02_1423366127",
@@ -65622,7 +65931,8 @@
     "y": -51430,
     "z": 17854,
     "notes": "Stat = Swimming",
-    "color": "#3D9BFF"
+    "color": "#3D9BFF",
+    "instanceGuid": "ACAAADBE493C143A48C8809E3D93B8FD"
   },
   {
     "id": "BP_LevelObject_Relic_Penguin_C_UAID_A036BC073962C8BD02_1945459568",
@@ -65633,7 +65943,8 @@
     "y": -49330,
     "z": 15650,
     "notes": "Stat = Swimming",
-    "color": "#3D9BFF"
+    "color": "#3D9BFF",
+    "instanceGuid": "C91C7E2641E860FC2F2FDF81149DF63F"
   },
   {
     "id": "BP_LevelObject_Relic_Penguin_C_UAID_A036BC073962CABD02_1462699475",
@@ -65644,7 +65955,8 @@
     "y": -106880,
     "z": 33072,
     "notes": "Stat = Swimming",
-    "color": "#3D9BFF"
+    "color": "#3D9BFF",
+    "instanceGuid": "B6E9DEC74A8491EA288C64A7925D755D"
   },
   {
     "id": "BP_LevelObject_Relic_Penguin_C_UAID_A036BC073962CBBD02_1593051940",
@@ -65655,7 +65967,8 @@
     "y": -151170,
     "z": 14930,
     "notes": "Stat = Swimming",
-    "color": "#3D9BFF"
+    "color": "#3D9BFF",
+    "instanceGuid": "52BAD1D3401CC7FE16CC6183E040FA40"
   },
   {
     "id": "BP_LevelObject_Relic_Penguin_C_UAID_A036BC073962CCBD02_1859748225",
@@ -65666,7 +65979,8 @@
     "y": 512960,
     "z": 970,
     "notes": "Stat = Swimming",
-    "color": "#3D9BFF"
+    "color": "#3D9BFF",
+    "instanceGuid": "26B6D16944F2D72BF7F112AD3A65F404"
   },
   {
     "id": "BP_LevelObject_Relic_Penguin_C_UAID_A036BC073962CDBD02_1795756187",
@@ -65677,7 +65991,8 @@
     "y": -133790,
     "z": 36860,
     "notes": "Stat = Swimming",
-    "color": "#3D9BFF"
+    "color": "#3D9BFF",
+    "instanceGuid": "47BAA52D4C73959A9D71E490F49C941B"
   },
   {
     "id": "BP_LevelObject_Relic_Penguin_C_UAID_A036BC073962D1BD02_1803980359",
@@ -65688,7 +66003,8 @@
     "y": -90930,
     "z": 21964,
     "notes": "Stat = Swimming",
-    "color": "#3D9BFF"
+    "color": "#3D9BFF",
+    "instanceGuid": "6E9E854341332FDF79074C97C5A8C5A7"
   },
   {
     "id": "BP_LevelObject_Relic_Penguin_C_UAID_A036BC073962D2BD02_1269964151",
@@ -65699,7 +66015,8 @@
     "y": -120200,
     "z": 9570,
     "notes": "Stat = Swimming",
-    "color": "#3D9BFF"
+    "color": "#3D9BFF",
+    "instanceGuid": "0CC8297B43C4BB5A7937B09F347EEB87"
   },
   {
     "id": "BP_LevelObject_Relic_Penguin_C_UAID_A036BC073962D3BD02_1537744703",
@@ -65710,7 +66027,8 @@
     "y": -118180,
     "z": 36660,
     "notes": "Stat = Swimming",
-    "color": "#3D9BFF"
+    "color": "#3D9BFF",
+    "instanceGuid": "67EC8C1A432CCAA5D042E8B1AFD508A2"
   },
   {
     "id": "BP_LevelObject_Relic_Penguin_C_UAID_A036BC073962D5BD02_1751636792",
@@ -65721,7 +66039,8 @@
     "y": -118760,
     "z": 43710,
     "notes": "Stat = Swimming",
-    "color": "#3D9BFF"
+    "color": "#3D9BFF",
+    "instanceGuid": "362CD8914499751D2C363294EA06BDFB"
   },
   {
     "id": "BP_LevelObject_Relic_Penguin_C_UAID_A036BC073962D6BD02_1666072266",
@@ -65732,7 +66051,8 @@
     "y": -65120,
     "z": 1383,
     "notes": "Stat = Swimming",
-    "color": "#3D9BFF"
+    "color": "#3D9BFF",
+    "instanceGuid": "AAB827314368ED4AF24A50B7A82CFEFD"
   },
   {
     "id": "BP_LevelObject_Relic_Penguin_C_UAID_A036BC073962D7BD02_1199425868",
@@ -65743,7 +66063,8 @@
     "y": -377002.9,
     "z": -1607.7408,
     "notes": "Stat = Swimming",
-    "color": "#3D9BFF"
+    "color": "#3D9BFF",
+    "instanceGuid": "1D1B53924D75C41B88EB498D493A8EDB"
   },
   {
     "id": "BP_LevelObject_Relic_Penguin_C_UAID_A036BC073962ECBB02_1197173455",
@@ -65754,7 +66075,8 @@
     "y": -8360,
     "z": 405,
     "notes": "Stat = Swimming",
-    "color": "#3D9BFF"
+    "color": "#3D9BFF",
+    "instanceGuid": "4A5D64F94EE659355F6B76B50926B5E3"
   },
   {
     "id": "BP_LevelObject_Relic_Penguin_C_UAID_A036BC073962EEBB02_1420015995",
@@ -65765,7 +66087,8 @@
     "y": 5240,
     "z": 2544,
     "notes": "Stat = Swimming",
-    "color": "#3D9BFF"
+    "color": "#3D9BFF",
+    "instanceGuid": "96A9DC2C462063F64AB985827FA2D999"
   },
   {
     "id": "BP_LevelObject_Relic_Penguin_C_UAID_A036BC073962EEBB02_1799555252",
@@ -65776,7 +66099,8 @@
     "y": 19600,
     "z": -1960,
     "notes": "Stat = Swimming",
-    "color": "#3D9BFF"
+    "color": "#3D9BFF",
+    "instanceGuid": "FCC945244F2DAEC68C0F8791647808B5"
   },
   {
     "id": "BP_LevelObject_Relic_Penguin_C_UAID_A036BC073962EFBB02_1727482011",
@@ -65787,7 +66111,8 @@
     "y": -14550,
     "z": -1712,
     "notes": "Stat = Swimming",
-    "color": "#3D9BFF"
+    "color": "#3D9BFF",
+    "instanceGuid": "3104D410475C7E6BD798EE92F1BE4C45"
   },
   {
     "id": "BP_LevelObject_Relic_Penguin_C_UAID_A036BC073962EFBB02_2049836521",
@@ -65798,7 +66123,8 @@
     "y": -30690,
     "z": 10247,
     "notes": "Stat = Swimming",
-    "color": "#3D9BFF"
+    "color": "#3D9BFF",
+    "instanceGuid": "5AD0BE414CEFBA290E53DA816EB10A58"
   },
   {
     "id": "BP_LevelObject_Relic_Penguin_C_UAID_A036BC073962F0BB02_1584177975",
@@ -65809,7 +66135,8 @@
     "y": -62690,
     "z": 6014,
     "notes": "Stat = Swimming",
-    "color": "#3D9BFF"
+    "color": "#3D9BFF",
+    "instanceGuid": "FEBE2E8E448C73CDD27E65B9EEAFBEFB"
   },
   {
     "id": "BP_LevelObject_Relic_Penguin_C_UAID_A036BC073962F0BB02_1761878092",
@@ -65820,7 +66147,8 @@
     "y": -85870,
     "z": 2600,
     "notes": "Stat = Swimming",
-    "color": "#3D9BFF"
+    "color": "#3D9BFF",
+    "instanceGuid": "7D4700144B8B45B598681EA44E8A6E27"
   },
   {
     "id": "BP_LevelObject_Relic_Penguin_C_UAID_A036BC073962F0BB02_2054454187",
@@ -65831,7 +66159,8 @@
     "y": -113800,
     "z": -1350,
     "notes": "Stat = Swimming",
-    "color": "#3D9BFF"
+    "color": "#3D9BFF",
+    "instanceGuid": "49438D0747707510808340AB4456B46B"
   },
   {
     "id": "BP_LevelObject_Relic_Penguin_C_UAID_A036BC073962F1BB02_1251204576",
@@ -65842,7 +66171,8 @@
     "y": -153860,
     "z": -1827,
     "notes": "Stat = Swimming",
-    "color": "#3D9BFF"
+    "color": "#3D9BFF",
+    "instanceGuid": "A91E67B04785D8A35B7D31B43E73887F"
   },
   {
     "id": "BP_LevelObject_Relic_Penguin_C_UAID_A036BC073962F1BB02_1555845775",
@@ -65853,7 +66183,8 @@
     "y": -211450,
     "z": -405,
     "notes": "Stat = Swimming",
-    "color": "#3D9BFF"
+    "color": "#3D9BFF",
+    "instanceGuid": "D036C10448DCA4F9C51920AB0477C0D5"
   },
   {
     "id": "BP_LevelObject_Relic_Penguin_C_UAID_A036BC073962F2BB02_1764292006",
@@ -65864,7 +66195,8 @@
     "y": -222270,
     "z": -863,
     "notes": "Stat = Swimming",
-    "color": "#3D9BFF"
+    "color": "#3D9BFF",
+    "instanceGuid": "464C46984B941859E29354B3382CC2AC"
   },
   {
     "id": "BP_LevelObject_Relic_Penguin_C_UAID_A036BC073962F3BB02_1192900267",
@@ -65875,7 +66207,8 @@
     "y": -221990,
     "z": -404,
     "notes": "Stat = Swimming",
-    "color": "#3D9BFF"
+    "color": "#3D9BFF",
+    "instanceGuid": "59798CA34C58B235E83551BBC728F674"
   },
   {
     "id": "BP_LevelObject_Relic_Penguin_C_UAID_A036BC073962F3BB02_2007342394",
@@ -65886,7 +66219,8 @@
     "y": -209210,
     "z": 2874,
     "notes": "Stat = Swimming",
-    "color": "#3D9BFF"
+    "color": "#3D9BFF",
+    "instanceGuid": "A106CA3A4132921D1421788A0E372503"
   },
   {
     "id": "BP_LevelObject_Relic_Penguin_C_UAID_A036BC073962F4BB02_1128474676",
@@ -65897,7 +66231,8 @@
     "y": -192720,
     "z": 2963,
     "notes": "Stat = Swimming",
-    "color": "#3D9BFF"
+    "color": "#3D9BFF",
+    "instanceGuid": "F9E1E7CF47FBC7AB72B7FD939DB12DED"
   },
   {
     "id": "BP_LevelObject_Relic_Penguin_C_UAID_A036BC073962F4BB02_1477167907",
@@ -65908,7 +66243,8 @@
     "y": -122400,
     "z": 2305,
     "notes": "Stat = Swimming",
-    "color": "#3D9BFF"
+    "color": "#3D9BFF",
+    "instanceGuid": "8A90507C4072E64608261F823D164154"
   },
   {
     "id": "BP_LevelObject_Relic_Penguin_C_UAID_A036BC073962F4BB02_1652912020",
@@ -65919,7 +66255,8 @@
     "y": -88310,
     "z": 570,
     "notes": "Stat = Swimming",
-    "color": "#3D9BFF"
+    "color": "#3D9BFF",
+    "instanceGuid": "30CE394347741F55E161038548849ACA"
   },
   {
     "id": "BP_LevelObject_Relic_Penguin_C_UAID_A036BC073962F4BB02_1852752155",
@@ -65930,7 +66267,8 @@
     "y": -80990,
     "z": -2085,
     "notes": "Stat = Swimming",
-    "color": "#3D9BFF"
+    "color": "#3D9BFF",
+    "instanceGuid": "E430975543459ED5CF7F4D9CD848A5C1"
   },
   {
     "id": "BP_LevelObject_Relic_Penguin_C_UAID_A036BC073962F5BB02_1099329423",
@@ -65941,7 +66279,8 @@
     "y": -60160,
     "z": 11243,
     "notes": "Stat = Swimming",
-    "color": "#3D9BFF"
+    "color": "#3D9BFF",
+    "instanceGuid": "2DB7E54844E5A67A1A20258F66C86F32"
   },
   {
     "id": "BP_LevelObject_Relic_LazyDragon_C_UAID_A036BC07396261C502_1320523882",
@@ -65952,7 +66291,8 @@
     "y": -132160,
     "z": 5980,
     "notes": "Stat = Experience Gain",
-    "color": "rainbow"
+    "color": "rainbow",
+    "instanceGuid": "4B80EA6A48055D7D99F889BC1EA77B3C"
   },
   {
     "id": "BP_LevelObject_Relic_LazyDragon_C_UAID_A036BC073962F0C502_1347589621",
@@ -65963,7 +66303,8 @@
     "y": 91220,
     "z": 51250,
     "notes": "Stat = Experience Gain",
-    "color": "rainbow"
+    "color": "rainbow",
+    "instanceGuid": "0F672746491B829BF0B44FBF212C0066"
   },
   {
     "id": "BP_LevelObject_Relic_LazyDragon_C_UAID_A036BC073962F3C502_2012714481",
@@ -65974,7 +66315,8 @@
     "y": 388870,
     "z": 2180,
     "notes": "Stat = Experience Gain",
-    "color": "rainbow"
+    "color": "rainbow",
+    "instanceGuid": "550EDF6940B6ED14E7766ABEAF65F0C9"
   },
   {
     "id": "BP_LevelObject_Relic_LazyDragon_C_UAID_A036BC073962F7C502_1822361047",
@@ -65985,7 +66327,8 @@
     "y": -97150,
     "z": 24150,
     "notes": "Stat = Experience Gain",
-    "color": "rainbow"
+    "color": "rainbow",
+    "instanceGuid": "677F4E8847E539D6372DF1977044E166"
   },
   {
     "id": "BP_LevelObject_Relic_FlameBambi_C_UAID_A036BC07396295BB02_1789174701",
@@ -65996,7 +66339,8 @@
     "y": 127920,
     "z": -845,
     "notes": "Stat = Jump Height",
-    "color": "#FF2E2E"
+    "color": "#FF2E2E",
+    "instanceGuid": "F9441EDD491AB9286C65A695BE0281CC"
   },
   {
     "id": "BP_LevelObject_Relic_FlameBambi_C_UAID_A036BC07396296BB02_1201373016",
@@ -66007,7 +66351,8 @@
     "y": 148540,
     "z": -45,
     "notes": "Stat = Jump Height",
-    "color": "#FF2E2E"
+    "color": "#FF2E2E",
+    "instanceGuid": "E8CBD63B487144868C3CC29E4C003620"
   },
   {
     "id": "BP_LevelObject_Relic_FlameBambi_C_UAID_A036BC07396296BB02_1363758211",
@@ -66018,7 +66363,8 @@
     "y": 134360,
     "z": 990,
     "notes": "Stat = Jump Height",
-    "color": "#FF2E2E"
+    "color": "#FF2E2E",
+    "instanceGuid": "3FBC3E624F32A6DA78672A85DAD6677F"
   },
   {
     "id": "BP_LevelObject_Relic_FlameBambi_C_UAID_A036BC07396296BB02_1615445618",
@@ -66029,7 +66375,8 @@
     "y": 116180,
     "z": 350,
     "notes": "Stat = Jump Height",
-    "color": "#FF2E2E"
+    "color": "#FF2E2E",
+    "instanceGuid": "FDE408BB4BCC31CA6742738292074069"
   },
   {
     "id": "BP_LevelObject_Relic_FlameBambi_C_UAID_A036BC07396296BB02_1876344111",
@@ -66040,7 +66387,8 @@
     "y": 101920,
     "z": 835,
     "notes": "Stat = Jump Height",
-    "color": "#FF2E2E"
+    "color": "#FF2E2E",
+    "instanceGuid": "F33784CE48D17D4D659AEDA0F068BFC5"
   },
   {
     "id": "BP_LevelObject_Relic_FlameBambi_C_UAID_A036BC07396296BB02_2034068272",
@@ -66051,7 +66399,8 @@
     "y": 112370,
     "z": 7815,
     "notes": "Stat = Jump Height",
-    "color": "#FF2E2E"
+    "color": "#FF2E2E",
+    "instanceGuid": "A1533F8C44FC716D3BF84680DBBD8189"
   },
   {
     "id": "BP_LevelObject_Relic_FlameBambi_C_UAID_A036BC07396297BB02_1638593718",
@@ -66062,7 +66411,8 @@
     "y": 126140,
     "z": 7815,
     "notes": "Stat = Jump Height",
-    "color": "#FF2E2E"
+    "color": "#FF2E2E",
+    "instanceGuid": "F253C6A541748C266D9FB5AADD2B65F5"
   },
   {
     "id": "BP_LevelObject_Relic_FlameBambi_C_UAID_A036BC07396297BB02_2042982514",
@@ -66073,7 +66423,8 @@
     "y": 163260,
     "z": 7447,
     "notes": "Stat = Jump Height",
-    "color": "#FF2E2E"
+    "color": "#FF2E2E",
+    "instanceGuid": "F24EED1E4FA885DD80FDD382316CB0F9"
   },
   {
     "id": "BP_LevelObject_Relic_FlameBambi_C_UAID_A036BC07396298BB02_2140398381",
@@ -66084,7 +66435,8 @@
     "y": 169950,
     "z": 17250,
     "notes": "Stat = Jump Height",
-    "color": "#FF2E2E"
+    "color": "#FF2E2E",
+    "instanceGuid": "12EC7D1F499BDD807EAFDD93009FEDD0"
   },
   {
     "id": "BP_LevelObject_Relic_FlameBambi_C_UAID_A036BC07396299BB02_1393961700",
@@ -66095,7 +66447,8 @@
     "y": 116950,
     "z": 16700,
     "notes": "Stat = Jump Height",
-    "color": "#FF2E2E"
+    "color": "#FF2E2E",
+    "instanceGuid": "6F26D2E4425759859DBCBD870AAF0083"
   },
   {
     "id": "BP_LevelObject_Relic_FlameBambi_C_UAID_A036BC0739629ABB02_1246390763",
@@ -66106,7 +66459,8 @@
     "y": 123290,
     "z": 6825,
     "notes": "Stat = Jump Height",
-    "color": "#FF2E2E"
+    "color": "#FF2E2E",
+    "instanceGuid": "126AF85646BB318D346031B03D867560"
   },
   {
     "id": "BP_LevelObject_Relic_FlameBambi_C_UAID_A036BC0739629ABB02_1379406970",
@@ -66117,7 +66471,8 @@
     "y": 111360,
     "z": 3690,
     "notes": "Stat = Jump Height",
-    "color": "#FF2E2E"
+    "color": "#FF2E2E",
+    "instanceGuid": "8F9AF6BF4D3F2760C495638F5C343452"
   },
   {
     "id": "BP_LevelObject_Relic_FlameBambi_C_UAID_A036BC0739629BBB02_1526180284",
@@ -66128,7 +66483,8 @@
     "y": 93760,
     "z": 7533,
     "notes": "Stat = Jump Height",
-    "color": "#FF2E2E"
+    "color": "#FF2E2E",
+    "instanceGuid": "18C85CF341284CB6097E6A849801BCEC"
   },
   {
     "id": "BP_LevelObject_Relic_FlameBambi_C_UAID_A036BC073962D9BB02_1760892171",
@@ -66139,7 +66495,8 @@
     "y": 35380,
     "z": 7720,
     "notes": "Stat = Jump Height",
-    "color": "#FF2E2E"
+    "color": "#FF2E2E",
+    "instanceGuid": "030A86174A276F5993284F85BA4B6409"
   },
   {
     "id": "BP_LevelObject_Relic_FlameBambi_C_UAID_A036BC073962DABB02_1120824672",
@@ -66150,7 +66507,8 @@
     "y": -11770,
     "z": 6580,
     "notes": "Stat = Jump Height",
-    "color": "#FF2E2E"
+    "color": "#FF2E2E",
+    "instanceGuid": "A4A3C7B34A4486AB4E97F5BF853766B9"
   },
   {
     "id": "BP_LevelObject_Relic_FlameBambi_C_UAID_A036BC073962DABB02_1633305835",
@@ -66161,7 +66519,8 @@
     "y": -35980,
     "z": 28770,
     "notes": "Stat = Jump Height",
-    "color": "#FF2E2E"
+    "color": "#FF2E2E",
+    "instanceGuid": "53BC659C4BF6436B628692BAB7152083"
   },
   {
     "id": "BP_LevelObject_Relic_FlameBambi_C_UAID_A036BC073962DABB02_1799964942",
@@ -66172,7 +66531,8 @@
     "y": -21710,
     "z": 22580,
     "notes": "Stat = Jump Height",
-    "color": "#FF2E2E"
+    "color": "#FF2E2E",
+    "instanceGuid": "7F589A664D52E372164F8CA86573939E"
   },
   {
     "id": "BP_LevelObject_Relic_FlameBambi_C_UAID_A036BC073962DFBB02_1725470958",
@@ -66183,7 +66543,8 @@
     "y": 9300,
     "z": 23362,
     "notes": "Stat = Jump Height",
-    "color": "#FF2E2E"
+    "color": "#FF2E2E",
+    "instanceGuid": "1FF09CAA4AB426B88A5691849B4541F7"
   },
   {
     "id": "BP_LevelObject_Relic_FlameBambi_C_UAID_A036BC073962DFBB02_2094930147",
@@ -66194,7 +66555,8 @@
     "y": 43700,
     "z": 32524,
     "notes": "Stat = Jump Height",
-    "color": "#FF2E2E"
+    "color": "#FF2E2E",
+    "instanceGuid": "B756349E4BD388F457A72A89A9F754B1"
   },
   {
     "id": "BP_LevelObject_Relic_FlameBambi_C_UAID_A036BC073962E0BB02_1260969693",
@@ -66205,7 +66567,8 @@
     "y": 46140,
     "z": 23416,
     "notes": "Stat = Jump Height",
-    "color": "#FF2E2E"
+    "color": "#FF2E2E",
+    "instanceGuid": "6A8633B546D6CCFF2AA7F6984087A1EE"
   },
   {
     "id": "BP_LevelObject_Relic_FlameBambi_C_UAID_A036BC073962E0BB02_1706816967",
@@ -66216,7 +66579,8 @@
     "y": 63690,
     "z": 29030,
     "notes": "Stat = Jump Height",
-    "color": "#FF2E2E"
+    "color": "#FF2E2E",
+    "instanceGuid": "9C445E4F44B038F7574D45AB0D36BF58"
   },
   {
     "id": "BP_LevelObject_Relic_FlameBambi_C_UAID_A036BC073962E0BB02_1939655115",
@@ -66227,7 +66591,8 @@
     "y": 98190,
     "z": 48525,
     "notes": "Stat = Jump Height",
-    "color": "#FF2E2E"
+    "color": "#FF2E2E",
+    "instanceGuid": "002C8A3349443E442D477BBCCCDC0B16"
   },
   {
     "id": "BP_LevelObject_Relic_FlameBambi_C_UAID_A036BC073962E1BB02_1152023511",
@@ -66238,7 +66603,8 @@
     "y": 77140,
     "z": 56570,
     "notes": "Stat = Jump Height",
-    "color": "#FF2E2E"
+    "color": "#FF2E2E",
+    "instanceGuid": "7AD0DC6643089BAAB0F0FC81608BB834"
   },
   {
     "id": "BP_LevelObject_Relic_FlameBambi_C_UAID_A036BC073962E1BB02_1700812785",
@@ -66249,7 +66615,8 @@
     "y": 222490,
     "z": 20955,
     "notes": "Stat = Jump Height",
-    "color": "#FF2E2E"
+    "color": "#FF2E2E",
+    "instanceGuid": "88F75FA241F8874B0C5045A2E995F013"
   },
   {
     "id": "BP_LevelObject_Relic_FlameBambi_C_UAID_A036BC073962E3BB02_1344676640",
@@ -66260,7 +66627,8 @@
     "y": 199960,
     "z": 7782,
     "notes": "Stat = Jump Height",
-    "color": "#FF2E2E"
+    "color": "#FF2E2E",
+    "instanceGuid": "199521824B81B5669F558DAB155E229F"
   },
   {
     "id": "BP_LevelObject_Relic_FlameBambi_C_UAID_A036BC073962E3BB02_1493038759",
@@ -66271,7 +66639,8 @@
     "y": 179700,
     "z": 11163,
     "notes": "Stat = Jump Height",
-    "color": "#FF2E2E"
+    "color": "#FF2E2E",
+    "instanceGuid": "191D80C346B731293D17898CE7B2693C"
   },
   {
     "id": "BP_LevelObject_Relic_FlameBambi_C_UAID_A036BC073962E3BB02_1914511937",
@@ -66282,7 +66651,8 @@
     "y": 104160,
     "z": 2420,
     "notes": "Stat = Jump Height",
-    "color": "#FF2E2E"
+    "color": "#FF2E2E",
+    "instanceGuid": "BBFBAC454088B8EFE93DFDBDCD9F54B9"
   },
   {
     "id": "BP_LevelObject_Relic_FlameBambi_C_UAID_A036BC073962E4BB02_1566770295",
@@ -66293,7 +66663,8 @@
     "y": 66220,
     "z": 17040,
     "notes": "Stat = Jump Height",
-    "color": "#FF2E2E"
+    "color": "#FF2E2E",
+    "instanceGuid": "E5C36AA548AAA06EB5DD0E93B8B26C96"
   },
   {
     "id": "BP_LevelObject_Relic_FlameBambi_C_UAID_A036BC073962E4BB02_1853932508",
@@ -66304,7 +66675,8 @@
     "y": 44790,
     "z": 17260,
     "notes": "Stat = Jump Height",
-    "color": "#FF2E2E"
+    "color": "#FF2E2E",
+    "instanceGuid": "47717EE44C700E8C7F47418DEBD8E221"
   },
   {
     "id": "BP_LevelObject_Relic_FlameBambi_C_UAID_A036BC073962E4BB02_2046449636",
@@ -66315,7 +66687,8 @@
     "y": 68030,
     "z": 40942,
     "notes": "Stat = Jump Height",
-    "color": "#FF2E2E"
+    "color": "#FF2E2E",
+    "instanceGuid": "4EB1487E4901F4CBD0B78DB2969D1C1D"
   },
   {
     "id": "BP_LevelObject_Relic_Monkey_C_UAID_A036BC07396292C002_1771335118",
@@ -66326,7 +66699,8 @@
     "y": -413810,
     "z": -343,
     "notes": "Stat = Climbing",
-    "color": "#00F0C8"
+    "color": "#00F0C8",
+    "instanceGuid": "D6B00DCE4BE2EE5716E3338E8972B1A8"
   },
   {
     "id": "BP_LevelObject_Relic_Monkey_C_UAID_A036BC07396294C002_1209802651",
@@ -66337,7 +66711,8 @@
     "y": -374080,
     "z": -1570,
     "notes": "Stat = Climbing",
-    "color": "#00F0C8"
+    "color": "#00F0C8",
+    "instanceGuid": "CAF156F54CCFF99B95680EB4EAC87131"
   },
   {
     "id": "BP_LevelObject_Relic_Monkey_C_UAID_A036BC07396295C002_1785331315",
@@ -66348,7 +66723,8 @@
     "y": -305290,
     "z": 9026.602,
     "notes": "Stat = Climbing",
-    "color": "#00F0C8"
+    "color": "#00F0C8",
+    "instanceGuid": "30D134AB41CFD20CCE28EEBC4E31C61F"
   },
   {
     "id": "BP_LevelObject_Relic_Monkey_C_UAID_A036BC07396297C002_1698849577",
@@ -66359,7 +66735,8 @@
     "y": -246540,
     "z": 4520,
     "notes": "Stat = Climbing",
-    "color": "#00F0C8"
+    "color": "#00F0C8",
+    "instanceGuid": "F715C8ED4EA61C8886C78097878B9233"
   },
   {
     "id": "BP_LevelObject_Relic_Monkey_C_UAID_A036BC07396297C002_2036220270",
@@ -66370,7 +66747,8 @@
     "y": -222000,
     "z": 17648,
     "notes": "Stat = Climbing",
-    "color": "#00F0C8"
+    "color": "#00F0C8",
+    "instanceGuid": "14234DC74933E98E9EE1C2881D606558"
   },
   {
     "id": "BP_LevelObject_Relic_Monkey_C_UAID_A036BC07396298C002_1691322997",
@@ -66381,7 +66759,8 @@
     "y": -292190,
     "z": 14670,
     "notes": "Stat = Climbing",
-    "color": "#00F0C8"
+    "color": "#00F0C8",
+    "instanceGuid": "55267EAE43F5EC301C9AF2A98CBC0C6A"
   },
   {
     "id": "BP_LevelObject_Relic_Monkey_C_UAID_A036BC07396299C002_1725778033",
@@ -66392,7 +66771,8 @@
     "y": -362810,
     "z": 22457,
     "notes": "Stat = Climbing",
-    "color": "#00F0C8"
+    "color": "#00F0C8",
+    "instanceGuid": "3FC6043F4D8029BA5A8EEA82AA5A5F8D"
   },
   {
     "id": "BP_LevelObject_Relic_Monkey_C_UAID_A036BC0739629AC002_1309637242",
@@ -66403,7 +66783,8 @@
     "y": -353480,
     "z": 7160,
     "notes": "Stat = Climbing",
-    "color": "#00F0C8"
+    "color": "#00F0C8",
+    "instanceGuid": "C3D58E3046102506205D5EA0447A49F2"
   },
   {
     "id": "BP_LevelObject_Relic_Monkey_C_UAID_A036BC0739629CC002_1194863779",
@@ -66414,7 +66795,8 @@
     "y": -360000,
     "z": 32817,
     "notes": "Stat = Climbing",
-    "color": "#00F0C8"
+    "color": "#00F0C8",
+    "instanceGuid": "82F627CD4F695F0A5E7A62BB727EDF33"
   },
   {
     "id": "BP_LevelObject_Relic_Monkey_C_UAID_A036BC073962A2C002_1243046845",
@@ -66425,7 +66807,8 @@
     "y": -359460,
     "z": 620,
     "notes": "Stat = Climbing",
-    "color": "#00F0C8"
+    "color": "#00F0C8",
+    "instanceGuid": "184EBC0644B9C8923DF26588FF8E7130"
   },
   {
     "id": "BP_LevelObject_Relic_Monkey_C_UAID_A036BC073962A4BF02_1322673193",
@@ -66436,7 +66819,8 @@
     "y": -135650,
     "z": 950,
     "notes": "Stat = Climbing",
-    "color": "#00F0C8"
+    "color": "#00F0C8",
+    "instanceGuid": "E34EF97C4B21C0A9F35397B55D11F147"
   },
   {
     "id": "BP_LevelObject_Relic_Monkey_C_UAID_A036BC073962A4BF02_1641235242",
@@ -66447,7 +66831,8 @@
     "y": -151680,
     "z": 5390,
     "notes": "Stat = Climbing",
-    "color": "#00F0C8"
+    "color": "#00F0C8",
+    "instanceGuid": "D43F22AE48EBCB504EE00E8476788DC0"
   },
   {
     "id": "BP_LevelObject_Relic_Monkey_C_UAID_A036BC073962A5BF02_1300392595",
@@ -66458,7 +66843,8 @@
     "y": -173120,
     "z": 3845,
     "notes": "Stat = Climbing",
-    "color": "#00F0C8"
+    "color": "#00F0C8",
+    "instanceGuid": "295A5FC1429C4727D17E92ACBE9746A0"
   },
   {
     "id": "BP_LevelObject_Relic_Monkey_C_UAID_A036BC073962A5BF02_1694949359",
@@ -66469,7 +66855,8 @@
     "y": -230160,
     "z": 3000.5056,
     "notes": "Stat = Climbing",
-    "color": "#00F0C8"
+    "color": "#00F0C8",
+    "instanceGuid": "112FF3FE406DFA679B469AA6080CF501"
   },
   {
     "id": "BP_LevelObject_Relic_Monkey_C_UAID_A036BC073962A6C002_1553069606",
@@ -66480,7 +66867,8 @@
     "y": -383050,
     "z": 8251.941,
     "notes": "Stat = Climbing",
-    "color": "#00F0C8"
+    "color": "#00F0C8",
+    "instanceGuid": "225AE7CB416393A11C016581B32E0EC7"
   },
   {
     "id": "BP_LevelObject_Relic_Monkey_C_UAID_A036BC073962A8C002_1160565079",
@@ -66491,7 +66879,8 @@
     "y": -432930,
     "z": 4730,
     "notes": "Stat = Climbing",
-    "color": "#00F0C8"
+    "color": "#00F0C8",
+    "instanceGuid": "2B05D46B4777203BE63B7AA893DCC1CE"
   },
   {
     "id": "BP_LevelObject_Relic_Monkey_C_UAID_A036BC073962A9C002_1249435887",
@@ -66502,7 +66891,8 @@
     "y": -413650,
     "z": 13630,
     "notes": "Stat = Climbing",
-    "color": "#00F0C8"
+    "color": "#00F0C8",
+    "instanceGuid": "2B421ADA4514F88BCF191BA9281076EF"
   },
   {
     "id": "BP_LevelObject_Relic_Monkey_C_UAID_A036BC073962ACBF02_1587055716",
@@ -66513,7 +66903,8 @@
     "y": -286940,
     "z": -33,
     "notes": "Stat = Climbing",
-    "color": "#00F0C8"
+    "color": "#00F0C8",
+    "instanceGuid": "F50DDCC848745DFDF67BEEA9B3547AEA"
   },
   {
     "id": "BP_LevelObject_Relic_Monkey_C_UAID_A036BC073962B0BF02_1326009451",
@@ -66524,7 +66915,8 @@
     "y": -384330,
     "z": 60,
     "notes": "Stat = Climbing",
-    "color": "#00F0C8"
+    "color": "#00F0C8",
+    "instanceGuid": "9D9B6A92482673D82B5CE2B26260AC8E"
   },
   {
     "id": "BP_LevelObject_Relic_Monkey_C_UAID_A036BC073962B0BF02_1982405205",
@@ -66535,7 +66927,8 @@
     "y": -385230,
     "z": -710,
     "notes": "Stat = Climbing",
-    "color": "#00F0C8"
+    "color": "#00F0C8",
+    "instanceGuid": "AA0B92D9461DE587567AC69CD0D94DEA"
   },
   {
     "id": "BP_LevelObject_Relic_Monkey_C_UAID_A036BC073962B1BF02_1944570257",
@@ -66546,7 +66939,8 @@
     "y": -399660,
     "z": -2050,
     "notes": "Stat = Climbing",
-    "color": "#00F0C8"
+    "color": "#00F0C8",
+    "instanceGuid": "B879AD684DC976C70009A9BF3FB62CE8"
   },
   {
     "id": "BP_LevelObject_Relic_Monkey_C_UAID_A036BC073962B2BF02_1496714934",
@@ -66557,7 +66951,8 @@
     "y": -486560,
     "z": 7490,
     "notes": "Stat = Climbing",
-    "color": "#00F0C8"
+    "color": "#00F0C8",
+    "instanceGuid": "B9E61EAF4C5B95443268AFBB0442CF88"
   },
   {
     "id": "BP_LevelObject_Relic_Monkey_C_UAID_A036BC073962B3BF02_1409625978",
@@ -66568,7 +66963,8 @@
     "y": -490560,
     "z": -1685,
     "notes": "Stat = Climbing",
-    "color": "#00F0C8"
+    "color": "#00F0C8",
+    "instanceGuid": "CE5FD82F48F7858D69588B98E702DC77"
   },
   {
     "id": "BP_LevelObject_Relic_Monkey_C_UAID_A036BC073962B5BF02_1233582685",
@@ -66579,7 +66975,8 @@
     "y": -395270,
     "z": 36455,
     "notes": "Stat = Climbing",
-    "color": "#00F0C8"
+    "color": "#00F0C8",
+    "instanceGuid": "A1E20D7147BB192340FDC2B48BA964D6"
   },
   {
     "id": "BP_LevelObject_Relic_Monkey_C_UAID_A036BC073962B5BF02_2086312496",
@@ -66590,7 +66987,8 @@
     "y": -397300,
     "z": 7818,
     "notes": "Stat = Climbing",
-    "color": "#00F0C8"
+    "color": "#00F0C8",
+    "instanceGuid": "5A83C71946985F46CAC3F59100099BE1"
   },
   {
     "id": "BP_LevelObject_Relic_Monkey_C_UAID_A036BC073962BABF02_1800951066",
@@ -66601,7 +66999,8 @@
     "y": -450000,
     "z": -80,
     "notes": "Stat = Climbing",
-    "color": "#00F0C8"
+    "color": "#00F0C8",
+    "instanceGuid": "ECE41F48405D99D3ACD6BEAFCEDFDBEA"
   },
   {
     "id": "BP_LevelObject_Relic_Monkey_C_UAID_A036BC073962BBBF02_1306517426",
@@ -66612,7 +67011,8 @@
     "y": -462420,
     "z": 9871.576,
     "notes": "Stat = Climbing",
-    "color": "#00F0C8"
+    "color": "#00F0C8",
+    "instanceGuid": "56199DC142544C1E931F559BD71CA6C3"
   },
   {
     "id": "BP_LevelObject_Relic_Monkey_C_UAID_A036BC073962BBBF02_1892012535",
@@ -66623,7 +67023,8 @@
     "y": -467810,
     "z": 14030,
     "notes": "Stat = Climbing",
-    "color": "#00F0C8"
+    "color": "#00F0C8",
+    "instanceGuid": "EC25A49D404EFF603DF52B933E59EC46"
   },
   {
     "id": "BP_LevelObject_Relic_Monkey_C_UAID_A036BC073962E0C002_1916557992",
@@ -66634,7 +67035,8 @@
     "y": -324580,
     "z": 16970,
     "notes": "Stat = Climbing",
-    "color": "#00F0C8"
+    "color": "#00F0C8",
+    "instanceGuid": "D31A23B841921E07753E73BD11AC9A37"
   },
   {
     "id": "BP_LevelObject_Relic_Monkey_C_UAID_A036BC073962E1C002_1413513133",
@@ -66645,7 +67047,8 @@
     "y": -290910,
     "z": 1505,
     "notes": "Stat = Climbing",
-    "color": "#00F0C8"
+    "color": "#00F0C8",
+    "instanceGuid": "6AC77A2146CA0E3246C732AADC7F35A8"
   },
   {
     "id": "BP_LevelObject_Relic_GuardianDog_C_UAID_A036BC07396202C502_1982567044",
@@ -66656,7 +67059,8 @@
     "y": -357740,
     "z": 13310,
     "notes": "Stat = Passive Skill Chance",
-    "color": "rainbow"
+    "color": "rainbow",
+    "instanceGuid": "C988032F41A70D7254DBFE8C1A54B79F"
   },
   {
     "id": "BP_LevelObject_Relic_GuardianDog_C_UAID_A036BC07396287C202_1973509766",
@@ -66667,7 +67071,8 @@
     "y": -734870,
     "z": 24400,
     "notes": "Stat = Passive Skill Chance",
-    "color": "rainbow"
+    "color": "rainbow",
+    "instanceGuid": "238ABE074AE025AE80E3C2AF7B6DDC4C"
   },
   {
     "id": "BP_LevelObject_Relic_GuardianDog_C_UAID_A036BC0739628BC202_2123885656",
@@ -66678,7 +67083,8 @@
     "y": -718800,
     "z": 30460,
     "notes": "Stat = Passive Skill Chance",
-    "color": "rainbow"
+    "color": "rainbow",
+    "instanceGuid": "F264EEF64876384BB7E9E1956600A40E"
   },
   {
     "id": "BP_LevelObject_Relic_GuardianDog_C_UAID_A036BC073962E0C202_1586375816",
@@ -66689,7 +67095,8 @@
     "y": 28823.3,
     "z": 49936.906,
     "notes": "Stat = Passive Skill Chance",
-    "color": "rainbow"
+    "color": "rainbow",
+    "instanceGuid": "277F80A4470F57BC9AACBA91DD894EEC"
   },
   {
     "id": "BP_MonoNPCSpawner_C_UAID_5811222FCA366EBA01_1424841669",
@@ -104672,82 +105079,83 @@
   },
   {
     "id": "BP_PalBossTower_C_UAID_5811222FB8EA227602_1308496689",
-    "name": "Syndicate Tower",
+    "name": "Azure Covenant Tower",
     "layerId": "syndicate_tower",
     "mapId": "palpagos",
     "x": -778215.9,
     "y": -36025.996,
     "z": 60693.29,
-    "bossType": "EPalBossType::8"
+    "bossType": "EPalBossType::SorajimaBoss"
   },
   {
     "id": "BP_PalBossTower_C_UAID_A8A159F9704A790E02_1443939369",
-    "name": "Syndicate Tower",
+    "name": "Bjorn & Bastagor Tower",
     "layerId": "syndicate_tower",
     "mapId": "palpagos",
     "x": -889805.2,
     "y": -435828,
     "z": 19038.922,
-    "bossType": "EPalBossType::7"
+    "bossType": "EPalBossType::VikingBoss"
   },
   {
     "id": "BP_PalBossTower_C_UAID_A8A159F9704A8EF501_1506498459",
-    "name": "Syndicate Tower",
+    "name": "Saya & Selyne Tower",
     "layerId": "syndicate_tower",
     "mapId": "palpagos",
     "x": -29427.572,
     "y": -115900.055,
     "z": 6225.5356,
-    "bossType": "EPalBossType::EPalBossType_MAX"
+    "bossType": "EPalBossType::SakurajimaBoss"
   },
   {
     "id": "BP_PalBossTower_KingWhale_C_UAID_A0AD9F2C6CDEFCBF02_1743569741",
-    "name": "Syndicate Tower",
+    "name": "Xenolord Tower",
     "layerId": "syndicate_tower",
     "mapId": "palpagos",
     "x": -108093.81,
     "y": 77936.07,
-    "z": 407.61142
+    "z": 407.61142,
+    "bossType": "EPalBossType::KingWhale"
   },
   {
     "id": "BP_PalBossTower_LastBoss_C_UAID_A0AD9F2C6CDE53C402_1757537900",
-    "name": "Syndicate Tower",
+    "name": "Within the Seal Tower",
     "layerId": "syndicate_tower",
     "mapId": "worldtree",
     "x": 495634.25,
     "y": -756824.4,
     "z": 42595,
-    "bossType": "EPalBossType::13"
+    "bossType": "EPalBossType::WorldTreeLastBoss"
   },
   {
     "id": "BP_PalBossTower_MiddleBoss_C_UAID_A0AD9F2C6CDE71AC02_1639295125",
-    "name": "Syndicate Tower",
+    "name": "Rotmist Root Tower",
     "layerId": "syndicate_tower",
     "mapId": "worldtree",
     "x": 630703.1,
     "y": -612728.6,
     "z": 28495,
-    "bossType": "EPalBossType::10"
+    "bossType": "EPalBossType::WorldTreeMiddleBoss1"
   },
   {
     "id": "BP_PalBossTower_MiddleBoss_C_UAID_A0AD9F2C6CDE71AC02_1763815126",
-    "name": "Syndicate Tower",
+    "name": "Shinespore Root Tower",
     "layerId": "syndicate_tower",
     "mapId": "worldtree",
     "x": 405135,
     "y": -730345,
     "z": 22845,
-    "bossType": "EPalBossType::11"
+    "bossType": "EPalBossType::WorldTreeMiddleBoss2"
   },
   {
     "id": "BP_PalBossTower_MiddleBoss_C_UAID_A0AD9F2C6CDE71AC02_1780075127",
-    "name": "Syndicate Tower",
+    "name": "Forbidden Laboratory Tower",
     "layerId": "syndicate_tower",
     "mapId": "worldtree",
     "x": 622547.5,
     "y": -759171.06,
     "z": 21255.781,
-    "bossType": "EPalBossType::12"
+    "bossType": "EPalBossType::WorldTreeMiddleBoss3"
   },
   {
     "id": "BP_PalBossTower_C_UAID_50EBF656371D839301_1221347671",
@@ -104761,7 +105169,7 @@
   },
   {
     "id": "BP_PalBossTower_C_UAID_50EBF656371D829301_1725301750",
-    "name": "Zoe & Grizzbolt Tower",
+    "name": "Axel & Orserk Tower",
     "layerId": "syndicate_tower",
     "mapId": "palpagos",
     "x": -361695,
