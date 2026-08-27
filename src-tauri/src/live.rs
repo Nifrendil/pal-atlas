@@ -514,49 +514,6 @@ mod win {
         Ok(())
     }
 
-    fn find_aob(hay: &[u8], needle: &[Option<u8>]) -> Option<usize> {
-        if needle.is_empty() || hay.len() < needle.len() {
-            return None;
-        }
-        let first = match needle[0] {
-            Some(b) => b,
-            None => {
-                'outer: for i in 0..=hay.len() - needle.len() {
-                    for (j, b) in needle.iter().enumerate() {
-                        if let Some(want) = b {
-                            if hay[i + j] != *want {
-                                continue 'outer;
-                            }
-                        }
-                    }
-                    return Some(i);
-                }
-                return None;
-            }
-        };
-        let mut i = 0;
-        while i + needle.len() <= hay.len() {
-            if hay[i] != first {
-                i += 1;
-                continue;
-            }
-            let mut ok = true;
-            for (j, b) in needle.iter().enumerate() {
-                if let Some(want) = b {
-                    if hay[i + j] != *want {
-                        ok = false;
-                        break;
-                    }
-                }
-            }
-            if ok {
-                return Some(i);
-            }
-            i += 1;
-        }
-        None
-    }
-
     fn wchar_to_string(buf: &[u16]) -> String {
         let len = buf.iter().position(|&c| c == 0).unwrap_or(buf.len());
         String::from_utf16_lossy(&buf[..len])
