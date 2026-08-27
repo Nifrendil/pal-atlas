@@ -12,7 +12,7 @@ use std::sync::Mutex;
 pub enum LiveError {
     #[error("Palworld process not found (start the game first)")]
     ProcessNotFound,
-    #[error("Cannot open Palworld process (try running the map app as Administrator): {0}")]
+    #[error("Cannot open Palworld process: {0}")]
     OpenProcess(String),
     #[error("GWorld AOB not found in module (game update may have moved it)")]
     AobNotFound,
@@ -20,7 +20,7 @@ pub enum LiveError {
     ChainBroken(&'static str),
     #[error("Player coordinates look invalid: {0},{1},{2}")]
     InvalidCoords(f64, f64, f64),
-    #[error("Live tracking is only supported on Windows")]
+    #[error("Live tracking is only supported on Windows and Linux/Proton")]
     #[allow(dead_code)]
     UnsupportedOs,
     #[error("Cheat table parse failed: {0}")]
@@ -85,9 +85,8 @@ fn parse_ct(xml: &str) -> Result<CtLiveConfig, LiveError> {
     })?;
 
     // Prefer the "Player X" entry offsets (Double + Description contains Player X)
-    let offsets = parse_player_x_offsets(xml).ok_or_else(|| {
-        LiveError::CtParse("Player X offsets not found in CT".into())
-    })?;
+    let offsets = parse_player_x_offsets(xml)
+        .ok_or_else(|| LiveError::CtParse("Player X offsets not found in CT".into()))?;
 
     if offsets.len() < 2 {
         return Err(LiveError::CtParse("offset chain too short".into()));
@@ -181,14 +180,40 @@ fn map_hint(x: f64, y: f64) -> &'static str {
     "palpagos"
 }
 
-pub fn read_live_position() -> Result<PlayerPosition, LiveError> {
-    #[cfg(not(windows))]
-    {
-        return Err(LiveError::UnsupportedOs);
+fn find_aob(hay: &[u8], needle: &[Option<u8>]) -> Option<usize> {
+    if needle.is_empty() || hay.len() < needle.len() {
+        return None;
     }
+
+    'outer: for i in 0..=hay.len() - needle.len() {
+        for (j, want) in needle.iter().enumerate() {
+            if let Some(want) = want {
+                if hay[i + j] != *want {
+                    continue 'outer;
+                }
+            }
+        }
+
+        return Some(i);
+    }
+
+    None
+}
+
+pub fn read_live_position() -> Result<PlayerPosition, LiveError> {
     #[cfg(windows)]
     {
-        win::read_live_windows()
+        return win::read_live_windows();
+    }
+
+    #[cfg(target_os = "linux")]
+    {
+        return linux::read_live_linux();
+    }
+
+    #[cfg(not(any(windows, target_os = "linux")))]
+    {
+        Err(LiveError::UnsupportedOs)
     }
 }
 
@@ -198,6 +223,9 @@ pub fn clear_live_cache() {
     }
 }
 
+#[cfg(target_os = "linux")]
+mod linux;
+
 #[cfg(windows)]
 mod win {
     use super::*;
@@ -206,11 +234,10 @@ mod win {
     use windows::Win32::System::Diagnostics::Debug::ReadProcessMemory;
     use windows::Win32::System::Diagnostics::ToolHelp::{
         CreateToolhelp32Snapshot, Module32FirstW, Module32NextW, Process32FirstW, Process32NextW,
-        MODULEENTRY32W, PROCESSENTRY32W, TH32CS_SNAPMODULE, TH32CS_SNAPMODULE32, TH32CS_SNAPPROCESS,
+        MODULEENTRY32W, PROCESSENTRY32W, TH32CS_SNAPMODULE, TH32CS_SNAPMODULE32,
+        TH32CS_SNAPPROCESS,
     };
-    use windows::Win32::System::Memory::{
-        VirtualQueryEx, MEMORY_BASIC_INFORMATION, MEM_COMMIT,
-    };
+    use windows::Win32::System::Memory::{VirtualQueryEx, MEMORY_BASIC_INFORMATION, MEM_COMMIT};
     use windows::Win32::System::Threading::{
         OpenProcess, PROCESS_QUERY_INFORMATION, PROCESS_QUERY_LIMITED_INFORMATION, PROCESS_VM_READ,
     };
@@ -225,7 +252,8 @@ mod win {
 
         let result = (|| {
             let gworld_addr = resolve_gworld(handle, pid, &cfg.aob)?;
-            let mut addr = read_ptr(handle, gworld_addr)?.ok_or(LiveError::ChainBroken("GWorld"))?;
+            let mut addr =
+                read_ptr(handle, gworld_addr)?.ok_or(LiveError::ChainBroken("GWorld"))?;
 
             // Walk CE pointer chain (same as CT / teleport locAddr, without writes).
             for (i, &off) in cfg.chain.iter().enumerate() {
@@ -301,30 +329,24 @@ mod win {
 
     fn open_process(pid: u32) -> Result<HANDLE, LiveError> {
         unsafe {
-            OpenProcess(PROCESS_VM_READ | PROCESS_QUERY_INFORMATION, false, pid).or_else(|_| {
-                OpenProcess(
-                    PROCESS_VM_READ | PROCESS_QUERY_LIMITED_INFORMATION,
-                    false,
-                    pid,
-                )
-            })
-            .map_err(|e| LiveError::OpenProcess(e.to_string()))
+            OpenProcess(PROCESS_VM_READ | PROCESS_QUERY_INFORMATION, false, pid)
+                .or_else(|_| {
+                    OpenProcess(
+                        PROCESS_VM_READ | PROCESS_QUERY_LIMITED_INFORMATION,
+                        false,
+                        pid,
+                    )
+                })
+                .map_err(|e| LiveError::OpenProcess(e.to_string()))
         }
     }
 
     fn region_readable(protect: windows::Win32::System::Memory::PAGE_PROTECTION_FLAGS) -> bool {
         // Strip PAGE_GUARD / PAGE_NOCACHE / PAGE_WRITECOMBINE modifiers.
-        matches!(
-            protect.0 & 0xFF,
-            0x02 | 0x04 | 0x08 | 0x20 | 0x40 | 0x80
-        )
+        matches!(protect.0 & 0xFF, 0x02 | 0x04 | 0x08 | 0x20 | 0x40 | 0x80)
     }
 
-    fn resolve_gworld(
-        handle: HANDLE,
-        pid: u32,
-        aob: &[Option<u8>],
-    ) -> Result<usize, LiveError> {
+    fn resolve_gworld(handle: HANDLE, pid: u32, aob: &[Option<u8>]) -> Result<usize, LiveError> {
         {
             let cache = CACHE.lock().map_err(|e| LiveError::Other(e.to_string()))?;
             if let Some(c) = cache.as_ref() {
@@ -335,7 +357,8 @@ mod win {
         }
 
         let (base, size) = module_info(pid)?;
-        let hit_off = scan_aob_in_process(handle, base, size, aob)?.ok_or(LiveError::AobNotFound)?;
+        let hit_off =
+            scan_aob_in_process(handle, base, size, aob)?.ok_or(LiveError::AobNotFound)?;
         let abs_hit = base + hit_off;
         let mut disp_buf = [0u8; 4];
         read_into(handle, abs_hit + 3, &mut disp_buf)?;
@@ -401,9 +424,7 @@ mod win {
             }
 
             let region_base = mbi.BaseAddress as usize;
-            let region_end = region_base
-                .saturating_add(mbi.RegionSize)
-                .min(end);
+            let region_end = region_base.saturating_add(mbi.RegionSize).min(end);
             if region_end <= addr {
                 addr = addr.saturating_add(0x1000);
                 prev_tail.clear();
