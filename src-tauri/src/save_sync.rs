@@ -11,6 +11,7 @@ use std::time::SystemTime;
 const HEADER_LEN: usize = 12;
 const MAGIC_ZLIB: &[u8; 3] = b"PlZ";
 const MAGIC_OODLE: &[u8; 3] = b"PlM";
+const RELIC_GUID_CATALOG: &str = include_str!("../../public/data/relic-instance-guids.json");
 
 #[derive(Debug, Clone, Serialize)]
 #[serde(rename_all = "camelCase")]
@@ -351,6 +352,53 @@ fn pick_player_sav(world_dir: &Path) -> Result<PathBuf, String> {
         .ok_or_else(|| "No player .sav files found".into())
 }
 
+fn scan_known_relic_guids(gvas: &[u8]) -> Vec<String> {
+    use std::collections::HashSet;
+
+    let Ok(catalog) =
+        serde_json::from_str::<serde_json::Map<String, serde_json::Value>>(RELIC_GUID_CATALOG)
+    else {
+        return Vec::new();
+    };
+
+    let wanted: HashSet<String> = catalog.keys().map(|k| k.to_ascii_uppercase()).collect();
+
+    let mut found = HashSet::new();
+
+    if gvas.len() < 32 {
+        return Vec::new();
+    }
+
+    for i in 0..=(gvas.len() - 32) {
+        let bytes = &gvas[i..i + 32];
+
+        if !bytes.iter().all(|b| b.is_ascii_hexdigit()) {
+            continue;
+        }
+
+        // Do not take a 32-byte slice from the middle of a longer hex string.
+        if i > 0 && gvas[i - 1].is_ascii_hexdigit() {
+            continue;
+        }
+
+        if i + 32 < gvas.len() && gvas[i + 32].is_ascii_hexdigit() {
+            continue;
+        }
+
+        if let Ok(s) = std::str::from_utf8(bytes) {
+            let guid = s.to_ascii_uppercase();
+
+            if wanted.contains(&guid) {
+                found.insert(guid);
+            }
+        }
+    }
+
+    let mut out: Vec<String> = found.into_iter().collect();
+    out.sort();
+    out
+}
+
 pub fn sync_world(steam_id: &str, world_id: &str) -> Result<SaveSyncResult, String> {
     let world_dir = save_games_root()?.join(steam_id).join(world_id);
     if !world_dir.is_dir() {
@@ -368,7 +416,13 @@ pub fn sync_world(steam_id: &str, world_id: &str) -> Result<SaveSyncResult, Stri
     let (world_name, _, _, _) = read_level_meta(&world_dir);
 
     let fast_travel_guids = extract_name_bool_map_true_keys(&gvas, b"FastTravelPointUnlockFlag");
-    let relic_instance_guids = extract_name_bool_map_true_keys(&gvas, b"RelicObtainForInstanceFlag");
+    let mut relic_instance_guids = scan_known_relic_guids(&gvas);
+
+    // Fallback for older saves if the GUID scan does not find anything.
+    if relic_instance_guids.is_empty() {
+        relic_instance_guids =
+            extract_name_bool_map_true_keys(&gvas, b"RelicObtainForInstanceFlag");
+    }
     let note_ids = extract_name_bool_map_true_keys(&gvas, b"NoteObtainForInstanceFlag");
     let tower_boss_flags = extract_name_bool_map_true_keys(&gvas, b"TowerBossDefeatFlag");
     // Alpha / field bosses: keys are spawner names (see boss_mapping.json).
