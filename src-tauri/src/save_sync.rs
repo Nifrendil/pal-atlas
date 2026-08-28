@@ -226,6 +226,45 @@ fn system_time_to_ms(t: SystemTime) -> Option<u64> {
         .map(|d| d.as_millis() as u64)
 }
 
+fn world_last_write_ms(world_dir: &Path) -> Option<u64> {
+    let mut latest: Option<SystemTime> = None;
+
+    let mut consider = |path: &Path| {
+        let Ok(modified) = fs::metadata(path).and_then(|m| m.modified()) else {
+            return;
+        };
+
+        if latest.is_none_or(|current| modified > current) {
+            latest = Some(modified);
+        }
+    };
+
+    consider(&world_dir.join("Level.sav"));
+    consider(&world_dir.join("LevelMeta.sav"));
+
+    let players = world_dir.join("Players");
+    if let Ok(entries) = fs::read_dir(players) {
+        for entry in entries.flatten() {
+            let path = entry.path();
+
+            if path.extension().and_then(|e| e.to_str()) == Some("sav") {
+                consider(&path);
+            }
+        }
+    }
+
+    latest.and_then(system_time_to_ms)
+}
+
+pub fn world_save_stamp(steam_id: &str, world_id: &str) -> Result<Option<u64>, String> {
+    let world_dir = save_games_root()?.join(steam_id).join(world_id);
+
+    if !world_dir.is_dir() {
+        return Err(format!("World folder not found: {}", world_dir.display()));
+    }
+
+    Ok(world_last_write_ms(&world_dir))
+}
 fn read_level_meta(world_dir: &Path) -> (Option<String>, Option<String>, Option<i32>, Option<i32>) {
     let path = world_dir.join("LevelMeta.sav");
     let Ok(bytes) = fs::read(&path) else {
@@ -265,10 +304,7 @@ pub fn list_worlds(steam_id: &str) -> Result<Vec<WorldSaveInfo>, String> {
             && fs::read_dir(&players)
                 .map(|mut d| d.any(|e| e.map(|x| x.path().extension().is_some_and(|e| e == "sav")).unwrap_or(false)))
                 .unwrap_or(false);
-        let meta = fs::metadata(&path).ok();
-        let last_write_ms = meta
-            .and_then(|m| m.modified().ok())
-            .and_then(system_time_to_ms);
+        let last_write_ms = world_last_write_ms(&path);
         let (world_name, host_player_name, host_player_level, in_game_day) = read_level_meta(&path);
         out.push(WorldSaveInfo {
             steam_id: steam_id.to_string(),

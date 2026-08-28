@@ -422,6 +422,70 @@ function App() {
     );
   }, [saveSync, ftGuidCatalog, relicGuidCatalog, pois, mergeChecked]);
 
+   const autoSaveSyncRef = useRef(handleSaveSync);
+const lastSaveStampRef = useRef<number | null>(null);
+const autoSyncBusyRef = useRef(false);
+
+useEffect(() => {
+  autoSaveSyncRef.current = handleSaveSync;
+}, [handleSaveSync]);
+
+useEffect(() => {
+  if (!saveSync.steamId || !saveSync.worldId) {
+    lastSaveStampRef.current = null;
+    return;
+  }
+
+  let cancelled = false;
+
+  const checkSave = async () => {
+    if (cancelled || autoSyncBusyRef.current) return;
+
+    const stamp = await saveSync.getWorldSaveStamp();
+
+    if (cancelled || stamp == null) return;
+
+    if (lastSaveStampRef.current === null) {
+      lastSaveStampRef.current = stamp;
+
+      autoSyncBusyRef.current = true;
+      try {
+        await autoSaveSyncRef.current();
+      } finally {
+        autoSyncBusyRef.current = false;
+      }
+
+      return;
+    }
+
+    if (stamp === lastSaveStampRef.current) return;
+
+    lastSaveStampRef.current = stamp;
+
+    autoSyncBusyRef.current = true;
+    try {
+      await autoSaveSyncRef.current();
+    } finally {
+      autoSyncBusyRef.current = false;
+    }
+  };
+
+  void checkSave();
+
+  const timer = window.setInterval(() => {
+    void checkSave();
+  }, 2500);
+
+  return () => {
+    cancelled = true;
+    window.clearInterval(timer);
+  };
+}, [
+  saveSync.steamId,
+  saveSync.worldId,
+  saveSync.getWorldSaveStamp,
+]);
+
   return (
     <div className={`app ${sidebarCollapsed ? "sidebar-collapsed" : ""}`}>
       <Sidebar
