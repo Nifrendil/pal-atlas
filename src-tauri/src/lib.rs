@@ -35,6 +35,11 @@ fn sync_world_save(steam_id: String, world_id: String) -> Result<SaveSyncResult,
     save_sync::sync_world(&steam_id, &world_id)
 }
 
+#[tauri::command]
+fn world_save_stamp(steam_id: String, world_id: String) -> Result<Option<u64>, String> {
+    save_sync::world_save_stamp(&steam_id, &world_id)
+}
+
 #[cfg_attr(mobile, tauri::mobile_entry_point)]
 pub fn run() {
     tauri::Builder::default()
@@ -46,7 +51,8 @@ pub fn run() {
             list_steam_save_accounts,
             probe_xbox_saves,
             list_world_saves,
-            sync_world_save
+            sync_world_save,
+            world_save_stamp
         ])
         .run(tauri::generate_context!())
         .expect("error while running tauri application");

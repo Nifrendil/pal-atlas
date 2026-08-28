@@ -11,6 +11,7 @@ use std::time::SystemTime;
 const HEADER_LEN: usize = 12;
 const MAGIC_ZLIB: &[u8; 3] = b"PlZ";
 const MAGIC_OODLE: &[u8; 3] = b"PlM";
+const RELIC_GUID_CATALOG: &str = include_str!("../../public/data/relic-instance-guids.json");
 
 #[derive(Debug, Clone, Serialize)]
 #[serde(rename_all = "camelCase")]
@@ -61,9 +62,100 @@ pub struct SaveSyncResult {
 }
 
 fn local_app_data() -> Result<PathBuf, String> {
-    std::env::var_os("LOCALAPPDATA")
+    // Windows and manually configured environments keep the existing behavior.
+    if let Some(path) = std::env::var_os("LOCALAPPDATA") {
+        if !path.is_empty() {
+            return Ok(PathBuf::from(path));
+        }
+    }
+
+    #[cfg(target_os = "linux")]
+    {
+        proton_local_app_data()
+    }
+
+    #[cfg(not(target_os = "linux"))]
+    {
+        Err("LOCALAPPDATA is not set".to_string())
+    }
+}
+
+#[cfg(target_os = "linux")]
+fn proton_local_app_data() -> Result<PathBuf, String> {
+    const PALWORLD_APP_ID: &str = "1623730";
+
+    let home = std::env::var_os("HOME")
         .map(PathBuf::from)
-        .ok_or_else(|| "LOCALAPPDATA is not set".to_string())
+        .ok_or_else(|| "HOME is not set".to_string())?;
+
+    // Common native and Flatpak Steam locations.
+    let steam_roots = [
+        home.join(".steam/steam"),
+        home.join(".steam/debian-installation"),
+        home.join(".local/share/Steam"),
+        home.join(".var/app/com.valvesoftware.Steam/data/Steam"),
+    ];
+
+    let mut libraries: Vec<PathBuf> = Vec::new();
+
+    for root in steam_roots {
+        push_unique_path(&mut libraries, root.clone());
+
+        // Steam records additional libraries (other SSDs, drives, etc.) here.
+        let library_file = root.join("steamapps/libraryfolders.vdf");
+        let Ok(contents) = fs::read_to_string(library_file) else {
+            continue;
+        };
+
+        for line in contents.lines() {
+            if let Some(path) = parse_steam_library_path(line) {
+                push_unique_path(&mut libraries, PathBuf::from(path));
+            }
+        }
+    }
+
+    for library in libraries {
+        let candidate = library
+            .join("steamapps")
+            .join("compatdata")
+            .join(PALWORLD_APP_ID)
+            .join("pfx")
+            .join("drive_c")
+            .join("users")
+            .join("steamuser")
+            .join("AppData")
+            .join("Local");
+
+        if candidate.is_dir() {
+            return Ok(candidate);
+        }
+    }
+
+    Err(format!(
+        "Could not find the Palworld Proton prefix (Steam app {PALWORLD_APP_ID}). \
+         Set LOCALAPPDATA manually if Palworld uses a custom Proton prefix."
+    ))
+}
+
+#[cfg(target_os = "linux")]
+fn parse_steam_library_path(line: &str) -> Option<String> {
+    let fields: Vec<&str> = line.split('"').collect();
+
+    if fields.len() >= 4 && fields[1] == "path" {
+        let path = fields[3].replace("\\\\", "\\");
+        if !path.is_empty() {
+            return Some(path);
+        }
+    }
+
+    None
+}
+
+#[cfg(target_os = "linux")]
+fn push_unique_path(paths: &mut Vec<PathBuf>, path: PathBuf) {
+    if !paths.iter().any(|existing| existing == &path) {
+        paths.push(path);
+    }
 }
 
 pub fn save_games_root() -> Result<PathBuf, String> {
@@ -135,6 +227,45 @@ fn system_time_to_ms(t: SystemTime) -> Option<u64> {
         .map(|d| d.as_millis() as u64)
 }
 
+fn world_last_write_ms(world_dir: &Path) -> Option<u64> {
+    let mut latest: Option<SystemTime> = None;
+
+    let mut consider = |path: &Path| {
+        let Ok(modified) = fs::metadata(path).and_then(|m| m.modified()) else {
+            return;
+        };
+
+        if latest.is_none_or(|current| modified > current) {
+            latest = Some(modified);
+        }
+    };
+
+    consider(&world_dir.join("Level.sav"));
+    consider(&world_dir.join("LevelMeta.sav"));
+
+    let players = world_dir.join("Players");
+    if let Ok(entries) = fs::read_dir(players) {
+        for entry in entries.flatten() {
+            let path = entry.path();
+
+            if path.extension().and_then(|e| e.to_str()) == Some("sav") {
+                consider(&path);
+            }
+        }
+    }
+
+    latest.and_then(system_time_to_ms)
+}
+
+pub fn world_save_stamp(steam_id: &str, world_id: &str) -> Result<Option<u64>, String> {
+    let world_dir = save_games_root()?.join(steam_id).join(world_id);
+
+    if !world_dir.is_dir() {
+        return Err(format!("World folder not found: {}", world_dir.display()));
+    }
+
+    Ok(world_last_write_ms(&world_dir))
+}
 fn read_level_meta(world_dir: &Path) -> (Option<String>, Option<String>, Option<i32>, Option<i32>) {
     let path = world_dir.join("LevelMeta.sav");
     let Ok(bytes) = fs::read(&path) else {
@@ -174,10 +305,7 @@ pub fn list_worlds(steam_id: &str) -> Result<Vec<WorldSaveInfo>, String> {
             && fs::read_dir(&players)
                 .map(|mut d| d.any(|e| e.map(|x| x.path().extension().is_some_and(|e| e == "sav")).unwrap_or(false)))
                 .unwrap_or(false);
-        let meta = fs::metadata(&path).ok();
-        let last_write_ms = meta
-            .and_then(|m| m.modified().ok())
-            .and_then(system_time_to_ms);
+        let last_write_ms = world_last_write_ms(&path);
         let (world_name, host_player_name, host_player_level, in_game_day) = read_level_meta(&path);
         out.push(WorldSaveInfo {
             steam_id: steam_id.to_string(),
@@ -224,6 +352,53 @@ fn pick_player_sav(world_dir: &Path) -> Result<PathBuf, String> {
         .ok_or_else(|| "No player .sav files found".into())
 }
 
+fn scan_known_relic_guids(gvas: &[u8]) -> Vec<String> {
+    use std::collections::HashSet;
+
+    let Ok(catalog) =
+        serde_json::from_str::<serde_json::Map<String, serde_json::Value>>(RELIC_GUID_CATALOG)
+    else {
+        return Vec::new();
+    };
+
+    let wanted: HashSet<String> = catalog.keys().map(|k| k.to_ascii_uppercase()).collect();
+
+    let mut found = HashSet::new();
+
+    if gvas.len() < 32 {
+        return Vec::new();
+    }
+
+    for i in 0..=(gvas.len() - 32) {
+        let bytes = &gvas[i..i + 32];
+
+        if !bytes.iter().all(|b| b.is_ascii_hexdigit()) {
+            continue;
+        }
+
+        // Do not take a 32-byte slice from the middle of a longer hex string.
+        if i > 0 && gvas[i - 1].is_ascii_hexdigit() {
+            continue;
+        }
+
+        if i + 32 < gvas.len() && gvas[i + 32].is_ascii_hexdigit() {
+            continue;
+        }
+
+        if let Ok(s) = std::str::from_utf8(bytes) {
+            let guid = s.to_ascii_uppercase();
+
+            if wanted.contains(&guid) {
+                found.insert(guid);
+            }
+        }
+    }
+
+    let mut out: Vec<String> = found.into_iter().collect();
+    out.sort();
+    out
+}
+
 pub fn sync_world(steam_id: &str, world_id: &str) -> Result<SaveSyncResult, String> {
     let world_dir = save_games_root()?.join(steam_id).join(world_id);
     if !world_dir.is_dir() {
@@ -241,7 +416,13 @@ pub fn sync_world(steam_id: &str, world_id: &str) -> Result<SaveSyncResult, Stri
     let (world_name, _, _, _) = read_level_meta(&world_dir);
 
     let fast_travel_guids = extract_name_bool_map_true_keys(&gvas, b"FastTravelPointUnlockFlag");
-    let relic_instance_guids = extract_name_bool_map_true_keys(&gvas, b"RelicObtainForInstanceFlag");
+    let mut relic_instance_guids = scan_known_relic_guids(&gvas);
+
+    // Fallback for older saves if the GUID scan does not find anything.
+    if relic_instance_guids.is_empty() {
+        relic_instance_guids =
+            extract_name_bool_map_true_keys(&gvas, b"RelicObtainForInstanceFlag");
+    }
     let note_ids = extract_name_bool_map_true_keys(&gvas, b"NoteObtainForInstanceFlag");
     let tower_boss_flags = extract_name_bool_map_true_keys(&gvas, b"TowerBossDefeatFlag");
     // Alpha / field bosses: keys are spawner names (see boss_mapping.json).

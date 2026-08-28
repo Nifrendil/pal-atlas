@@ -177,6 +177,19 @@ export function useSaveSync() {
     setLastResult(null);
   }, []);
 
+  const getWorldSaveStamp = useCallback(async (): Promise<number | null> => {
+    if (!steamId || !worldId || !isTauri()) return null;
+
+  try {
+    return await invokeSafe<number | null>("world_save_stamp", {
+      steamId,
+      worldId,
+    });
+  } catch {
+    return null;
+  }
+}, [steamId, worldId]);
+
   const runSync = useCallback(async (): Promise<SaveSyncResult | null> => {
     if (!steamId || !worldId) {
       setError("Pick a Steam account and world first.");
@@ -221,6 +234,7 @@ export function useSaveSync() {
     selectWorld,
     refreshAccounts,
     runSync,
+    getWorldSaveStamp,
   };
 }
 
