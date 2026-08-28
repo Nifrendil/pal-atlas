@@ -203,12 +203,12 @@ fn find_aob(hay: &[u8], needle: &[Option<u8>]) -> Option<usize> {
 pub fn read_live_position() -> Result<PlayerPosition, LiveError> {
     #[cfg(windows)]
     {
-        return win::read_live_windows();
+        win::read_live_windows()
     }
 
     #[cfg(target_os = "linux")]
     {
-        return linux::read_live_linux();
+        linux::read_live_linux()
     }
 
     #[cfg(not(any(windows, target_os = "linux")))]
