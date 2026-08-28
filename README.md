@@ -14,7 +14,7 @@ Browse locations, collectibles, NPCs, materials, and Pal spawn zones. Track prog
 
 ## Why open source
 
-The optional live position feature reads coordinates from the running Palworld process. New unsigned `.exe` files that touch another process are often flagged by antivirus and Nexus scanners. Publishing the source lets anyone inspect and build the app themselves.
+The optional live position feature reads coordinates from the running Palworld process on Windows or Linux/Proton. Live tracking is read-only and does not write to game memory. New unsigned `.exe` files that touch another process are often flagged by antivirus and Nexus scanners. Publishing the source lets anyone inspect and build the app themselves.
 
 ## End users
 
@@ -40,6 +40,7 @@ Get-FileHash ".\Pal Atlas.exe" -Algorithm SHA256
 
 - Node.js 20+
 - Rust via [rustup](https://rustup.rs/) plus Visual Studio Build Tools (MSVC) on Windows
+- Linux live tracking requires Steam/Proton and access to the Palworld process via `/proc`. Proton Experimental has been tested.
 - WebView2 Runtime
 
 ### Dev
@@ -94,7 +95,9 @@ Rebuild with `npm run release`.
 ## Security notes
 
 - Progress and pins are stored locally on your PC (Tauri store / local files).
-- Live tracking is Windows-only and only runs when you enable it in the UI.
+- Live tracking supports Windows and Linux/Proton and only runs when you enable it in the UI.
+- On Linux, Pal Atlas reads the running Palworld process through `/proc/<pid>/mem`. Pal Atlas and Palworld must run as the same user, and the system's ptrace policy must permit process memory access.
+- Pal Atlas never changes Linux ptrace settings automatically.
 - Optional **World save** sync reads Steam saves under `%LOCALAPPDATA%\Pal\Saved\SaveGames` (read-only, never writes game files).
 - No account system; the map itself does not require being online.
 
