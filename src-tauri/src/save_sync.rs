@@ -61,9 +61,100 @@ pub struct SaveSyncResult {
 }
 
 fn local_app_data() -> Result<PathBuf, String> {
-    std::env::var_os("LOCALAPPDATA")
+    // Windows and manually configured environments keep the existing behavior.
+    if let Some(path) = std::env::var_os("LOCALAPPDATA") {
+        if !path.is_empty() {
+            return Ok(PathBuf::from(path));
+        }
+    }
+
+    #[cfg(target_os = "linux")]
+    {
+        proton_local_app_data()
+    }
+
+    #[cfg(not(target_os = "linux"))]
+    {
+        Err("LOCALAPPDATA is not set".to_string())
+    }
+}
+
+#[cfg(target_os = "linux")]
+fn proton_local_app_data() -> Result<PathBuf, String> {
+    const PALWORLD_APP_ID: &str = "1623730";
+
+    let home = std::env::var_os("HOME")
         .map(PathBuf::from)
-        .ok_or_else(|| "LOCALAPPDATA is not set".to_string())
+        .ok_or_else(|| "HOME is not set".to_string())?;
+
+    // Common native and Flatpak Steam locations.
+    let steam_roots = [
+        home.join(".steam/steam"),
+        home.join(".steam/debian-installation"),
+        home.join(".local/share/Steam"),
+        home.join(".var/app/com.valvesoftware.Steam/data/Steam"),
+    ];
+
+    let mut libraries: Vec<PathBuf> = Vec::new();
+
+    for root in steam_roots {
+        push_unique_path(&mut libraries, root.clone());
+
+        // Steam records additional libraries (other SSDs, drives, etc.) here.
+        let library_file = root.join("steamapps/libraryfolders.vdf");
+        let Ok(contents) = fs::read_to_string(library_file) else {
+            continue;
+        };
+
+        for line in contents.lines() {
+            if let Some(path) = parse_steam_library_path(line) {
+                push_unique_path(&mut libraries, PathBuf::from(path));
+            }
+        }
+    }
+
+    for library in libraries {
+        let candidate = library
+            .join("steamapps")
+            .join("compatdata")
+            .join(PALWORLD_APP_ID)
+            .join("pfx")
+            .join("drive_c")
+            .join("users")
+            .join("steamuser")
+            .join("AppData")
+            .join("Local");
+
+        if candidate.is_dir() {
+            return Ok(candidate);
+        }
+    }
+
+    Err(format!(
+        "Could not find the Palworld Proton prefix (Steam app {PALWORLD_APP_ID}). \
+         Set LOCALAPPDATA manually if Palworld uses a custom Proton prefix."
+    ))
+}
+
+#[cfg(target_os = "linux")]
+fn parse_steam_library_path(line: &str) -> Option<String> {
+    let fields: Vec<&str> = line.split('"').collect();
+
+    if fields.len() >= 4 && fields[1] == "path" {
+        let path = fields[3].replace("\\\\", "\\");
+        if !path.is_empty() {
+            return Some(path);
+        }
+    }
+
+    None
+}
+
+#[cfg(target_os = "linux")]
+fn push_unique_path(paths: &mut Vec<PathBuf>, path: PathBuf) {
+    if !paths.iter().any(|existing| existing == &path) {
+        paths.push(path);
+    }
 }
 
 pub fn save_games_root() -> Result<PathBuf, String> {
